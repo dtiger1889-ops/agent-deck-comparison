@@ -1,11 +1,11 @@
 {
   "name": "agent-manager",
-  "url": "https://github.com/YoanWai/agent-manager",
+  "url": "https://github.com/wainmann/agent-manager",
   "category": "agent manager",
   "where_agents_run": "your machine, each agent in its own tmux session (psmux on Windows)",
   "license": "Apache-2.0, free",
-  "checked_on": "2026-10-22 (change-report recheck of agent count; full pass 2026-09-29)",
-  "source_note": "Repo-verified: README, docs/, release assets, go.mod and source read; not installed. Rechecked 2026-10-16: native Windows and download sizes against the v0.42.0 release. Rechecked 2026-10-19: saved prompts and the agent list against the README and docs/usage.md. Rechecked 2026-10-22: agent count (Cursor CLI added) against the README.",
+  "checked_on": "2026-11-08 (change-report recheck of the repo link; full pass 2026-09-29)",
+  "source_note": "Repo-verified: README, docs/, release assets, go.mod and source read; not installed. Rechecked 2026-10-16: native Windows and download sizes against the v0.42.0 release. Rechecked 2026-10-19: saved prompts and the agent list against the README and docs/usage.md. Rechecked 2026-10-22: agent count (Cursor CLI added) against the README. Rechecked 2026-11-08: the repo moved to wainmann/agent-manager, per its v0.48.1 release page and README.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {

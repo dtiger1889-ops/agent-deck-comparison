@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "Your Mac; phone browser over your Tailscale network",
   "license": "AGPL-3.0; Ghostty core MIT; free",
-  "checked_on": "2026-10-28 (documentation and source pass)",
-  "source_note": "Checked README, license, release assets, language breakdown, and Swift orchestration, phone and usage code. Release 1.8.4; current documentation may describe newer changes. Not installed or run here. The board demo labels most background tiles as stand-ins.",
+  "checked_on": "2026-12-06 (change-report recheck of maturity; full pass 2026-10-28)",
+  "source_note": "Checked README, license, release assets, language breakdown, and Swift orchestration, phone and usage code. Release 1.8.4; current documentation may describe newer changes. Not installed or run here. The board demo labels most background tiles as stand-ins. Maturity rechecked 2026-11-08 against the 1.9.1 release page. Maturity rechecked 2026-11-15 against the 1.9.4 release page. Maturity rechecked 2026-11-29 against the 1.9.4.1 release page. Maturity rechecked 2026-12-06 against the 2.1.0 release page.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -157,7 +157,7 @@
       "mark": "undocumented"
     },
     "stability_maturity": {
-      "value": "v1.8.4 (2026-10-27); not tested here",
+      "value": "v2.1.0 (2026-12-06); not tested here",
       "mark": "info"
     },
     "notable_extras": {

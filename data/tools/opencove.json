@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "your machine, or remote machines over SSH (managed Workers); browser Web UI (experimental)",
   "license": "MIT, free",
-  "checked_on": "2026-09-30 (repo/docs pass)",
-  "source_note": "Checked against its README, CHANGELOG (to v0.3.3 and Unreleased), docs/ (agent runtime, CLI, control surface, releasing, UI), agent settings source, and the v0.3.3 release assets. Not installed or run here; used as a visual-design reference for Pantheon.",
+  "checked_on": "2026-12-06 (change-report recheck of maturity; full pass 2026-09-30)",
+  "source_note": "Checked against its README, CHANGELOG (to v0.3.3 and Unreleased), docs/ (agent runtime, CLI, control surface, releasing, UI), agent settings source, and the v0.3.3 release assets. Not installed or run here; used as a visual-design reference for Pantheon. Maturity rechecked 2026-11-15 against the v0.5.0 release page. Maturity rechecked 2026-11-22 against the v0.5.2 release page. Maturity rechecked 2026-12-06 against the v0.5.3 release page.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -157,7 +157,7 @@
       "mark": "undocumented"
     },
     "stability_maturity": {
-      "value": "Alpha; v0.3.3 (2026-09-12) plus nightlies; since Feb 2026",
+      "value": "Alpha; v0.5.3 (2026-12-01) plus nightlies; since Feb 2026",
       "mark": "info"
     },
     "notable_extras": {

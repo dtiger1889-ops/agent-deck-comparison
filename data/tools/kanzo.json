@@ -4,8 +4,8 @@
   "category": "other tool we looked at",
   "where_agents_run": "Wherever you start them; the board runs on your Mac or Linux machine, or one shared machine on a network you trust",
   "license": "AGPL-3.0, free",
-  "checked_on": "2026-10-31 (documentation and source pass)",
-  "source_note": "Checked README, license, release assets, language breakdown, and the agent-tool, storage and page code. A small, lightweight task board, not an agent manager: it starts and watches no agents. Your agents connect to it and take cards from it, and it hands each card to one agent at a time. Release 0.2.1. Not installed or run here.",
+  "checked_on": "2026-12-06 (change-report recheck of maturity; full pass 2026-10-31)",
+  "source_note": "Checked README, license, release assets, language breakdown, and the agent-tool, storage and page code. A small, lightweight task board, not an agent manager: it starts and watches no agents. Your agents connect to it and take cards from it, and it hands each card to one agent at a time. Release 0.2.1. Not installed or run here. Maturity rechecked 2026-11-08 against the v0.4.1 release page. Maturity rechecked 2026-11-15 against the v0.4.2 release page. Maturity rechecked 2026-12-06 against the v0.4.3 release page.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -157,7 +157,7 @@
       "mark": "partial"
     },
     "stability_maturity": {
-      "value": "v0.2.1 (2026-10-27); first release 2026-10-26",
+      "value": "v0.4.3 (2026-11-29); first release 2026-10-26",
       "mark": "info"
     },
     "notable_extras": {

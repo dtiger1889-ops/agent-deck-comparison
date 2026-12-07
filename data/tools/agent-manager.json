@@ -2,18 +2,18 @@
   "name": "agent-manager",
   "url": "https://github.com/wainmann/agent-manager",
   "category": "agent manager",
-  "where_agents_run": "your machine, each agent in its own tmux session (psmux on Windows)",
+  "where_agents_run": "your machine, each agent in its own tmux session (psmux on Windows), plus Linux or Mac machines you add over SSH",
   "license": "Apache-2.0, free",
-  "checked_on": "2026-11-08 (change-report recheck of the repo link; full pass 2026-09-29)",
-  "source_note": "Repo-verified: README, docs/, release assets, go.mod and source read; not installed. Rechecked 2026-10-16: native Windows and download sizes against the v0.42.0 release. Rechecked 2026-10-19: saved prompts and the agent list against the README and docs/usage.md. Rechecked 2026-10-22: agent count (Cursor CLI added) against the README. Rechecked 2026-11-08: the repo moved to wainmann/agent-manager, per its v0.48.1 release page and README.",
+  "checked_on": "2026-12-07 (feature recheck through v0.50.0; full pass 2026-09-29)",
+  "source_note": "Repo-verified: README, docs/, release assets, go.mod and source read; not installed. Rechecked 2026-10-16: native Windows and download sizes against the v0.42.0 release. Rechecked 2026-10-19: saved prompts and the agent list against the README and docs/usage.md. Rechecked 2026-10-22: agent count (Cursor CLI added) against the README. Rechecked 2026-11-08: the repo moved to wainmann/agent-manager, per its v0.48.1 release page and README. Feature rows rechecked 2026-12-07 against the README, docs/usage.md, configuration.md, ssh-connections.md, notifications.md, install.md, the v0.50.0 assets, GitHub's language breakdown and the release notes since 2026-09-29: 9 cells updated (14 agents, SSH connections to other machines, environment profiles for a second account, lifecycle hooks, 18 themes, download size, languages, headless manager); other rows unchanged.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
-      "value": "Twelve CLI agents in one list, each in tmux",
+      "value": "14 CLI agents in one list, each in tmux",
       "mark": "yes"
     },
     "harness_count": {
-      "value": "12 named, plus plain shell tabs",
+      "value": "14 named, plus plain shell tabs",
       "mark": "info"
     },
     "needs_you_signal": {
@@ -57,7 +57,7 @@
       "mark": "partial"
     },
     "appearance_control": {
-      "value": "17 color themes; no font setting",
+      "value": "18 color themes, can follow OS light or dark; no font",
       "mark": "partial"
     },
     "usage_hud": {
@@ -73,8 +73,8 @@
       "mark": "no"
     },
     "account_hotswap": {
-      "value": "Not in its docs (checked 2026-09-29)",
-      "mark": "undocumented"
+      "value": "Env profiles point a session at a second account",
+      "mark": "partial"
     },
     "vault_task_source": {
       "value": "Not in its docs (checked 2026-09-29)",
@@ -109,8 +109,8 @@
       "mark": "undocumented"
     },
     "remote_ssh": {
-      "value": "Runs on a machine you SSH into; can't manage another",
-      "mark": "partial"
+      "value": "Linux or Mac hosts' sessions join the list over SSH",
+      "mark": "yes"
     },
     "voice_input": {
       "value": "Not in its docs (checked 2026-09-29)",
@@ -125,15 +125,15 @@
       "mark": "info"
     },
     "languages": {
-      "value": "Go ~99.8%",
+      "value": "Go ~98%",
       "mark": "info"
     },
     "background_process": {
-      "value": "Its own tmux server; no separate daemon",
+      "value": "Its own tmux server; optional headless manager",
       "mark": "info"
     },
     "download_size": {
-      "value": "8-9 MB archive for macOS, Linux and Windows",
+      "value": "13-15 MB archive for macOS, Linux and Windows",
       "mark": "info"
     },
     "ram_vs_claude_desktop": {
@@ -149,7 +149,7 @@
       "mark": "info"
     },
     "extensibility": {
-      "value": "MCP server and CLI commands; no plugin system",
+      "value": "MCP server, CLI and event hooks; no plugin system",
       "mark": "partial"
     },
     "teams_multiuser": {

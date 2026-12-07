@@ -2,10 +2,10 @@
   "name": "Kanzo",
   "url": "https://github.com/emanuele-em/kanzo",
   "category": "other tool we looked at",
-  "where_agents_run": "Wherever you start them; the board runs on your Mac or Linux machine, or one shared machine on a network you trust",
+  "where_agents_run": "Wherever you start them; the board runs on your own computer, or one shared machine on a network you trust",
   "license": "AGPL-3.0, free",
-  "checked_on": "2026-12-07 (recheck of download size and systems; full pass 2026-10-31)",
-  "source_note": "Checked README, license, release assets, language breakdown, and the agent-tool, storage and page code. A small, lightweight task board, not an agent manager: it starts and watches no agents. Your agents connect to it and take cards from it, and it hands each card to one agent at a time. Release 0.2.1. Not installed or run here. Maturity rechecked 2026-11-08 against the v0.4.1 release page. Maturity rechecked 2026-11-15 against the v0.4.2 release page. Maturity rechecked 2026-12-06 against the v0.4.3 release page. Download size and systems rechecked 2026-12-07 against the v0.4.3 release assets and README, which now include a Windows build.",
+  "checked_on": "2026-12-07 (feature recheck through v0.4.3; full pass 2026-10-31)",
+  "source_note": "Checked README, license, release assets, language breakdown, and the agent-tool, storage and page code. A small, lightweight task board, not an agent manager: it starts and watches no agents. Your agents connect to it and take cards from it, and it hands each card to one agent at a time. Release 0.2.1. Not installed or run here. Maturity rechecked 2026-11-08 against the v0.4.1 release page. Maturity rechecked 2026-11-15 against the v0.4.2 release page. Maturity rechecked 2026-12-06 against the v0.4.3 release page. Download size and systems rechecked 2026-12-07 against the v0.4.3 release assets and README, which now include a Windows build. Feature rows rechecked 2026-12-07 against the README, CHANGELOG.md, the release notes for v0.3.0 to v0.4.3 and GitHub's language breakdown: 7 cells updated (escalation alerts, handoff comments between agents, theme setting, board-change feed and others) plus where the board runs; other rows unchanged.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -17,16 +17,16 @@
       "mark": "info"
     },
     "needs_you_signal": {
-      "value": "Not in its docs (checked 2026-10-31)",
-      "mark": "undocumented"
+      "value": "Alert when an agent hands you a task; can't see prompts",
+      "mark": "partial"
     },
     "approve_deny_prompt": {
       "value": "Runs no agent sessions, so no prompts reach it",
       "mark": "n/a"
     },
     "cross_provider_delegation": {
-      "value": "Not in its docs (checked 2026-10-31)",
-      "mark": "undocumented"
+      "value": "Handoff note on the card; whichever agent takes it next",
+      "mark": "partial"
     },
     "always_on_assistant": {
       "value": "Not in its docs (checked 2026-10-31)",
@@ -57,7 +57,7 @@
       "mark": "undocumented"
     },
     "appearance_control": {
-      "value": "Follows system light or dark; no theme setting found",
+      "value": "Light, dark or system theme setting; fonts not in docs",
       "mark": "partial"
     },
     "usage_hud": {
@@ -93,8 +93,8 @@
       "mark": "undocumented"
     },
     "agent_to_agent_messaging": {
-      "value": "Not in its docs (checked 2026-10-31)",
-      "mark": "undocumented"
+      "value": "Only through comments on shared task cards",
+      "mark": "partial"
     },
     "knowledge_base": {
       "value": "Not in its docs (checked 2026-10-31)",
@@ -125,7 +125,7 @@
       "mark": "info"
     },
     "languages": {
-      "value": "Rust 65%, JavaScript 23%, HTML 12%",
+      "value": "Rust 71%, JavaScript 21%, HTML 8%",
       "mark": "info"
     },
     "background_process": {
@@ -137,7 +137,7 @@
       "mark": "info"
     },
     "ram_vs_claude_desktop": {
-      "value": "Tiny (estimate: author reports 4.5 MB idle)",
+      "value": "Tiny (estimate: author reports 5 MB idle)",
       "mark": "info"
     },
     "runs_in_terminal": {
@@ -149,7 +149,7 @@
       "mark": "info"
     },
     "extensibility": {
-      "value": "MCP server for agents; Markdown or JSON export",
+      "value": "MCP server, board-change feed, CLI; no plugins in docs",
       "mark": "partial"
     },
     "teams_multiuser": {

@@ -2,10 +2,10 @@
   "name": "Oyren",
   "url": "https://oyren.ai/development",
   "category": "agent manager",
-  "where_agents_run": "cloud (Oyren codespaces billed by the hour, deliberately not your machine); agents on your own computer can also work its board over MCP",
-  "license": "Closed source; free workspace, Pro $2.99/month, Max $5.99/month (billed yearly); codespaces and AI paid in credits",
-  "checked_on": "2026-09-30 (site pass)",
-  "source_note": "Checked against oyren.ai llms.txt, the codespaces, plans, platforms and feature pages (cloud computer, kanban, supervised loops, MCP server, second brain), two guides, a use-case page and two blog posts. Desktop download links redirect to the homepage. No public repo found. Not tried here.",
+  "where_agents_run": "cloud (Oyren codespaces, one-hour minimum then billed by the minute, deliberately not your machine); a device beta by request runs them on approved Macs or 64-bit Raspberry Pis; agents on your own computer can also work its board over MCP",
+  "license": "Closed source; free workspace, Pro $2.99/month, Max $5.99/month (one yearly payment, no automatic renewal); codespaces, AI and PDF scans paid in credits",
+  "checked_on": "2026-12-07 (feature and pricing recheck; full pass 2026-09-30)",
+  "source_note": "Checked against oyren.ai llms.txt, the codespaces, plans, platforms and feature pages (cloud computer, kanban, supervised loops, MCP server, second brain), two guides, a use-case page and two blog posts. Desktop download links redirect to the homepage. No public repo found. Not tried here. Feature rows and pricing rechecked 2026-12-07 against llms.txt, the plans, codespaces, GitHub, MCP servers, kanban, desktop, iPad, platforms, business, devices and FAQ pages and two blog posts: 5 cells updated (permission prompts, OS, tablet apps, teams, cost) plus the where-agents-run and licence notes; other rows unchanged.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -21,8 +21,8 @@
       "mark": "yes"
     },
     "approve_deny_prompt": {
-      "value": "Not in its docs; agents run with prompts skipped",
-      "mark": "undocumented"
+      "value": "Agents run with permission prompts skipped",
+      "mark": "no"
     },
     "cross_provider_delegation": {
       "value": "Agents hand work to other CLIs in tmux panes on one machine",
@@ -101,7 +101,7 @@
       "mark": "yes"
     },
     "native_mobile_app": {
-      "value": "Tablet apps listed as coming soon",
+      "value": "iPad app planned; phones use the web app",
       "mark": "planned"
     },
     "phone_no_new_app": {
@@ -117,7 +117,7 @@
       "mark": "undocumented"
     },
     "os": {
-      "value": "Any browser; desktop apps listed but downloads not live; tablet apps coming soon",
+      "value": "Any browser; desktop and iPad apps planned, not shipped",
       "mark": "info"
     },
     "app_shell": {
@@ -145,7 +145,7 @@
       "mark": "no"
     },
     "license_cost": {
-      "value": "Closed source; free plan, Pro $2.99/month; codespaces from about $0.17/hour",
+      "value": "Closed source; free plan, Pro $35.88/year; codespaces $0.18/hour",
       "mark": "info"
     },
     "extensibility": {
@@ -153,7 +153,7 @@
       "mark": "partial"
     },
     "teams_multiuser": {
-      "value": "Shared workspaces; no team plan",
+      "value": "Shared team workspaces; business setup on request",
       "mark": "partial"
     },
     "stability_maturity": {

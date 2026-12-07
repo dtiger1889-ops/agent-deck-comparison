@@ -2,10 +2,10 @@
   "name": "Google Antigravity",
   "url": "https://antigravity.google",
   "category": "agent manager",
-  "where_agents_run": "your machine (projects, local folders or git worktrees, optional WSL connection on Windows), driven from any browser or phone through its Remote Control web page",
+  "where_agents_run": "your machine (projects, local folders or git worktrees, optional WSL connection on Windows), a remote Linux host over SSH, or Google-managed Remote Agents (Pro and Ultra, rolling out); driven from any browser or phone through its Remote Control web page",
   "license": "Proprietary, closed source; free tier plus paid Google AI plans",
-  "checked_on": "2026-10-22 (change-report recheck of maturity; full pass 2026-09-29)",
-  "source_note": "Docs-verified: official docs, changelog, launch blog and download page read; installer sizes and app shell read from the v2.18.1 downloads; not installed or run. Maturity rechecked 2026-10-18 against the changelog (v2.24.0, 2026-10-15). Maturity rechecked 2026-10-22 against the changelog (v2.25.0, 2026-10-20).",
+  "checked_on": "2026-12-07 (feature recheck through v2.38.0; full pass 2026-09-29)",
+  "source_note": "Docs-verified: official docs, changelog, launch blog and download page read; installer sizes and app shell read from the v2.18.1 downloads; not installed or run. Maturity rechecked 2026-10-18 against the changelog (v2.24.0, 2026-10-15). Maturity rechecked 2026-10-22 against the changelog (v2.25.0, 2026-10-20). Feature rows rechecked 2026-12-07 against the changelog (v2.25.0 to v2.38.0), llms.txt and the docs pages for SSH, Remote Control, Remote Agents, Swarm, Teamwork, Settings, Voice mode, Models, SDK overview and the download page: 9 cells updated (SSH hosts in the desktop app, Teamwork and Swarm, font size, built-in browser, voice mode, Googlebook, context gauge, MCP apps); other rows unchanged.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -53,12 +53,12 @@
       "mark": "undocumented"
     },
     "builtin_editors_browser": {
-      "value": "Agent-driven browser; no code editor",
+      "value": "Built-in browser and file viewers; no code editor",
       "mark": "partial"
     },
     "appearance_control": {
-      "value": "Theme only; no font setting",
-      "mark": "partial"
+      "value": "Themes, panel layouts and a font size setting",
+      "mark": "yes"
     },
     "usage_hud": {
       "value": "Weekly and five-hour quota left, per model family",
@@ -89,11 +89,11 @@
       "mark": "yes"
     },
     "planner_orchestrator": {
-      "value": "Splits work into subagents; team mode in preview",
+      "value": "/teamwork orchestrator splits projects; /swarm in preview",
       "mark": "yes"
     },
     "agent_to_agent_messaging": {
-      "value": "Preview team mode, through shared artifacts",
+      "value": "Swarm workers talk on a shared board (preview)",
       "mark": "experimental"
     },
     "knowledge_base": {
@@ -109,15 +109,15 @@
       "mark": "yes"
     },
     "remote_ssh": {
-      "value": "Command-line version over SSH; not the desktop app",
-      "mark": "partial"
+      "value": "Desktop app runs projects on a remote Linux host",
+      "mark": "yes"
     },
     "voice_input": {
-      "value": "Built-in dictation that strips filler words",
+      "value": "Dictation plus a Gemini Live voice mode",
       "mark": "yes"
     },
     "os": {
-      "value": "Windows, macOS, Linux; phone or browser via web page",
+      "value": "Windows, macOS, Linux, Googlebook; phone via web page",
       "mark": "info"
     },
     "app_shell": {
@@ -149,7 +149,7 @@
       "mark": "info"
     },
     "extensibility": {
-      "value": "Plugin marketplace, hooks, Python SDK in preview",
+      "value": "Plugin marketplace, hooks, MCP apps, Python SDK",
       "mark": "yes"
     },
     "teams_multiuser": {
@@ -157,7 +157,7 @@
       "mark": "partial"
     },
     "stability_maturity": {
-      "value": "Version 2.25; 2.0 launched May 2026; parts in preview",
+      "value": "Version 2.38; 2.0 launched May 2026; parts in preview",
       "mark": "info"
     },
     "notable_extras": {
@@ -169,7 +169,7 @@
       "mark": "info"
     },
     "agent_context_view": {
-      "value": "Lists files the agent edited; context panel only in its CLI",
+      "value": "Lists edited files; context gauge; no read list",
       "mark": "partial"
     }
   },

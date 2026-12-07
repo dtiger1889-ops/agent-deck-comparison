@@ -2,10 +2,10 @@
   "name": "Claude Desktop",
   "url": "https://claude.com/download",
   "category": "agent manager",
-  "where_agents_run": "your machine (local, SSH, or WSL sessions) + Anthropic-managed cloud sessions; your phone reaches it through Dispatch and the Claude mobile app",
-  "license": "Subscription: Pro $17-20/mo, Max $100-200/mo, Team $20-100/seat/mo (5-seat minimum), Enterprise $20/seat/mo plus API-rate usage",
-  "checked_on": "2026-09-29 (docs pass)",
-  "source_note": "Checked against code.claude.com/docs/en/desktop (the Code tab reference), support.claude.com (Cowork, install, voice), and claude.com/pricing. Not installed or run here.",
+  "where_agents_run": "your machine (local, SSH, or WSL sessions) + Anthropic-managed cloud sessions; your phone reaches it through Remote Control and the Claude mobile app",
+  "license": "Subscription: Pro $17-20/mo, Max $100/mo, Ultra $200/mo, Team $20-125/seat/mo (2 to 150 people), Enterprise $20/seat/mo plus API-rate usage",
+  "checked_on": "2026-12-07 (feature recheck; full pass 2026-09-29)",
+  "source_note": "Checked against code.claude.com/docs/en/desktop (the Code tab reference), support.claude.com (Cowork, install, voice), and claude.com/pricing. Not installed or run here. Feature rows rechecked 2026-12-07 against code.claude.com/docs/en/desktop, desktop-quickstart, desktop-linux, desktop-scheduled-tasks, claude-projects, workflows, remote-control, mobile, platforms, errors and interactive-mode pages and claude.com/pricing: 9 cells updated (Dispatch being retired, Projects in beta, workflows, usage-limit wait, phone push through Remote Control, memory, Windows SSH hosts, mods, computer use no longer preview on Pro, Max and Ultra) plus the plan prices and phone route; other rows unchanged.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -17,7 +17,7 @@
       "mark": "info"
     },
     "needs_you_signal": {
-      "value": "Desktop notification; phone push via Dispatch",
+      "value": "Desktop notification; phone push via Remote Control",
       "mark": "yes"
     },
     "approve_deny_prompt": {
@@ -25,12 +25,12 @@
       "mark": "yes"
     },
     "cross_provider_delegation": {
-      "value": "Dispatch hands off in one sidebar; only Claude",
+      "value": "Sessions Claude starts show in one sidebar; Claude only",
       "mark": "partial"
     },
     "always_on_assistant": {
-      "value": "Dispatch, a standing chat you can message any time",
-      "mark": "yes"
+      "value": "Project chat takes work any time (beta); Dispatch retiring",
+      "mark": "experimental"
     },
     "conversation_gui_view": {
       "value": "Transcript views with tool calls summarized",
@@ -69,8 +69,8 @@
       "mark": "undocumented"
     },
     "limit_governor": {
-      "value": "Not in its docs (checked 2026-09-29)",
-      "mark": "undocumented"
+      "value": "Waits at a usage limit, resumes after reset; no early pause",
+      "mark": "partial"
     },
     "account_hotswap": {
       "value": "Not in its docs (checked 2026-09-29)",
@@ -89,16 +89,16 @@
       "mark": "yes"
     },
     "planner_orchestrator": {
-      "value": "Multi-step work in one session; no planner",
-      "mark": "partial"
+      "value": "Workflows run many subagents; Projects split work (beta)",
+      "mark": "yes"
     },
     "agent_to_agent_messaging": {
       "value": "Sessions can list, check on and message each other",
       "mark": "yes"
     },
     "knowledge_base": {
-      "value": "Not in its docs (checked 2026-09-29)",
-      "mark": "undocumented"
+      "value": "CLAUDE.md, auto memory, project memory; no notes store",
+      "mark": "partial"
     },
     "native_mobile_app": {
       "value": "Claude iOS and Android app",
@@ -109,7 +109,7 @@
       "mark": "yes"
     },
     "remote_ssh": {
-      "value": "Runs Claude Code on a remote Linux or Mac machine",
+      "value": "Runs Claude Code on a remote Linux, Mac or Windows machine",
       "mark": "yes"
     },
     "voice_input": {
@@ -149,7 +149,7 @@
       "mark": "info"
     },
     "extensibility": {
-      "value": "Connectors, plugins, MCP servers and hooks",
+      "value": "Connectors, plugins, mods, MCP servers and hooks",
       "mark": "yes"
     },
     "teams_multiuser": {
@@ -161,7 +161,7 @@
       "mark": "info"
     },
     "notable_extras": {
-      "value": "Works your other apps (preview); scheduled tasks",
+      "value": "Works your other apps; scheduled tasks",
       "mark": "info"
     },
     "requirements": {

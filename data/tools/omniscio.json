@@ -3,9 +3,9 @@
   "url": "https://omniscio.com",
   "category": "agent manager",
   "where_agents_run": "your machine, or a remote host over SSH per session; optionally a session's file and command tools in Archil cloud machines (your own Archil account); Devin runs in Cognition's cloud; phone reaches it via browser (same Wi-Fi, or Tailscale)",
-  "license": "Closed source; free plan, Pro $15/month or $144/year (early access free)",
-  "checked_on": "2026-10-19 (change-report recheck of where agents run; full pass 2026-09-30)",
-  "source_note": "Checked against docs.omniscio.com (full docs page, v0.1.108), its features, roadmap, download, EULA and terms pages, the homepage, and installer file sizes. No public source repo. Not installed or run here. Rechecked 2026-10-19: where agents run against its Archil workspace docs page (docs.omniscio.com/library/archil-workspace.html).",
+  "license": "Closed source; free plan, Pro $20/month or $192/year; AI usage billed by your own provider account or key",
+  "checked_on": "2026-12-07 (feature recheck against docs and site as of v0.1.138; full pass 2026-09-30)",
+  "source_note": "Checked against docs.omniscio.com (full docs page, v0.1.108), its features, roadmap, download, EULA and terms pages, the homepage, and installer file sizes. No public source repo. Not installed or run here. Rechecked 2026-10-19: where agents run against its Archil workspace docs page (docs.omniscio.com/library/archil-workspace.html). Feature rows rechecked 2026-12-07 against the docs library index and its pages on switching providers, ACP agents, Devin, phone access, SSH Remote, Archil, multiple Claude accounts, usage forecast, model limits, rate-limited sessions, Omni, Chief of Staff, Vault agent tools and system requirements, plus omniscio.com pricing, download and features pages and installer sizes for v0.1.138: 8 cells updated (coding agents, account switching, limits, standing assistant, teams, price, download size, requirements); other rows unchanged.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -13,7 +13,7 @@
       "mark": "yes"
     },
     "harness_count": {
-      "value": "20",
+      "value": "15 agent programs, plus any ACP agent",
       "mark": "info"
     },
     "needs_you_signal": {
@@ -29,8 +29,8 @@
       "mark": "yes"
     },
     "always_on_assistant": {
-      "value": "Voice assistant (off by default) and ask-about-this-page",
-      "mark": "partial"
+      "value": "Omni project-manager chat (off by default); voice assistant",
+      "mark": "yes"
     },
     "conversation_gui_view": {
       "value": "Chat view with plain-English rewrite of replies",
@@ -69,12 +69,12 @@
       "mark": "yes"
     },
     "limit_governor": {
-      "value": "Waits at a limit and resumes after reset; no early pause",
+      "value": "Resumes after reset or on a backup model; no early pause",
       "mark": "partial"
     },
     "account_hotswap": {
-      "value": "Several Claude logins; switches when one hits its limit",
-      "mark": "yes"
+      "value": "One Claude account at a time; pooling closed to new installs",
+      "mark": "no"
     },
     "vault_task_source": {
       "value": "Opens your Obsidian vault; tasks live in its own lists",
@@ -133,7 +133,7 @@
       "mark": "info"
     },
     "download_size": {
-      "value": "v0.1.108: 461 MB Windows setup, 570-577 MB macOS dmg, 579 MB Linux AppImage",
+      "value": "v0.1.138: 460 MB Windows setup, 631-640 MB macOS dmg, 600 MB Linux AppImage",
       "mark": "info"
     },
     "ram_vs_claude_desktop": {
@@ -145,7 +145,7 @@
       "mark": "no"
     },
     "license_cost": {
-      "value": "Closed source; Free plan, Pro $15/month; early access free",
+      "value": "Closed source; Free plan, Pro $20/month or $192/year",
       "mark": "info"
     },
     "extensibility": {
@@ -153,11 +153,11 @@
       "mark": "yes"
     },
     "teams_multiuser": {
-      "value": "Team chat and shared workspaces; SSO not yet, SCIM off",
+      "value": "Team chat, shared workspaces, members; no SSO in its docs",
       "mark": "partial"
     },
     "stability_maturity": {
-      "value": "v0.1.108, early access, releases since April 2026",
+      "value": "v0.1.138, early access, releases since April 2026",
       "mark": "info"
     },
     "notable_extras": {
@@ -165,7 +165,7 @@
       "mark": "info"
     },
     "requirements": {
-      "value": "A Claude login or API key; 16 GB RAM recommended",
+      "value": "A Claude or other agent login, or an API key; 16 GB RAM",
       "mark": "info"
     },
     "agent_context_view": {

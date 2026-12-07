@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "your machine, plus remote machines over SSH (sessions can keep running there after you disconnect) and WSL",
   "license": "Apache-2.0, free",
-  "checked_on": "2026-09-29 (repo/docs pass)",
-  "source_note": "Checked against its README, ROADMAP.md, docs/ folder (docs.waveterm.dev source), source code at commit c58bf7f (2026-09-25), latest release (v0.14.5) and waveterm.dev. Not installed or run here.",
+  "checked_on": "2026-12-07 (feature recheck through the v0.14.6 notes; full pass 2026-09-29)",
+  "source_note": "Checked against its README, ROADMAP.md, docs/ folder (docs.waveterm.dev source), source code at commit c58bf7f (2026-09-25), latest release (v0.14.5) and waveterm.dev. Not installed or run here. Feature rows rechecked 2026-12-07 against the README, the docs release notes (v0.14.6, 2026-12-04), the Wave AI pages and the repo's commits since 2026-09-29: the Wave-hosted AI is gone, so its AI panel now runs only on your own keys or local models; 2 cells updated; other rows unchanged.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -61,7 +61,7 @@
       "mark": "yes"
     },
     "usage_hud": {
-      "value": "None; only its own AI panel's allowance",
+      "value": "None",
       "mark": "no"
     },
     "burn_rate_forecast": {
@@ -145,7 +145,7 @@
       "mark": "no"
     },
     "license_cost": {
-      "value": "Apache-2.0, free; AI panel has free beta credits",
+      "value": "Apache-2.0, free; AI panel uses your own keys",
       "mark": "info"
     },
     "extensibility": {

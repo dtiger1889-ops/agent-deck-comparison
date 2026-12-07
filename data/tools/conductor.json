@@ -4,16 +4,16 @@
   "category": "agent manager",
   "where_agents_run": "your Mac, or Conductor's cloud sandboxes (paid plans), which keep running after you close the app",
   "license": "Closed source; free, Pro $50/month, Teams $60 per user per month",
-  "checked_on": "2026-10-16 (change-report recheck of maturity; full pass 2026-09-30)",
-  "source_note": "Checked against conductor.build/llms-full.txt (all docs, pricing and FAQ pages), the homepage, the changelog index and the 0.77-0.89 release notes, the installer file sizes (v0.89.2), and a June 2026 engineering write-up on performance.dev for the app shell. No public source repo. Not installed or run here. Rechecked 2026-10-16: maturity against the 0.91.0 changelog entry.",
+  "checked_on": "2026-12-07 (feature recheck through 0.104.1; full pass 2026-09-30)",
+  "source_note": "Checked against conductor.build/llms-full.txt (all docs, pricing and FAQ pages), the homepage, the changelog index and the 0.77-0.89 release notes, the installer file sizes (v0.89.2), and a June 2026 engineering write-up on performance.dev for the app shell. No public source repo. Not installed or run here. Rechecked 2026-10-16: maturity against the 0.91.0 changelog entry. Feature rows rechecked 2026-12-07 against conductor.build/llms-full.txt (install, FAQ, cloud FAQ, harnesses, Remote Control, Big Terminal Mode), the homepage and the 0.90.0-0.104.1 release notes: 14 cells updated (Muse Code and Antigravity agents, agents that start and message other agents, iPhone app and Mac remote control, auto-resume at usage limits, on-device dictation, themes, cost display, Electron in place of Tauri, background service); other rows unchanged. Maturity and pricing not rechecked in this pass.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
-      "value": "Claude Code, Codex, Cursor, OpenCode side by side",
+      "value": "Claude Code, Codex, Cursor, OpenCode, Muse, Antigravity",
       "mark": "yes"
     },
     "harness_count": {
-      "value": "4 in chat; Amp, Pi, Copilot, Gemini as terminal presets",
+      "value": "6 in chat; Amp, Copilot, Gemini as terminal presets",
       "mark": "info"
     },
     "needs_you_signal": {
@@ -25,8 +25,8 @@
       "mark": "yes"
     },
     "cross_provider_delegation": {
-      "value": "Mixed agents in one workspace; hand-off only in cloud",
-      "mark": "partial"
+      "value": "Agents start chats with other agents, all in one sidebar",
+      "mark": "yes"
     },
     "always_on_assistant": {
       "value": "Not in its docs (checked 2026-09-30)",
@@ -57,11 +57,11 @@
       "mark": "yes"
     },
     "appearance_control": {
-      "value": "Light and dark modes, zoom; no font setting found",
+      "value": "Preset and custom themes, zoom; no font setting found",
       "mark": "partial"
     },
     "usage_hud": {
-      "value": "Claude and Codex account limits and resets",
+      "value": "Claude and Codex limits and resets; cost per chat",
       "mark": "yes"
     },
     "burn_rate_forecast": {
@@ -69,8 +69,8 @@
       "mark": "undocumented"
     },
     "limit_governor": {
-      "value": "Not in its docs (checked 2026-09-30)",
-      "mark": "undocumented"
+      "value": "Resumes Claude and Codex chats after a limit resets",
+      "mark": "partial"
     },
     "account_hotswap": {
       "value": "Not in its docs (checked 2026-09-30)",
@@ -89,20 +89,20 @@
       "mark": "yes"
     },
     "planner_orchestrator": {
-      "value": "Plan Mode per chat; you split the work yourself",
+      "value": "Plan Mode; agents can start workspaces for parts; no planner",
       "mark": "partial"
     },
     "agent_to_agent_messaging": {
-      "value": "Agents can prompt other sessions via its MCP, cloud only",
-      "mark": "partial"
+      "value": "Agents message other chats and wait for replies",
+      "mark": "yes"
     },
     "knowledge_base": {
       "value": "Per-workspace .context folder for notes and hand-offs",
       "mark": "partial"
     },
     "native_mobile_app": {
-      "value": "iOS app marked Soon on its homepage",
-      "mark": "planned"
+      "value": "iPhone app; drives your Mac's chats (experimental)",
+      "mark": "yes"
     },
     "phone_no_new_app": {
       "value": "Not in its docs (checked 2026-09-30)",
@@ -113,15 +113,15 @@
       "mark": "partial"
     },
     "voice_input": {
-      "value": "Not in its docs (checked 2026-09-30)",
-      "mark": "undocumented"
+      "value": "Apple's on-device dictation; needs macOS 26",
+      "mark": "yes"
     },
     "os": {
-      "value": "macOS only (Apple silicon, Intel); Windows and Linux not yet",
+      "value": "macOS; iPhone app; Windows and Linux not yet",
       "mark": "info"
     },
     "app_shell": {
-      "value": "Tauri (Rust core, macOS WebKit view)",
+      "value": "Electron (moved from Tauri in v0.95)",
       "mark": "info"
     },
     "languages": {
@@ -129,7 +129,7 @@
       "mark": "info"
     },
     "background_process": {
-      "value": "No: local agents stop when the app quits; cloud ones keep going",
+      "value": "Yes: a background service; agents survive app restarts",
       "mark": "info"
     },
     "download_size": {
@@ -137,7 +137,7 @@
       "mark": "info"
     },
     "ram_vs_claude_desktop": {
-      "value": "Small (estimate: Tauri app on the system webview; idle agents shut down)",
+      "value": "Medium (estimate: Electron app)",
       "mark": "info"
     },
     "runs_in_terminal": {
@@ -157,7 +157,7 @@
       "mark": "yes"
     },
     "stability_maturity": {
-      "value": "v0.91.0, releases several times a week since July 2025",
+      "value": "v0.104.1, releases several times a week since July 2025",
       "mark": "info"
     },
     "notable_extras": {

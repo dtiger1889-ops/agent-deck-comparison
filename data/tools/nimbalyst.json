@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "your machine; the iOS app starts and answers sessions that run on your desktop",
   "license": "MIT, free for individuals; Teams $20 per user per month (free during beta)",
-  "checked_on": "2026-11-29 (change-report recheck of maturity; full pass 2026-09-30)",
-  "source_note": "Checked against docs.nimbalyst.com (full text), nimbalyst.com pricing, download, open-source and orchestration pages, the GitHub README, and release notes through v0.79.1. Not installed or run here. Maturity rechecked 2026-10-18 against the v0.81.7 release page. Knowledge base and teams rechecked 2026-10-19 against the Nimbalyst Wiki docs and the v0.81.7 public release notes. Maturity rechecked 2026-11-15 against the v0.83.0 release page. Maturity rechecked 2026-11-29 against the v0.84.5 release page.",
+  "checked_on": "2026-12-07 (feature recheck through v0.84.5; full pass 2026-09-30)",
+  "source_note": "Checked against docs.nimbalyst.com (full text), nimbalyst.com pricing, download, open-source and orchestration pages, the GitHub README, and release notes through v0.79.1. Not installed or run here. Maturity rechecked 2026-10-18 against the v0.81.7 release page. Knowledge base and teams rechecked 2026-10-19 against the Nimbalyst Wiki docs and the v0.81.7 public release notes. Maturity rechecked 2026-11-15 against the v0.83.0 release page. Maturity rechecked 2026-11-29 against the v0.84.5 release page. Feature rows rechecked 2026-12-07 against the README, docs/FEATURE_INVENTORY.md, AI_PROVIDER_TYPES.md, DICTATION.md and ALPHA_FEATURES.md, the public release notes for v0.84.5, the CHANGELOG, the pricing and download pages, the v0.84.5 assets and GitHub's language breakdown: 8 cells updated (coding agents, usage limits, resume at a limit, cloud sandbox sessions, dictation, languages, download size, requirements); other rows unchanged.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -13,7 +13,7 @@
       "mark": "yes"
     },
     "harness_count": {
-      "value": "7: Claude Code and Codex, plus 5 in alpha",
+      "value": "7: Claude Code, Codex, Gemini, plus 4 in alpha",
       "mark": "info"
     },
     "needs_you_signal": {
@@ -61,7 +61,7 @@
       "mark": "partial"
     },
     "usage_hud": {
-      "value": "Claude 5-hour and weekly limits with reset times",
+      "value": "Claude and Codex limits with reset times and weekly history",
       "mark": "yes"
     },
     "burn_rate_forecast": {
@@ -69,8 +69,8 @@
       "mark": "partial"
     },
     "limit_governor": {
-      "value": "Not in its docs (checked 2026-09-30)",
-      "mark": "undocumented"
+      "value": "Opt-in resume after a Claude limit resets; no early pause",
+      "mark": "partial"
     },
     "account_hotswap": {
       "value": "Not in its docs (checked 2026-09-30)",
@@ -109,12 +109,12 @@
       "mark": "no"
     },
     "remote_ssh": {
-      "value": "Not in its docs (checked 2026-09-30)",
-      "mark": "undocumented"
+      "value": "Sessions in your own Cloudflare sandbox; no SSH",
+      "mark": "partial"
     },
     "voice_input": {
-      "value": "Voice Mode on desktop and iPhone, alpha, needs an OpenAI key",
-      "mark": "experimental"
+      "value": "Dictation in chat and editors; Voice Mode in alpha",
+      "mark": "yes"
     },
     "os": {
       "value": "macOS, Windows, Linux; iPhone app",
@@ -125,7 +125,7 @@
       "mark": "info"
     },
     "languages": {
-      "value": "TypeScript (Electron), Swift for iOS, Kotlin for Android; GitHub percentages not checked",
+      "value": "TypeScript ~90%, Swift ~4% (iOS), Kotlin ~2% (Android)",
       "mark": "info"
     },
     "background_process": {
@@ -133,7 +133,7 @@
       "mark": "info"
     },
     "download_size": {
-      "value": "v0.79.1: 419 MB Windows, 492-708 MB macOS, 571-784 MB Linux",
+      "value": "v0.84.5: 486 MB Windows, 580-827 MB macOS, 502-633 MB Linux",
       "mark": "info"
     },
     "ram_vs_claude_desktop": {
@@ -165,7 +165,7 @@
       "mark": "info"
     },
     "requirements": {
-      "value": "Installer only; Claude or ChatGPT plan login, or an API key",
+      "value": "Installer (macOS 13+); Claude or ChatGPT login, or an API key",
       "mark": "info"
     },
     "agent_context_view": {
@@ -173,5 +173,5 @@
       "mark": "partial"
     }
   },
-  "github_stars": 1803
+  "github_stars": 2151
 }

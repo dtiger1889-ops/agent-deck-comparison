@@ -3,9 +3,9 @@
   "url": "https://usespaces.dev",
   "category": "agent manager",
   "where_agents_run": "your Mac, plus any other Mac or Linux server you pair over SSH; a background service on each machine keeps agents running when the app is closed",
-  "license": "MIT, free on Mac and Linux; iPhone app in invite-only TestFlight",
-  "checked_on": "2026-11-29 (change-report recheck of maturity; full pass 2026-10-06)",
-  "source_note": "Checked against usespaces.dev (home page and FAQ), the GitHub repo yogesh-dhande/spaces (licence, languages, latest release v0.21.0) and a feature list the developer posted asking to be added. Not tried here (macOS only). Supported agents rechecked 2026-10-31 against its README. Maturity rechecked 2026-11-15 against the v0.24.0 release page. Maturity rechecked 2026-11-22 against the v0.25.1 release page. Maturity rechecked 2026-11-29 against the v0.26.0 release page.",
+  "license": "MIT, free on Mac and Linux; iPhone and iPad app on the App Store, a yearly subscription with a one-week free trial",
+  "checked_on": "2026-12-07 (feature recheck through v0.26.0; full pass 2026-10-06)",
+  "source_note": "Checked against usespaces.dev (home page and FAQ), the GitHub repo yogesh-dhande/spaces (licence, languages, latest release v0.21.0) and a feature list the developer posted asking to be added. Not tried here (macOS only). Supported agents rechecked 2026-10-31 against its README. Maturity rechecked 2026-11-15 against the v0.24.0 release page. Maturity rechecked 2026-11-22 against the v0.25.1 release page. Maturity rechecked 2026-11-29 against the v0.26.0 release page. Feature rows rechecked 2026-12-07 against the README, usespaces.dev (home page, iPhone app, Settings, Prompts and Agent status docs), the v0.26.0 assets, GitHub's language breakdown and the release notes since 2026-10-06: 9 cells updated (App Store iPhone and iPad app, iPhone notifications, saved prompts, appearance, OS, languages, download size, cost); other rows unchanged.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -17,7 +17,7 @@
       "mark": "info"
     },
     "needs_you_signal": {
-      "value": "One Alerts list of agents waiting on you or done, across every machine",
+      "value": "One Alerts list across every machine; iPhone notifications",
       "mark": "yes"
     },
     "approve_deny_prompt": {
@@ -49,15 +49,15 @@
       "mark": "undocumented"
     },
     "saved_prompt_library": {
-      "value": "Automations save a prompt that starts an agent on demand or on a schedule; no library",
-      "mark": "partial"
+      "value": "Saved prompts on Mac and iPhone, copied into any terminal",
+      "mark": "yes"
     },
     "builtin_editors_browser": {
       "value": "Editor with a diff view (comment a line, send it to the agent) and Chrome browser sessions",
       "mark": "yes"
     },
     "appearance_control": {
-      "value": "Configurable keyboard shortcuts; themes not in its docs",
+      "value": "Light or dark on Mac; iPhone theme and terminal font size",
       "mark": "partial"
     },
     "usage_hud": {
@@ -101,8 +101,8 @@
       "mark": "undocumented"
     },
     "native_mobile_app": {
-      "value": "iPhone app in invite-only TestFlight",
-      "mark": "partial"
+      "value": "iPhone and iPad app on the App Store, paid yearly",
+      "mark": "yes"
     },
     "phone_no_new_app": {
       "value": "Phone access is the iPhone app",
@@ -117,7 +117,7 @@
       "mark": "undocumented"
     },
     "os": {
-      "value": "macOS 14+; Linux servers with systemd (Ubuntu, Debian, Fedora, AlmaLinux) as remote machines; iPhone beta",
+      "value": "macOS 14+; Linux servers as remote machines; iPhone and iPad (iOS 17+)",
       "mark": "info"
     },
     "app_shell": {
@@ -125,7 +125,7 @@
       "mark": "info"
     },
     "languages": {
-      "value": "Swift ~82% (8 languages in all)",
+      "value": "Swift ~80% (9 languages in all)",
       "mark": "info"
     },
     "background_process": {
@@ -133,7 +133,7 @@
       "mark": "info"
     },
     "download_size": {
-      "value": "v0.21.0: 135 MB DMG",
+      "value": "v0.26.0: 145 MB DMG",
       "mark": "info"
     },
     "ram_vs_claude_desktop": {
@@ -145,7 +145,7 @@
       "mark": "no"
     },
     "license_cost": {
-      "value": "MIT, free; uses your own agent subscriptions",
+      "value": "MIT, free; iPhone app is a yearly subscription",
       "mark": "info"
     },
     "extensibility": {
@@ -173,5 +173,5 @@
       "mark": "no"
     }
   },
-  "github_stars": 4
+  "github_stars": 5
 }

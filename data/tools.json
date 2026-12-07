@@ -1503,18 +1503,18 @@
       "name": "agent-manager",
       "url": "https://github.com/wainmann/agent-manager",
       "category": "agent manager",
-      "where_agents_run": "your machine, each agent in its own tmux session (psmux on Windows)",
+      "where_agents_run": "your machine, each agent in its own tmux session (psmux on Windows), plus Linux or Mac machines you add over SSH",
       "license": "Apache-2.0, free",
-      "checked_on": "2026-11-08 (change-report recheck of the repo link; full pass 2026-09-29)",
-      "source_note": "Repo-verified: README, docs/, release assets, go.mod and source read; not installed. Rechecked 2026-10-16: native Windows and download sizes against the v0.42.0 release. Rechecked 2026-10-19: saved prompts and the agent list against the README and docs/usage.md. Rechecked 2026-10-22: agent count (Cursor CLI added) against the README. Rechecked 2026-11-08: the repo moved to wainmann/agent-manager, per its v0.48.1 release page and README.",
+      "checked_on": "2026-12-07 (feature recheck through v0.50.0; full pass 2026-09-29)",
+      "source_note": "Repo-verified: README, docs/, release assets, go.mod and source read; not installed. Rechecked 2026-10-16: native Windows and download sizes against the v0.42.0 release. Rechecked 2026-10-19: saved prompts and the agent list against the README and docs/usage.md. Rechecked 2026-10-22: agent count (Cursor CLI added) against the README. Rechecked 2026-11-08: the repo moved to wainmann/agent-manager, per its v0.48.1 release page and README. Feature rows rechecked 2026-12-07 against the README, docs/usage.md, configuration.md, ssh-connections.md, notifications.md, install.md, the v0.50.0 assets, GitHub's language breakdown and the release notes since 2026-09-29: 9 cells updated (14 agents, SSH connections to other machines, environment profiles for a second account, lifecycle hooks, 18 themes, download size, languages, headless manager); other rows unchanged.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
-          "value": "Twelve CLI agents in one list, each in tmux",
+          "value": "14 CLI agents in one list, each in tmux",
           "mark": "yes"
         },
         "harness_count": {
-          "value": "12 named, plus plain shell tabs",
+          "value": "14 named, plus plain shell tabs",
           "mark": "info"
         },
         "needs_you_signal": {
@@ -1558,7 +1558,7 @@
           "mark": "partial"
         },
         "appearance_control": {
-          "value": "17 color themes; no font setting",
+          "value": "18 color themes, can follow OS light or dark; no font",
           "mark": "partial"
         },
         "usage_hud": {
@@ -1574,8 +1574,8 @@
           "mark": "no"
         },
         "account_hotswap": {
-          "value": "Not in its docs (checked 2026-09-29)",
-          "mark": "undocumented"
+          "value": "Env profiles point a session at a second account",
+          "mark": "partial"
         },
         "vault_task_source": {
           "value": "Not in its docs (checked 2026-09-29)",
@@ -1610,8 +1610,8 @@
           "mark": "undocumented"
         },
         "remote_ssh": {
-          "value": "Runs on a machine you SSH into; can't manage another",
-          "mark": "partial"
+          "value": "Linux or Mac hosts' sessions join the list over SSH",
+          "mark": "yes"
         },
         "voice_input": {
           "value": "Not in its docs (checked 2026-09-29)",
@@ -1626,15 +1626,15 @@
           "mark": "info"
         },
         "languages": {
-          "value": "Go ~99.8%",
+          "value": "Go ~98%",
           "mark": "info"
         },
         "background_process": {
-          "value": "Its own tmux server; no separate daemon",
+          "value": "Its own tmux server; optional headless manager",
           "mark": "info"
         },
         "download_size": {
-          "value": "8-9 MB archive for macOS, Linux and Windows",
+          "value": "13-15 MB archive for macOS, Linux and Windows",
           "mark": "info"
         },
         "ram_vs_claude_desktop": {
@@ -1650,7 +1650,7 @@
           "mark": "info"
         },
         "extensibility": {
-          "value": "MCP server and CLI commands; no plugin system",
+          "value": "MCP server, CLI and event hooks; no plugin system",
           "mark": "partial"
         },
         "teams_multiuser": {
@@ -2388,10 +2388,10 @@
       "name": "Claude Desktop",
       "url": "https://claude.com/download",
       "category": "agent manager",
-      "where_agents_run": "your machine (local, SSH, or WSL sessions) + Anthropic-managed cloud sessions; your phone reaches it through Dispatch and the Claude mobile app",
-      "license": "Subscription: Pro $17-20/mo, Max $100-200/mo, Team $20-100/seat/mo (5-seat minimum), Enterprise $20/seat/mo plus API-rate usage",
-      "checked_on": "2026-09-29 (docs pass)",
-      "source_note": "Checked against code.claude.com/docs/en/desktop (the Code tab reference), support.claude.com (Cowork, install, voice), and claude.com/pricing. Not installed or run here.",
+      "where_agents_run": "your machine (local, SSH, or WSL sessions) + Anthropic-managed cloud sessions; your phone reaches it through Remote Control and the Claude mobile app",
+      "license": "Subscription: Pro $17-20/mo, Max $100/mo, Ultra $200/mo, Team $20-125/seat/mo (2 to 150 people), Enterprise $20/seat/mo plus API-rate usage",
+      "checked_on": "2026-12-07 (feature recheck; full pass 2026-09-29)",
+      "source_note": "Checked against code.claude.com/docs/en/desktop (the Code tab reference), support.claude.com (Cowork, install, voice), and claude.com/pricing. Not installed or run here. Feature rows rechecked 2026-12-07 against code.claude.com/docs/en/desktop, desktop-quickstart, desktop-linux, desktop-scheduled-tasks, claude-projects, workflows, remote-control, mobile, platforms, errors and interactive-mode pages and claude.com/pricing: 9 cells updated (Dispatch being retired, Projects in beta, workflows, usage-limit wait, phone push through Remote Control, memory, Windows SSH hosts, mods, computer use no longer preview on Pro, Max and Ultra) plus the plan prices and phone route; other rows unchanged.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -2403,7 +2403,7 @@
           "mark": "info"
         },
         "needs_you_signal": {
-          "value": "Desktop notification; phone push via Dispatch",
+          "value": "Desktop notification; phone push via Remote Control",
           "mark": "yes"
         },
         "approve_deny_prompt": {
@@ -2411,12 +2411,12 @@
           "mark": "yes"
         },
         "cross_provider_delegation": {
-          "value": "Dispatch hands off in one sidebar; only Claude",
+          "value": "Sessions Claude starts show in one sidebar; Claude only",
           "mark": "partial"
         },
         "always_on_assistant": {
-          "value": "Dispatch, a standing chat you can message any time",
-          "mark": "yes"
+          "value": "Project chat takes work any time (beta); Dispatch retiring",
+          "mark": "experimental"
         },
         "conversation_gui_view": {
           "value": "Transcript views with tool calls summarized",
@@ -2455,8 +2455,8 @@
           "mark": "undocumented"
         },
         "limit_governor": {
-          "value": "Not in its docs (checked 2026-09-29)",
-          "mark": "undocumented"
+          "value": "Waits at a usage limit, resumes after reset; no early pause",
+          "mark": "partial"
         },
         "account_hotswap": {
           "value": "Not in its docs (checked 2026-09-29)",
@@ -2475,16 +2475,16 @@
           "mark": "yes"
         },
         "planner_orchestrator": {
-          "value": "Multi-step work in one session; no planner",
-          "mark": "partial"
+          "value": "Workflows run many subagents; Projects split work (beta)",
+          "mark": "yes"
         },
         "agent_to_agent_messaging": {
           "value": "Sessions can list, check on and message each other",
           "mark": "yes"
         },
         "knowledge_base": {
-          "value": "Not in its docs (checked 2026-09-29)",
-          "mark": "undocumented"
+          "value": "CLAUDE.md, auto memory, project memory; no notes store",
+          "mark": "partial"
         },
         "native_mobile_app": {
           "value": "Claude iOS and Android app",
@@ -2495,7 +2495,7 @@
           "mark": "yes"
         },
         "remote_ssh": {
-          "value": "Runs Claude Code on a remote Linux or Mac machine",
+          "value": "Runs Claude Code on a remote Linux, Mac or Windows machine",
           "mark": "yes"
         },
         "voice_input": {
@@ -2535,7 +2535,7 @@
           "mark": "info"
         },
         "extensibility": {
-          "value": "Connectors, plugins, MCP servers and hooks",
+          "value": "Connectors, plugins, mods, MCP servers and hooks",
           "mark": "yes"
         },
         "teams_multiuser": {
@@ -2547,7 +2547,7 @@
           "mark": "info"
         },
         "notable_extras": {
-          "value": "Works your other apps (preview); scheduled tasks",
+          "value": "Works your other apps; scheduled tasks",
           "mark": "info"
         },
         "requirements": {
@@ -2567,16 +2567,16 @@
       "category": "agent manager",
       "where_agents_run": "your Mac, or Conductor's cloud sandboxes (paid plans), which keep running after you close the app",
       "license": "Closed source; free, Pro $50/month, Teams $60 per user per month",
-      "checked_on": "2026-10-16 (change-report recheck of maturity; full pass 2026-09-30)",
-      "source_note": "Checked against conductor.build/llms-full.txt (all docs, pricing and FAQ pages), the homepage, the changelog index and the 0.77-0.89 release notes, the installer file sizes (v0.89.2), and a June 2026 engineering write-up on performance.dev for the app shell. No public source repo. Not installed or run here. Rechecked 2026-10-16: maturity against the 0.91.0 changelog entry.",
+      "checked_on": "2026-12-07 (feature recheck through 0.104.1; full pass 2026-09-30)",
+      "source_note": "Checked against conductor.build/llms-full.txt (all docs, pricing and FAQ pages), the homepage, the changelog index and the 0.77-0.89 release notes, the installer file sizes (v0.89.2), and a June 2026 engineering write-up on performance.dev for the app shell. No public source repo. Not installed or run here. Rechecked 2026-10-16: maturity against the 0.91.0 changelog entry. Feature rows rechecked 2026-12-07 against conductor.build/llms-full.txt (install, FAQ, cloud FAQ, harnesses, Remote Control, Big Terminal Mode), the homepage and the 0.90.0-0.104.1 release notes: 14 cells updated (Muse Code and Antigravity agents, agents that start and message other agents, iPhone app and Mac remote control, auto-resume at usage limits, on-device dictation, themes, cost display, Electron in place of Tauri, background service); other rows unchanged. Maturity and pricing not rechecked in this pass.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
-          "value": "Claude Code, Codex, Cursor, OpenCode side by side",
+          "value": "Claude Code, Codex, Cursor, OpenCode, Muse, Antigravity",
           "mark": "yes"
         },
         "harness_count": {
-          "value": "4 in chat; Amp, Pi, Copilot, Gemini as terminal presets",
+          "value": "6 in chat; Amp, Copilot, Gemini as terminal presets",
           "mark": "info"
         },
         "needs_you_signal": {
@@ -2588,8 +2588,8 @@
           "mark": "yes"
         },
         "cross_provider_delegation": {
-          "value": "Mixed agents in one workspace; hand-off only in cloud",
-          "mark": "partial"
+          "value": "Agents start chats with other agents, all in one sidebar",
+          "mark": "yes"
         },
         "always_on_assistant": {
           "value": "Not in its docs (checked 2026-09-30)",
@@ -2620,11 +2620,11 @@
           "mark": "yes"
         },
         "appearance_control": {
-          "value": "Light and dark modes, zoom; no font setting found",
+          "value": "Preset and custom themes, zoom; no font setting found",
           "mark": "partial"
         },
         "usage_hud": {
-          "value": "Claude and Codex account limits and resets",
+          "value": "Claude and Codex limits and resets; cost per chat",
           "mark": "yes"
         },
         "burn_rate_forecast": {
@@ -2632,8 +2632,8 @@
           "mark": "undocumented"
         },
         "limit_governor": {
-          "value": "Not in its docs (checked 2026-09-30)",
-          "mark": "undocumented"
+          "value": "Resumes Claude and Codex chats after a limit resets",
+          "mark": "partial"
         },
         "account_hotswap": {
           "value": "Not in its docs (checked 2026-09-30)",
@@ -2652,20 +2652,20 @@
           "mark": "yes"
         },
         "planner_orchestrator": {
-          "value": "Plan Mode per chat; you split the work yourself",
+          "value": "Plan Mode; agents can start workspaces for parts; no planner",
           "mark": "partial"
         },
         "agent_to_agent_messaging": {
-          "value": "Agents can prompt other sessions via its MCP, cloud only",
-          "mark": "partial"
+          "value": "Agents message other chats and wait for replies",
+          "mark": "yes"
         },
         "knowledge_base": {
           "value": "Per-workspace .context folder for notes and hand-offs",
           "mark": "partial"
         },
         "native_mobile_app": {
-          "value": "iOS app marked Soon on its homepage",
-          "mark": "planned"
+          "value": "iPhone app; drives your Mac's chats (experimental)",
+          "mark": "yes"
         },
         "phone_no_new_app": {
           "value": "Not in its docs (checked 2026-09-30)",
@@ -2676,15 +2676,15 @@
           "mark": "partial"
         },
         "voice_input": {
-          "value": "Not in its docs (checked 2026-09-30)",
-          "mark": "undocumented"
+          "value": "Apple's on-device dictation; needs macOS 26",
+          "mark": "yes"
         },
         "os": {
-          "value": "macOS only (Apple silicon, Intel); Windows and Linux not yet",
+          "value": "macOS; iPhone app; Windows and Linux not yet",
           "mark": "info"
         },
         "app_shell": {
-          "value": "Tauri (Rust core, macOS WebKit view)",
+          "value": "Electron (moved from Tauri in v0.95)",
           "mark": "info"
         },
         "languages": {
@@ -2692,7 +2692,7 @@
           "mark": "info"
         },
         "background_process": {
-          "value": "No: local agents stop when the app quits; cloud ones keep going",
+          "value": "Yes: a background service; agents survive app restarts",
           "mark": "info"
         },
         "download_size": {
@@ -2700,7 +2700,7 @@
           "mark": "info"
         },
         "ram_vs_claude_desktop": {
-          "value": "Small (estimate: Tauri app on the system webview; idle agents shut down)",
+          "value": "Medium (estimate: Electron app)",
           "mark": "info"
         },
         "runs_in_terminal": {
@@ -2720,7 +2720,7 @@
           "mark": "yes"
         },
         "stability_maturity": {
-          "value": "v0.91.0, releases several times a week since July 2025",
+          "value": "v0.104.1, releases several times a week since July 2025",
           "mark": "info"
         },
         "notable_extras": {
@@ -3273,10 +3273,10 @@
       "name": "Google Antigravity",
       "url": "https://antigravity.google",
       "category": "agent manager",
-      "where_agents_run": "your machine (projects, local folders or git worktrees, optional WSL connection on Windows), driven from any browser or phone through its Remote Control web page",
+      "where_agents_run": "your machine (projects, local folders or git worktrees, optional WSL connection on Windows), a remote Linux host over SSH, or Google-managed Remote Agents (Pro and Ultra, rolling out); driven from any browser or phone through its Remote Control web page",
       "license": "Proprietary, closed source; free tier plus paid Google AI plans",
-      "checked_on": "2026-10-22 (change-report recheck of maturity; full pass 2026-09-29)",
-      "source_note": "Docs-verified: official docs, changelog, launch blog and download page read; installer sizes and app shell read from the v2.18.1 downloads; not installed or run. Maturity rechecked 2026-10-18 against the changelog (v2.24.0, 2026-10-15). Maturity rechecked 2026-10-22 against the changelog (v2.25.0, 2026-10-20).",
+      "checked_on": "2026-12-07 (feature recheck through v2.38.0; full pass 2026-09-29)",
+      "source_note": "Docs-verified: official docs, changelog, launch blog and download page read; installer sizes and app shell read from the v2.18.1 downloads; not installed or run. Maturity rechecked 2026-10-18 against the changelog (v2.24.0, 2026-10-15). Maturity rechecked 2026-10-22 against the changelog (v2.25.0, 2026-10-20). Feature rows rechecked 2026-12-07 against the changelog (v2.25.0 to v2.38.0), llms.txt and the docs pages for SSH, Remote Control, Remote Agents, Swarm, Teamwork, Settings, Voice mode, Models, SDK overview and the download page: 9 cells updated (SSH hosts in the desktop app, Teamwork and Swarm, font size, built-in browser, voice mode, Googlebook, context gauge, MCP apps); other rows unchanged.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -3324,12 +3324,12 @@
           "mark": "undocumented"
         },
         "builtin_editors_browser": {
-          "value": "Agent-driven browser; no code editor",
+          "value": "Built-in browser and file viewers; no code editor",
           "mark": "partial"
         },
         "appearance_control": {
-          "value": "Theme only; no font setting",
-          "mark": "partial"
+          "value": "Themes, panel layouts and a font size setting",
+          "mark": "yes"
         },
         "usage_hud": {
           "value": "Weekly and five-hour quota left, per model family",
@@ -3360,11 +3360,11 @@
           "mark": "yes"
         },
         "planner_orchestrator": {
-          "value": "Splits work into subagents; team mode in preview",
+          "value": "/teamwork orchestrator splits projects; /swarm in preview",
           "mark": "yes"
         },
         "agent_to_agent_messaging": {
-          "value": "Preview team mode, through shared artifacts",
+          "value": "Swarm workers talk on a shared board (preview)",
           "mark": "experimental"
         },
         "knowledge_base": {
@@ -3380,15 +3380,15 @@
           "mark": "yes"
         },
         "remote_ssh": {
-          "value": "Command-line version over SSH; not the desktop app",
-          "mark": "partial"
+          "value": "Desktop app runs projects on a remote Linux host",
+          "mark": "yes"
         },
         "voice_input": {
-          "value": "Built-in dictation that strips filler words",
+          "value": "Dictation plus a Gemini Live voice mode",
           "mark": "yes"
         },
         "os": {
-          "value": "Windows, macOS, Linux; phone or browser via web page",
+          "value": "Windows, macOS, Linux, Googlebook; phone via web page",
           "mark": "info"
         },
         "app_shell": {
@@ -3420,7 +3420,7 @@
           "mark": "info"
         },
         "extensibility": {
-          "value": "Plugin marketplace, hooks, Python SDK in preview",
+          "value": "Plugin marketplace, hooks, MCP apps, Python SDK",
           "mark": "yes"
         },
         "teams_multiuser": {
@@ -3428,7 +3428,7 @@
           "mark": "partial"
         },
         "stability_maturity": {
-          "value": "Version 2.25; 2.0 launched May 2026; parts in preview",
+          "value": "Version 2.38; 2.0 launched May 2026; parts in preview",
           "mark": "info"
         },
         "notable_extras": {
@@ -3440,7 +3440,7 @@
           "mark": "info"
         },
         "agent_context_view": {
-          "value": "Lists files the agent edited; context panel only in its CLI",
+          "value": "Lists edited files; context gauge; no read list",
           "mark": "partial"
         }
       },
@@ -3627,10 +3627,10 @@
       "name": "Kanzo",
       "url": "https://github.com/emanuele-em/kanzo",
       "category": "other tool we looked at",
-      "where_agents_run": "Wherever you start them; the board runs on your Mac or Linux machine, or one shared machine on a network you trust",
+      "where_agents_run": "Wherever you start them; the board runs on your own computer, or one shared machine on a network you trust",
       "license": "AGPL-3.0, free",
-      "checked_on": "2026-12-07 (recheck of download size and systems; full pass 2026-10-31)",
-      "source_note": "Checked README, license, release assets, language breakdown, and the agent-tool, storage and page code. A small, lightweight task board, not an agent manager: it starts and watches no agents. Your agents connect to it and take cards from it, and it hands each card to one agent at a time. Release 0.2.1. Not installed or run here. Maturity rechecked 2026-11-08 against the v0.4.1 release page. Maturity rechecked 2026-11-15 against the v0.4.2 release page. Maturity rechecked 2026-12-06 against the v0.4.3 release page. Download size and systems rechecked 2026-12-07 against the v0.4.3 release assets and README, which now include a Windows build.",
+      "checked_on": "2026-12-07 (feature recheck through v0.4.3; full pass 2026-10-31)",
+      "source_note": "Checked README, license, release assets, language breakdown, and the agent-tool, storage and page code. A small, lightweight task board, not an agent manager: it starts and watches no agents. Your agents connect to it and take cards from it, and it hands each card to one agent at a time. Release 0.2.1. Not installed or run here. Maturity rechecked 2026-11-08 against the v0.4.1 release page. Maturity rechecked 2026-11-15 against the v0.4.2 release page. Maturity rechecked 2026-12-06 against the v0.4.3 release page. Download size and systems rechecked 2026-12-07 against the v0.4.3 release assets and README, which now include a Windows build. Feature rows rechecked 2026-12-07 against the README, CHANGELOG.md, the release notes for v0.3.0 to v0.4.3 and GitHub's language breakdown: 7 cells updated (escalation alerts, handoff comments between agents, theme setting, board-change feed and others) plus where the board runs; other rows unchanged.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -3642,16 +3642,16 @@
           "mark": "info"
         },
         "needs_you_signal": {
-          "value": "Not in its docs (checked 2026-10-31)",
-          "mark": "undocumented"
+          "value": "Alert when an agent hands you a task; can't see prompts",
+          "mark": "partial"
         },
         "approve_deny_prompt": {
           "value": "Runs no agent sessions, so no prompts reach it",
           "mark": "n/a"
         },
         "cross_provider_delegation": {
-          "value": "Not in its docs (checked 2026-10-31)",
-          "mark": "undocumented"
+          "value": "Handoff note on the card; whichever agent takes it next",
+          "mark": "partial"
         },
         "always_on_assistant": {
           "value": "Not in its docs (checked 2026-10-31)",
@@ -3682,7 +3682,7 @@
           "mark": "undocumented"
         },
         "appearance_control": {
-          "value": "Follows system light or dark; no theme setting found",
+          "value": "Light, dark or system theme setting; fonts not in docs",
           "mark": "partial"
         },
         "usage_hud": {
@@ -3718,8 +3718,8 @@
           "mark": "undocumented"
         },
         "agent_to_agent_messaging": {
-          "value": "Not in its docs (checked 2026-10-31)",
-          "mark": "undocumented"
+          "value": "Only through comments on shared task cards",
+          "mark": "partial"
         },
         "knowledge_base": {
           "value": "Not in its docs (checked 2026-10-31)",
@@ -3750,7 +3750,7 @@
           "mark": "info"
         },
         "languages": {
-          "value": "Rust 65%, JavaScript 23%, HTML 12%",
+          "value": "Rust 71%, JavaScript 21%, HTML 8%",
           "mark": "info"
         },
         "background_process": {
@@ -3762,7 +3762,7 @@
           "mark": "info"
         },
         "ram_vs_claude_desktop": {
-          "value": "Tiny (estimate: author reports 4.5 MB idle)",
+          "value": "Tiny (estimate: author reports 5 MB idle)",
           "mark": "info"
         },
         "runs_in_terminal": {
@@ -3774,7 +3774,7 @@
           "mark": "info"
         },
         "extensibility": {
-          "value": "MCP server for agents; Markdown or JSON export",
+          "value": "MCP server, board-change feed, CLI; no plugins in docs",
           "mark": "partial"
         },
         "teams_multiuser": {
@@ -4160,8 +4160,8 @@
       "category": "agent manager",
       "where_agents_run": "your machine; the iOS app starts and answers sessions that run on your desktop",
       "license": "MIT, free for individuals; Teams $20 per user per month (free during beta)",
-      "checked_on": "2026-11-29 (change-report recheck of maturity; full pass 2026-09-30)",
-      "source_note": "Checked against docs.nimbalyst.com (full text), nimbalyst.com pricing, download, open-source and orchestration pages, the GitHub README, and release notes through v0.79.1. Not installed or run here. Maturity rechecked 2026-10-18 against the v0.81.7 release page. Knowledge base and teams rechecked 2026-10-19 against the Nimbalyst Wiki docs and the v0.81.7 public release notes. Maturity rechecked 2026-11-15 against the v0.83.0 release page. Maturity rechecked 2026-11-29 against the v0.84.5 release page.",
+      "checked_on": "2026-12-07 (feature recheck through v0.84.5; full pass 2026-09-30)",
+      "source_note": "Checked against docs.nimbalyst.com (full text), nimbalyst.com pricing, download, open-source and orchestration pages, the GitHub README, and release notes through v0.79.1. Not installed or run here. Maturity rechecked 2026-10-18 against the v0.81.7 release page. Knowledge base and teams rechecked 2026-10-19 against the Nimbalyst Wiki docs and the v0.81.7 public release notes. Maturity rechecked 2026-11-15 against the v0.83.0 release page. Maturity rechecked 2026-11-29 against the v0.84.5 release page. Feature rows rechecked 2026-12-07 against the README, docs/FEATURE_INVENTORY.md, AI_PROVIDER_TYPES.md, DICTATION.md and ALPHA_FEATURES.md, the public release notes for v0.84.5, the CHANGELOG, the pricing and download pages, the v0.84.5 assets and GitHub's language breakdown: 8 cells updated (coding agents, usage limits, resume at a limit, cloud sandbox sessions, dictation, languages, download size, requirements); other rows unchanged.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -4169,7 +4169,7 @@
           "mark": "yes"
         },
         "harness_count": {
-          "value": "7: Claude Code and Codex, plus 5 in alpha",
+          "value": "7: Claude Code, Codex, Gemini, plus 4 in alpha",
           "mark": "info"
         },
         "needs_you_signal": {
@@ -4217,7 +4217,7 @@
           "mark": "partial"
         },
         "usage_hud": {
-          "value": "Claude 5-hour and weekly limits with reset times",
+          "value": "Claude and Codex limits with reset times and weekly history",
           "mark": "yes"
         },
         "burn_rate_forecast": {
@@ -4225,8 +4225,8 @@
           "mark": "partial"
         },
         "limit_governor": {
-          "value": "Not in its docs (checked 2026-09-30)",
-          "mark": "undocumented"
+          "value": "Opt-in resume after a Claude limit resets; no early pause",
+          "mark": "partial"
         },
         "account_hotswap": {
           "value": "Not in its docs (checked 2026-09-30)",
@@ -4265,12 +4265,12 @@
           "mark": "no"
         },
         "remote_ssh": {
-          "value": "Not in its docs (checked 2026-09-30)",
-          "mark": "undocumented"
+          "value": "Sessions in your own Cloudflare sandbox; no SSH",
+          "mark": "partial"
         },
         "voice_input": {
-          "value": "Voice Mode on desktop and iPhone, alpha, needs an OpenAI key",
-          "mark": "experimental"
+          "value": "Dictation in chat and editors; Voice Mode in alpha",
+          "mark": "yes"
         },
         "os": {
           "value": "macOS, Windows, Linux; iPhone app",
@@ -4281,7 +4281,7 @@
           "mark": "info"
         },
         "languages": {
-          "value": "TypeScript (Electron), Swift for iOS, Kotlin for Android; GitHub percentages not checked",
+          "value": "TypeScript ~90%, Swift ~4% (iOS), Kotlin ~2% (Android)",
           "mark": "info"
         },
         "background_process": {
@@ -4289,7 +4289,7 @@
           "mark": "info"
         },
         "download_size": {
-          "value": "v0.79.1: 419 MB Windows, 492-708 MB macOS, 571-784 MB Linux",
+          "value": "v0.84.5: 486 MB Windows, 580-827 MB macOS, 502-633 MB Linux",
           "mark": "info"
         },
         "ram_vs_claude_desktop": {
@@ -4321,7 +4321,7 @@
           "mark": "info"
         },
         "requirements": {
-          "value": "Installer only; Claude or ChatGPT plan login, or an API key",
+          "value": "Installer (macOS 13+); Claude or ChatGPT login, or an API key",
           "mark": "info"
         },
         "agent_context_view": {
@@ -4329,16 +4329,16 @@
           "mark": "partial"
         }
       },
-      "github_stars": 1803
+      "github_stars": 2151
     },
     {
       "name": "Omniscio",
       "url": "https://omniscio.com",
       "category": "agent manager",
       "where_agents_run": "your machine, or a remote host over SSH per session; optionally a session's file and command tools in Archil cloud machines (your own Archil account); Devin runs in Cognition's cloud; phone reaches it via browser (same Wi-Fi, or Tailscale)",
-      "license": "Closed source; free plan, Pro $15/month or $144/year (early access free)",
-      "checked_on": "2026-10-19 (change-report recheck of where agents run; full pass 2026-09-30)",
-      "source_note": "Checked against docs.omniscio.com (full docs page, v0.1.108), its features, roadmap, download, EULA and terms pages, the homepage, and installer file sizes. No public source repo. Not installed or run here. Rechecked 2026-10-19: where agents run against its Archil workspace docs page (docs.omniscio.com/library/archil-workspace.html).",
+      "license": "Closed source; free plan, Pro $20/month or $192/year; AI usage billed by your own provider account or key",
+      "checked_on": "2026-12-07 (feature recheck against docs and site as of v0.1.138; full pass 2026-09-30)",
+      "source_note": "Checked against docs.omniscio.com (full docs page, v0.1.108), its features, roadmap, download, EULA and terms pages, the homepage, and installer file sizes. No public source repo. Not installed or run here. Rechecked 2026-10-19: where agents run against its Archil workspace docs page (docs.omniscio.com/library/archil-workspace.html). Feature rows rechecked 2026-12-07 against the docs library index and its pages on switching providers, ACP agents, Devin, phone access, SSH Remote, Archil, multiple Claude accounts, usage forecast, model limits, rate-limited sessions, Omni, Chief of Staff, Vault agent tools and system requirements, plus omniscio.com pricing, download and features pages and installer sizes for v0.1.138: 8 cells updated (coding agents, account switching, limits, standing assistant, teams, price, download size, requirements); other rows unchanged.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -4346,7 +4346,7 @@
           "mark": "yes"
         },
         "harness_count": {
-          "value": "20",
+          "value": "15 agent programs, plus any ACP agent",
           "mark": "info"
         },
         "needs_you_signal": {
@@ -4362,8 +4362,8 @@
           "mark": "yes"
         },
         "always_on_assistant": {
-          "value": "Voice assistant (off by default) and ask-about-this-page",
-          "mark": "partial"
+          "value": "Omni project-manager chat (off by default); voice assistant",
+          "mark": "yes"
         },
         "conversation_gui_view": {
           "value": "Chat view with plain-English rewrite of replies",
@@ -4402,12 +4402,12 @@
           "mark": "yes"
         },
         "limit_governor": {
-          "value": "Waits at a limit and resumes after reset; no early pause",
+          "value": "Resumes after reset or on a backup model; no early pause",
           "mark": "partial"
         },
         "account_hotswap": {
-          "value": "Several Claude logins; switches when one hits its limit",
-          "mark": "yes"
+          "value": "One Claude account at a time; pooling closed to new installs",
+          "mark": "no"
         },
         "vault_task_source": {
           "value": "Opens your Obsidian vault; tasks live in its own lists",
@@ -4466,7 +4466,7 @@
           "mark": "info"
         },
         "download_size": {
-          "value": "v0.1.108: 461 MB Windows setup, 570-577 MB macOS dmg, 579 MB Linux AppImage",
+          "value": "v0.1.138: 460 MB Windows setup, 631-640 MB macOS dmg, 600 MB Linux AppImage",
           "mark": "info"
         },
         "ram_vs_claude_desktop": {
@@ -4478,7 +4478,7 @@
           "mark": "no"
         },
         "license_cost": {
-          "value": "Closed source; Free plan, Pro $15/month; early access free",
+          "value": "Closed source; Free plan, Pro $20/month or $192/year",
           "mark": "info"
         },
         "extensibility": {
@@ -4486,11 +4486,11 @@
           "mark": "yes"
         },
         "teams_multiuser": {
-          "value": "Team chat and shared workspaces; SSO not yet, SCIM off",
+          "value": "Team chat, shared workspaces, members; no SSO in its docs",
           "mark": "partial"
         },
         "stability_maturity": {
-          "value": "v0.1.108, early access, releases since April 2026",
+          "value": "v0.1.138, early access, releases since April 2026",
           "mark": "info"
         },
         "notable_extras": {
@@ -4498,7 +4498,7 @@
           "mark": "info"
         },
         "requirements": {
-          "value": "A Claude login or API key; 16 GB RAM recommended",
+          "value": "A Claude or other agent login, or an API key; 16 GB RAM",
           "mark": "info"
         },
         "agent_context_view": {
@@ -4683,16 +4683,16 @@
           "mark": "no"
         }
       },
-      "github_stars": 1600
+      "github_stars": 1661
     },
     {
       "name": "Oyren",
       "url": "https://oyren.ai/development",
       "category": "agent manager",
-      "where_agents_run": "cloud (Oyren codespaces billed by the hour, deliberately not your machine); agents on your own computer can also work its board over MCP",
-      "license": "Closed source; free workspace, Pro $2.99/month, Max $5.99/month (billed yearly); codespaces and AI paid in credits",
-      "checked_on": "2026-09-30 (site pass)",
-      "source_note": "Checked against oyren.ai llms.txt, the codespaces, plans, platforms and feature pages (cloud computer, kanban, supervised loops, MCP server, second brain), two guides, a use-case page and two blog posts. Desktop download links redirect to the homepage. No public repo found. Not tried here.",
+      "where_agents_run": "cloud (Oyren codespaces, one-hour minimum then billed by the minute, deliberately not your machine); a device beta by request runs them on approved Macs or 64-bit Raspberry Pis; agents on your own computer can also work its board over MCP",
+      "license": "Closed source; free workspace, Pro $2.99/month, Max $5.99/month (one yearly payment, no automatic renewal); codespaces, AI and PDF scans paid in credits",
+      "checked_on": "2026-12-07 (feature and pricing recheck; full pass 2026-09-30)",
+      "source_note": "Checked against oyren.ai llms.txt, the codespaces, plans, platforms and feature pages (cloud computer, kanban, supervised loops, MCP server, second brain), two guides, a use-case page and two blog posts. Desktop download links redirect to the homepage. No public repo found. Not tried here. Feature rows and pricing rechecked 2026-12-07 against llms.txt, the plans, codespaces, GitHub, MCP servers, kanban, desktop, iPad, platforms, business, devices and FAQ pages and two blog posts: 5 cells updated (permission prompts, OS, tablet apps, teams, cost) plus the where-agents-run and licence notes; other rows unchanged.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -4708,8 +4708,8 @@
           "mark": "yes"
         },
         "approve_deny_prompt": {
-          "value": "Not in its docs; agents run with prompts skipped",
-          "mark": "undocumented"
+          "value": "Agents run with permission prompts skipped",
+          "mark": "no"
         },
         "cross_provider_delegation": {
           "value": "Agents hand work to other CLIs in tmux panes on one machine",
@@ -4788,7 +4788,7 @@
           "mark": "yes"
         },
         "native_mobile_app": {
-          "value": "Tablet apps listed as coming soon",
+          "value": "iPad app planned; phones use the web app",
           "mark": "planned"
         },
         "phone_no_new_app": {
@@ -4804,7 +4804,7 @@
           "mark": "undocumented"
         },
         "os": {
-          "value": "Any browser; desktop apps listed but downloads not live; tablet apps coming soon",
+          "value": "Any browser; desktop and iPad apps planned, not shipped",
           "mark": "info"
         },
         "app_shell": {
@@ -4832,7 +4832,7 @@
           "mark": "no"
         },
         "license_cost": {
-          "value": "Closed source; free plan, Pro $2.99/month; codespaces from about $0.17/hour",
+          "value": "Closed source; free plan, Pro $35.88/year; codespaces $0.18/hour",
           "mark": "info"
         },
         "extensibility": {
@@ -4840,7 +4840,7 @@
           "mark": "partial"
         },
         "teams_multiuser": {
-          "value": "Shared workspaces; no team plan",
+          "value": "Shared team workspaces; business setup on request",
           "mark": "partial"
         },
         "stability_maturity": {
@@ -5044,9 +5044,9 @@
       "url": "https://usespaces.dev",
       "category": "agent manager",
       "where_agents_run": "your Mac, plus any other Mac or Linux server you pair over SSH; a background service on each machine keeps agents running when the app is closed",
-      "license": "MIT, free on Mac and Linux; iPhone app in invite-only TestFlight",
-      "checked_on": "2026-11-29 (change-report recheck of maturity; full pass 2026-10-06)",
-      "source_note": "Checked against usespaces.dev (home page and FAQ), the GitHub repo yogesh-dhande/spaces (licence, languages, latest release v0.21.0) and a feature list the developer posted asking to be added. Not tried here (macOS only). Supported agents rechecked 2026-10-31 against its README. Maturity rechecked 2026-11-15 against the v0.24.0 release page. Maturity rechecked 2026-11-22 against the v0.25.1 release page. Maturity rechecked 2026-11-29 against the v0.26.0 release page.",
+      "license": "MIT, free on Mac and Linux; iPhone and iPad app on the App Store, a yearly subscription with a one-week free trial",
+      "checked_on": "2026-12-07 (feature recheck through v0.26.0; full pass 2026-10-06)",
+      "source_note": "Checked against usespaces.dev (home page and FAQ), the GitHub repo yogesh-dhande/spaces (licence, languages, latest release v0.21.0) and a feature list the developer posted asking to be added. Not tried here (macOS only). Supported agents rechecked 2026-10-31 against its README. Maturity rechecked 2026-11-15 against the v0.24.0 release page. Maturity rechecked 2026-11-22 against the v0.25.1 release page. Maturity rechecked 2026-11-29 against the v0.26.0 release page. Feature rows rechecked 2026-12-07 against the README, usespaces.dev (home page, iPhone app, Settings, Prompts and Agent status docs), the v0.26.0 assets, GitHub's language breakdown and the release notes since 2026-10-06: 9 cells updated (App Store iPhone and iPad app, iPhone notifications, saved prompts, appearance, OS, languages, download size, cost); other rows unchanged.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -5058,7 +5058,7 @@
           "mark": "info"
         },
         "needs_you_signal": {
-          "value": "One Alerts list of agents waiting on you or done, across every machine",
+          "value": "One Alerts list across every machine; iPhone notifications",
           "mark": "yes"
         },
         "approve_deny_prompt": {
@@ -5090,15 +5090,15 @@
           "mark": "undocumented"
         },
         "saved_prompt_library": {
-          "value": "Automations save a prompt that starts an agent on demand or on a schedule; no library",
-          "mark": "partial"
+          "value": "Saved prompts on Mac and iPhone, copied into any terminal",
+          "mark": "yes"
         },
         "builtin_editors_browser": {
           "value": "Editor with a diff view (comment a line, send it to the agent) and Chrome browser sessions",
           "mark": "yes"
         },
         "appearance_control": {
-          "value": "Configurable keyboard shortcuts; themes not in its docs",
+          "value": "Light or dark on Mac; iPhone theme and terminal font size",
           "mark": "partial"
         },
         "usage_hud": {
@@ -5142,8 +5142,8 @@
           "mark": "undocumented"
         },
         "native_mobile_app": {
-          "value": "iPhone app in invite-only TestFlight",
-          "mark": "partial"
+          "value": "iPhone and iPad app on the App Store, paid yearly",
+          "mark": "yes"
         },
         "phone_no_new_app": {
           "value": "Phone access is the iPhone app",
@@ -5158,7 +5158,7 @@
           "mark": "undocumented"
         },
         "os": {
-          "value": "macOS 14+; Linux servers with systemd (Ubuntu, Debian, Fedora, AlmaLinux) as remote machines; iPhone beta",
+          "value": "macOS 14+; Linux servers as remote machines; iPhone and iPad (iOS 17+)",
           "mark": "info"
         },
         "app_shell": {
@@ -5166,7 +5166,7 @@
           "mark": "info"
         },
         "languages": {
-          "value": "Swift ~82% (8 languages in all)",
+          "value": "Swift ~80% (9 languages in all)",
           "mark": "info"
         },
         "background_process": {
@@ -5174,7 +5174,7 @@
           "mark": "info"
         },
         "download_size": {
-          "value": "v0.21.0: 135 MB DMG",
+          "value": "v0.26.0: 145 MB DMG",
           "mark": "info"
         },
         "ram_vs_claude_desktop": {
@@ -5186,7 +5186,7 @@
           "mark": "no"
         },
         "license_cost": {
-          "value": "MIT, free; uses your own agent subscriptions",
+          "value": "MIT, free; iPhone app is a yearly subscription",
           "mark": "info"
         },
         "extensibility": {
@@ -5214,7 +5214,7 @@
           "mark": "no"
         }
       },
-      "github_stars": 4
+      "github_stars": 5
     },
     {
       "name": "Paradev",
@@ -6284,8 +6284,8 @@
       "category": "agent manager",
       "where_agents_run": "your machine, remote machines over SSH, and Warp's cloud",
       "license": "AGPL-3.0 (UI framework MIT), free tier; paid from $20 a month",
-      "checked_on": "2026-10-19 (change-report recheck of agent count, download size and maturity; full pass 2026-10-15)",
-      "source_note": "Checked against docs.warp.dev (agents, third-party CLI agents, notifications, permissions, Remote Control, voice, vertical tabs, worktrees, SSH, Warp Drive, teams, cloud agents and orchestration, themes), warp.dev pricing and download pages, the Claude Code agent page, the GitHub repo (README, license, languages) and installer sizes from its release host. Not installed or run here. Rechecked 2026-10-19: agent count, stable version and installer sizes against its 2026 changelog (Muse Code added in 2026.10.15) and the build its download links serve.",
+      "checked_on": "2026-12-07 (feature recheck through the 2026.12.03 changelog; full pass 2026-10-15)",
+      "source_note": "Checked against docs.warp.dev (agents, third-party CLI agents, notifications, permissions, Remote Control, voice, vertical tabs, worktrees, SSH, Warp Drive, teams, cloud agents and orchestration, themes), warp.dev pricing and download pages, the Claude Code agent page, the GitHub repo (README, license, languages) and installer sizes from its release host. Not installed or run here. Rechecked 2026-10-19: agent count, stable version and installer sizes against its 2026 changelog (Muse Code added in 2026.10.15) and the build its download links serve. Feature rows rechecked 2026-12-07 against the 2026 changelog through 2026.12.03, the docs' agents, Warp Agent CLI, code, terminal, automation-platform and knowledge sections, warp.dev pricing and GitHub's language breakdown: 4 cells updated (Antigravity alerts, Jira trigger, worktree tabs, the agent CLI for any terminal); other rows unchanged.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -6297,7 +6297,7 @@
           "mark": "info"
         },
         "needs_you_signal": {
-          "value": "Alerts, tab badges, inbox; Claude, Codex, OpenCode only",
+          "value": "Alerts, badges, inbox; Claude, Codex, OpenCode, Antigravity",
           "mark": "yes"
         },
         "approve_deny_prompt": {
@@ -6361,11 +6361,11 @@
           "mark": "undocumented"
         },
         "issue_tracker_pipeline": {
-          "value": "Tag Warp in Linear or GitHub; agent opens a pull request",
+          "value": "Tag Warp in Linear, Jira or GitHub; agent opens a pull request",
           "mark": "yes"
         },
         "worktree_management": {
-          "value": "Detects worktrees; you create them with git",
+          "value": "New tab in a fresh worktree from the + menu; no cleanup",
           "mark": "partial"
         },
         "planner_orchestrator": {
@@ -6421,8 +6421,8 @@
           "mark": "info"
         },
         "runs_in_terminal": {
-          "value": "Is its own terminal app",
-          "mark": "no"
+          "value": "Its own terminal app; Warp's agent CLI runs in any terminal",
+          "mark": "partial"
         },
         "license_cost": {
           "value": "AGPL-3.0, free tier; paid from $20 a month",
@@ -6461,8 +6461,8 @@
       "category": "agent manager",
       "where_agents_run": "your machine, plus remote machines over SSH (sessions can keep running there after you disconnect) and WSL",
       "license": "Apache-2.0, free",
-      "checked_on": "2026-09-29 (repo/docs pass)",
-      "source_note": "Checked against its README, ROADMAP.md, docs/ folder (docs.waveterm.dev source), source code at commit c58bf7f (2026-09-25), latest release (v0.14.5) and waveterm.dev. Not installed or run here.",
+      "checked_on": "2026-12-07 (feature recheck through the v0.14.6 notes; full pass 2026-09-29)",
+      "source_note": "Checked against its README, ROADMAP.md, docs/ folder (docs.waveterm.dev source), source code at commit c58bf7f (2026-09-25), latest release (v0.14.5) and waveterm.dev. Not installed or run here. Feature rows rechecked 2026-12-07 against the README, the docs release notes (v0.14.6, 2026-12-04), the Wave AI pages and the repo's commits since 2026-09-29: the Wave-hosted AI is gone, so its AI panel now runs only on your own keys or local models; 2 cells updated; other rows unchanged.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -6518,7 +6518,7 @@
           "mark": "yes"
         },
         "usage_hud": {
-          "value": "None; only its own AI panel's allowance",
+          "value": "None",
           "mark": "no"
         },
         "burn_rate_forecast": {
@@ -6602,7 +6602,7 @@
           "mark": "no"
         },
         "license_cost": {
-          "value": "Apache-2.0, free; AI panel has free beta credits",
+          "value": "Apache-2.0, free; AI panel uses your own keys",
           "mark": "info"
         },
         "extensibility": {

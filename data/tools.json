@@ -4072,9 +4072,9 @@
       "url": "https://getmuon.com",
       "category": "agent manager",
       "where_agents_run": "your machine only; its local brain listens on loopback and drives the agent tools you installed and signed in to",
-      "license": "PolyForm Noncommercial 1.0.0 plus an individual-use grant (source-available); free for one person, Team beta $20 per person a month",
+      "license": "PolyForm Noncommercial 1.0.0 plus an individual-use grant (source-available, per its repo as read 2026-10-20; the repo has been offline since about 2026-12-06, so unverified); free for one person, Team beta $20 per person a month",
       "checked_on": "2026-10-20 (full docs pass)",
-      "source_note": "Checked against getmuon.com (home, product workspace and superagent pages, docs overview and CLI reference, integrations, FAQ, pricing, download), the GitHub repo (README, languages, releases, apps/desktop/package.json) and the installer feed at download.getmuon.com (v0.7.19, 2026-10-16). Not installed or run here. Its README says a read-only Codex turn has run live through MUON, and that there is no live Claude Code or Cursor run yet.",
+      "source_note": "Checked against getmuon.com (home, product workspace and superagent pages, docs overview and CLI reference, integrations, FAQ, pricing, download), the GitHub repo (README, languages, releases, apps/desktop/package.json) and the installer feed at download.getmuon.com (v0.7.19, 2026-10-16). Not installed or run here. Its README said a read-only Codex turn had run live through MUON, and that there was no live Claude Code or Cursor run yet. Its public code repo (github.com/Sweetdevil144/muon) has been offline since about 2026-12-06 (HTTP 404, rechecked 2026-12-07), though getmuon.com still offers v0.8.5 and says the source is public; repo-based facts and the licence come from the repo as last read on 2026-10-20 and are unverified until it returns.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -4218,7 +4218,7 @@
           "mark": "yes"
         },
         "license_cost": {
-          "value": "PolyForm Noncommercial; free for one person, Team beta $20/person/month",
+          "value": "PolyForm NC, unverified (repo offline); Team beta $20/mo",
           "mark": "info"
         },
         "extensibility": {
@@ -4230,7 +4230,7 @@
           "mark": "experimental"
         },
         "stability_maturity": {
-          "value": "v0.7.19 (2026-10-16); live run so far with Codex only, per its README",
+          "value": "v0.8.5 on its site; public code repo offline since Dec 2026",
           "mark": "info"
         },
         "notable_extras": {
@@ -4246,7 +4246,7 @@
           "mark": "yes"
         }
       },
-      "github_stars": 7
+      "github_stars": null
     },
     {
       "name": "Nimbalyst",

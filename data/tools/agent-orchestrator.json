@@ -82,7 +82,7 @@
     },
     "issue_tracker_pipeline": {
       "value": "GitHub and GitLab issues, opt-in; then PR, CI, review loop",
-      "mark": "partial"
+      "mark": "yes"
     },
     "worktree_management": {
       "value": "Own branch and worktree per worker",

@@ -1052,7 +1052,7 @@
         },
         "issue_tracker_pipeline": {
           "value": "GitHub and GitLab issues, opt-in; then PR, CI, review loop",
-          "mark": "partial"
+          "mark": "yes"
         },
         "worktree_management": {
           "value": "Own branch and worktree per worker",
@@ -2568,7 +2568,7 @@
       "where_agents_run": "your Mac, or Conductor's cloud sandboxes (paid plans), which keep running after you close the app",
       "license": "Closed source; free, Pro $50/month, Teams $60 per user per month",
       "checked_on": "2026-12-07 (feature recheck through 0.104.1; full pass 2026-09-30)",
-      "source_note": "Checked against conductor.build/llms-full.txt (all docs, pricing and FAQ pages), the homepage, the changelog index and the 0.77-0.89 release notes, the installer file sizes (v0.89.2), and a June 2026 engineering write-up on performance.dev for the app shell. No public source repo. Not installed or run here. Rechecked 2026-10-16: maturity against the 0.91.0 changelog entry. Feature rows rechecked 2026-12-07 against conductor.build/llms-full.txt (install, FAQ, cloud FAQ, harnesses, Remote Control, Big Terminal Mode), the homepage and the 0.90.0-0.104.1 release notes: 14 cells updated (Muse Code and Antigravity agents, agents that start and message other agents, iPhone app and Mac remote control, auto-resume at usage limits, on-device dictation, themes, cost display, Electron in place of Tauri, background service); other rows unchanged. Maturity and pricing not rechecked in this pass.",
+      "source_note": "Checked against conductor.build/llms-full.txt (all docs, pricing and FAQ pages), the homepage, the changelog index and the 0.77-0.89 release notes, the installer file sizes (v0.89.2), and a June 2026 engineering write-up on performance.dev for the app shell. No public source repo. Not installed or run here. Rechecked 2026-10-16: maturity against the 0.91.0 changelog entry. Feature rows rechecked 2026-12-07 against conductor.build/llms-full.txt (install, FAQ, cloud FAQ, harnesses, Remote Control, Big Terminal Mode), the homepage and the 0.90.0-0.104.1 release notes: 14 cells updated (Muse Code and Antigravity agents, agents that start and message other agents, iPhone app and Mac remote control, auto-resume at usage limits, on-device dictation, themes, cost display, Electron in place of Tauri, background service); other rows unchanged. Maturity rechecked 2026-12-07 against the changelog (0.104.1); pricing could not be reconfirmed.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -4487,7 +4487,7 @@
         },
         "teams_multiuser": {
           "value": "Team chat, shared workspaces, members; no SSO in its docs",
-          "mark": "partial"
+          "mark": "yes"
         },
         "stability_maturity": {
           "value": "v0.1.138, early access, releases since April 2026",
@@ -4498,7 +4498,7 @@
           "mark": "info"
         },
         "requirements": {
-          "value": "A Claude or other agent login, or an API key; 16 GB RAM",
+          "value": "A Claude or other agent login, or an API key; 16 GB RAM recommended",
           "mark": "info"
         },
         "agent_context_view": {

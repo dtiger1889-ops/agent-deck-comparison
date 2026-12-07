@@ -154,7 +154,7 @@
     },
     "teams_multiuser": {
       "value": "Team chat, shared workspaces, members; no SSO in its docs",
-      "mark": "partial"
+      "mark": "yes"
     },
     "stability_maturity": {
       "value": "v0.1.138, early access, releases since April 2026",
@@ -165,7 +165,7 @@
       "mark": "info"
     },
     "requirements": {
-      "value": "A Claude or other agent login, or an API key; 16 GB RAM",
+      "value": "A Claude or other agent login, or an API key; 16 GB RAM recommended",
       "mark": "info"
     },
     "agent_context_view": {

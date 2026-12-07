@@ -32,6 +32,10 @@
       "value": "Voice mode: an agent that launches and steers others",
       "mark": "partial"
     },
+    "scheduled_agent_runs": {
+      "value": "Recurring cron schedules; heartbeats wake an agent",
+      "mark": "yes"
+    },
     "conversation_gui_view": {
       "value": "Messages, reasoning and tool calls as a readable timeline",
       "mark": "yes"
@@ -161,7 +165,7 @@
       "mark": "info"
     },
     "notable_extras": {
-      "value": "Agents on a cron schedule; heartbeats wake an agent",
+      "value": "Shares a running dev service at a public HTTPS URL",
       "mark": "info"
     },
     "requirements": {

@@ -32,6 +32,10 @@
       "value": "@Paradev Slack bot files tasks and starts agents (Pro)",
       "mark": "partial"
     },
+    "scheduled_agent_runs": {
+      "value": "Recurring: hourly, daily, weekly or custom; Pro plan",
+      "mark": "yes"
+    },
     "conversation_gui_view": {
       "value": "Chat view for Claude Code, Codex, OpenCode, Antigravity, Pi",
       "mark": "yes"

@@ -32,6 +32,10 @@
       "value": "Bots: standing agents you reach by chat, Slack or schedule",
       "mark": "yes"
     },
+    "scheduled_agent_runs": {
+      "value": "Recurring: presets, cron or RRULE, from bots or CLI",
+      "mark": "yes"
+    },
     "conversation_gui_view": {
       "value": "Chat view for 20 agents; switch to the terminal anytime",
       "mark": "yes"

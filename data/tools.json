@@ -45,6 +45,12 @@
       "group": "Agents & supervision"
     },
     {
+      "key": "scheduled_agent_runs",
+      "label": "Schedules agent runs",
+      "description": "Start an agent at a chosen time or on a repeating schedule.",
+      "group": "Agents & supervision"
+    },
+    {
       "key": "conversation_gui_view",
       "label": "Chat view of a session",
       "description": "Read a session as a conversation instead of raw terminal text.",
@@ -294,6 +300,10 @@
           "value": "Bots: standing agents you reach by chat, Slack or schedule",
           "mark": "yes"
         },
+        "scheduled_agent_runs": {
+          "value": "Recurring: presets, cron or RRULE, from bots or CLI",
+          "mark": "yes"
+        },
         "conversation_gui_view": {
           "value": "Chat view for 20 agents; switch to the terminal anytime",
           "mark": "yes"
@@ -469,6 +479,10 @@
         },
         "always_on_assistant": {
           "value": "Not in its docs (checked 2026-09-30)",
+          "mark": "undocumented"
+        },
+        "scheduled_agent_runs": {
+          "value": "Not in its docs (checked 2026-12-07)",
           "mark": "undocumented"
         },
         "conversation_gui_view": {
@@ -712,6 +726,10 @@
           "value": "Not in its docs (checked 2026-10-02)",
           "mark": "undocumented"
         },
+        "scheduled_agent_runs": {
+          "value": "Not in its docs (checked 2026-12-07)",
+          "mark": "undocumented"
+        },
         "knowledge_base": {
           "value": "Not in its docs (checked 2026-10-02)",
           "mark": "undocumented"
@@ -824,6 +842,10 @@
         "always_on_assistant": {
           "value": "Voice mode: an agent that launches and steers others",
           "mark": "partial"
+        },
+        "scheduled_agent_runs": {
+          "value": "Recurring cron schedules; heartbeats wake an agent",
+          "mark": "yes"
         },
         "conversation_gui_view": {
           "value": "Messages, reasoning and tool calls as a readable timeline",
@@ -954,7 +976,7 @@
           "mark": "info"
         },
         "notable_extras": {
-          "value": "Agents on a cron schedule; heartbeats wake an agent",
+          "value": "Shares a running dev service at a public HTTPS URL",
           "mark": "info"
         },
         "requirements": {
@@ -1001,6 +1023,10 @@
         "always_on_assistant": {
           "value": "A lasting orchestrator chat per project, for planning",
           "mark": "partial"
+        },
+        "scheduled_agent_runs": {
+          "value": "Recurring cron or calendar rule; app must be running",
+          "mark": "yes"
         },
         "conversation_gui_view": {
           "value": "Chat view for 16 agents; switch to the terminal anytime",
@@ -1177,6 +1203,10 @@
         },
         "always_on_assistant": {
           "value": "Pane Chat: standing orchestrator chat, reachable by phone",
+          "mark": "yes"
+        },
+        "scheduled_agent_runs": {
+          "value": "Recurring cron loops, at most hourly; app must run",
           "mark": "yes"
         },
         "conversation_gui_view": {
@@ -1485,8 +1515,12 @@
           "mark": "info"
         },
         "notable_extras": {
-          "value": "Schedule a start for later or the next reset; not tested live",
+          "value": "Lays queued tasks against both usage limits; untested live",
           "mark": "info"
+        },
+        "scheduled_agent_runs": {
+          "value": "Starts once at a set time or after a reset; untested live",
+          "mark": "experimental"
         },
         "requirements": {
           "value": "MSYS2 with tmux, its Python 3.12, and Claude Code",
@@ -1532,6 +1566,10 @@
         "always_on_assistant": {
           "value": "Not in its docs (checked 2026-09-29)",
           "mark": "undocumented"
+        },
+        "scheduled_agent_runs": {
+          "value": "Only from your own cron job calling its CLI",
+          "mark": "partial"
         },
         "conversation_gui_view": {
           "value": "Last message and reply per row; no full chat view",
@@ -1708,6 +1746,10 @@
         },
         "always_on_assistant": {
           "value": "Not in its docs (checked 2026-09-30)",
+          "mark": "undocumented"
+        },
+        "scheduled_agent_runs": {
+          "value": "Not in its docs (checked 2026-12-07)",
           "mark": "undocumented"
         },
         "conversation_gui_view": {
@@ -1887,6 +1929,10 @@
           "value": "Not in its docs (checked 2026-09-30)",
           "mark": "undocumented"
         },
+        "scheduled_agent_runs": {
+          "value": "Not in its docs (checked 2026-12-07)",
+          "mark": "undocumented"
+        },
         "conversation_gui_view": {
           "value": "Terminal view only, by design",
           "mark": "no"
@@ -2063,6 +2109,10 @@
         "always_on_assistant": {
           "value": "Always-on cloud agent; still rolling out",
           "mark": "partial"
+        },
+        "scheduled_agent_runs": {
+          "value": "Recurring tasks; local ones need the app and PC on",
+          "mark": "yes"
         },
         "conversation_gui_view": {
           "value": "Chat view with diffs and subagent threads inline",
@@ -2241,6 +2291,10 @@
           "value": "Not in its docs (checked 2026-09-30)",
           "mark": "undocumented"
         },
+        "scheduled_agent_runs": {
+          "value": "Recurring app routines: daily or every 5+ minutes",
+          "mark": "yes"
+        },
         "conversation_gui_view": {
           "value": "Transcript view, two side by side",
           "mark": "yes"
@@ -2418,6 +2472,10 @@
           "value": "Project chat takes work any time (beta); Dispatch retiring",
           "mark": "experimental"
         },
+        "scheduled_agent_runs": {
+          "value": "One-time or recurring; cloud tasks run with your PC off",
+          "mark": "yes"
+        },
         "conversation_gui_view": {
           "value": "Transcript views with tool calls summarized",
           "mark": "yes"
@@ -2547,7 +2605,7 @@
           "mark": "info"
         },
         "notable_extras": {
-          "value": "Works your other apps; scheduled tasks",
+          "value": "Works your other apps; fixes failing PR checks on its own",
           "mark": "info"
         },
         "requirements": {
@@ -2594,6 +2652,10 @@
         "always_on_assistant": {
           "value": "Not in its docs (checked 2026-09-30)",
           "mark": "undocumented"
+        },
+        "scheduled_agent_runs": {
+          "value": "Recurring routines, cloud only, on paid plans",
+          "mark": "yes"
         },
         "conversation_gui_view": {
           "value": "Chat view per tab, with plans and tool calls",
@@ -2772,6 +2834,10 @@
           "value": "Corvid assistant answers on the board any time",
           "mark": "yes"
         },
+        "scheduled_agent_runs": {
+          "value": "Not in its docs (checked 2026-12-07)",
+          "mark": "undocumented"
+        },
         "conversation_gui_view": {
           "value": "Agents post to a chat board; sessions open as terminals",
           "mark": "partial"
@@ -2948,6 +3014,10 @@
         "always_on_assistant": {
           "value": "Attendant: Ask answers with sources, acts after you confirm",
           "mark": "yes"
+        },
+        "scheduled_agent_runs": {
+          "value": "Not in its docs (checked 2026-12-07)",
+          "mark": "undocumented"
         },
         "conversation_gui_view": {
           "value": "Agent log of messages, tool calls and tests per stage",
@@ -3126,6 +3196,10 @@
           "value": "Ask Kepler chat sees your screen and checks on tasks",
           "mark": "yes"
         },
+        "scheduled_agent_runs": {
+          "value": "Recurring automations; Kepler must be open",
+          "mark": "experimental"
+        },
         "conversation_gui_view": {
           "value": "Rich chat view per session, plus a live Agent Graph",
           "mark": "yes"
@@ -3303,6 +3377,10 @@
           "value": "Not in its docs (checked 2026-09-29)",
           "mark": "undocumented"
         },
+        "scheduled_agent_runs": {
+          "value": "One-time timers and recurring cron automations",
+          "mark": "yes"
+        },
         "conversation_gui_view": {
           "value": "Chat per session, plans shown as artifacts",
           "mark": "yes"
@@ -3432,7 +3510,7 @@
           "mark": "info"
         },
         "notable_extras": {
-          "value": "Scheduled automations prompt agents while you're away",
+          "value": "Knowledge Work layout for docs and research, not just code",
           "mark": "info"
         },
         "requirements": {
@@ -3479,6 +3557,10 @@
         "always_on_assistant": {
           "value": "The app is an assistant; reminders only while open",
           "mark": "partial"
+        },
+        "scheduled_agent_runs": {
+          "value": "Once, daily or every 30+ minutes; while the app runs",
+          "mark": "yes"
         },
         "conversation_gui_view": {
           "value": "Chat is the main view",
@@ -3655,6 +3737,10 @@
         },
         "always_on_assistant": {
           "value": "Not in its docs (checked 2026-10-31)",
+          "mark": "undocumented"
+        },
+        "scheduled_agent_runs": {
+          "value": "Not in its docs (checked 2026-12-07)",
           "mark": "undocumented"
         },
         "conversation_gui_view": {
@@ -3834,6 +3920,10 @@
           "value": "App builder; no standing assistant",
           "mark": "n/a"
         },
+        "scheduled_agent_runs": {
+          "value": "Not in its docs (checked 2026-12-07)",
+          "mark": "undocumented"
+        },
         "conversation_gui_view": {
           "value": "Chat panel beside the code",
           "mark": "yes"
@@ -4010,6 +4100,10 @@
         "always_on_assistant": {
           "value": "Superagent chat that plans and dispatches, per mission",
           "mark": "partial"
+        },
+        "scheduled_agent_runs": {
+          "value": "Not in its docs (checked 2026-12-07)",
+          "mark": "undocumented"
         },
         "conversation_gui_view": {
           "value": "Chat with the superagent; agents shown in live panes",
@@ -4188,6 +4282,10 @@
           "value": "Crew teammates on scheduled shifts, alpha, off by default",
           "mark": "experimental"
         },
+        "scheduled_agent_runs": {
+          "value": "Recurring runs and one-time wake-ups, while app is open",
+          "mark": "yes"
+        },
         "conversation_gui_view": {
           "value": "Transcript view with edit cards",
           "mark": "yes"
@@ -4317,7 +4415,7 @@
           "mark": "info"
         },
         "notable_extras": {
-          "value": "Agents schedule their own wake-ups, up to 7 days out",
+          "value": "Accept or reject each agent edit in the rendered document",
           "mark": "info"
         },
         "requirements": {
@@ -4363,6 +4461,10 @@
         },
         "always_on_assistant": {
           "value": "Omni project-manager chat (off by default); voice assistant",
+          "mark": "yes"
+        },
+        "scheduled_agent_runs": {
+          "value": "Recurring or one-off cron jobs start or wake sessions",
           "mark": "yes"
         },
         "conversation_gui_view": {
@@ -4494,7 +4596,7 @@
           "mark": "info"
         },
         "notable_extras": {
-          "value": "Builds and schedules its own automations; hard spend caps",
+          "value": "Clean Room blank-slate agent for baselines; hard spend caps",
           "mark": "info"
         },
         "requirements": {
@@ -4540,6 +4642,10 @@
         },
         "always_on_assistant": {
           "value": "Not in its docs (checked 2026-09-30)",
+          "mark": "undocumented"
+        },
+        "scheduled_agent_runs": {
+          "value": "Not in its docs (checked 2026-12-07)",
           "mark": "undocumented"
         },
         "conversation_gui_view": {
@@ -4719,6 +4825,10 @@
           "value": "Not in its docs (checked 2026-09-30)",
           "mark": "undocumented"
         },
+        "scheduled_agent_runs": {
+          "value": "Not in its docs (checked 2026-12-07)",
+          "mark": "undocumented"
+        },
         "conversation_gui_view": {
           "value": "Agent app: chat view of a coding agent on the codespace",
           "mark": "yes"
@@ -4894,6 +5004,10 @@
         },
         "always_on_assistant": {
           "value": "Not in its docs (checked 2026-09-30)",
+          "mark": "undocumented"
+        },
+        "scheduled_agent_runs": {
+          "value": "Not in its docs (checked 2026-12-07)",
           "mark": "undocumented"
         },
         "conversation_gui_view": {
@@ -5073,6 +5187,10 @@
           "value": "Not in its docs (checked 2026-10-06)",
           "mark": "undocumented"
         },
+        "scheduled_agent_runs": {
+          "value": "Cron or one-time next run, even with the app closed",
+          "mark": "yes"
+        },
         "conversation_gui_view": {
           "value": "Agent brief (status, questions, task list) beside a real terminal",
           "mark": "partial"
@@ -5249,6 +5367,10 @@
         "always_on_assistant": {
           "value": "@Paradev Slack bot files tasks and starts agents (Pro)",
           "mark": "partial"
+        },
+        "scheduled_agent_runs": {
+          "value": "Recurring: hourly, daily, weekly or custom; Pro plan",
+          "mark": "yes"
         },
         "conversation_gui_view": {
           "value": "Chat view for Claude Code, Codex, OpenCode, Antigravity, Pi",
@@ -5427,6 +5549,10 @@
           "value": "Not in its docs (checked 2026-09-29)",
           "mark": "undocumented"
         },
+        "scheduled_agent_runs": {
+          "value": "One-time or recurring scheduled tasks, or on a webhook",
+          "mark": "yes"
+        },
         "conversation_gui_view": {
           "value": "Chat threads with expandable tool calls",
           "mark": "yes"
@@ -5603,6 +5729,10 @@
         "always_on_assistant": {
           "value": "Not in its docs (checked 2026-09-30)",
           "mark": "undocumented"
+        },
+        "scheduled_agent_runs": {
+          "value": "Scheduled workflows on the Pro plan",
+          "mark": "yes"
         },
         "conversation_gui_view": {
           "value": "Plans, questions and summaries instead of terminal text",
@@ -5781,6 +5911,10 @@
           "value": "Board assistant arranges tiles and starts agents",
           "mark": "partial"
         },
+        "scheduled_agent_runs": {
+          "value": "Not in its docs (checked 2026-12-07)",
+          "mark": "undocumented"
+        },
         "conversation_gui_view": {
           "value": "Timeline of prompts, replies, tools and subagents",
           "mark": "yes"
@@ -5956,6 +6090,10 @@
         },
         "always_on_assistant": {
           "value": "Not in its docs (checked 2026-09-29)",
+          "mark": "undocumented"
+        },
+        "scheduled_agent_runs": {
+          "value": "Not in its docs (checked 2026-12-07)",
           "mark": "undocumented"
         },
         "conversation_gui_view": {
@@ -6135,6 +6273,10 @@
           "value": "Not in its docs (checked 2026-09-29)",
           "mark": "undocumented"
         },
+        "scheduled_agent_runs": {
+          "value": "Types a command after a delay or on repeat",
+          "mark": "partial"
+        },
         "conversation_gui_view": {
           "value": "Terminals only; no chat view",
           "mark": "no"
@@ -6311,6 +6453,10 @@
         "always_on_assistant": {
           "value": "Not in its docs (checked 2026-10-15)",
           "mark": "undocumented"
+        },
+        "scheduled_agent_runs": {
+          "value": "Recurring cron runs of its cloud agents",
+          "mark": "yes"
         },
         "conversation_gui_view": {
           "value": "Chat view for its own agent; others stay in terminal",
@@ -6489,6 +6635,10 @@
           "value": "Wave AI side panel; can't run commands or direct agents",
           "mark": "partial"
         },
+        "scheduled_agent_runs": {
+          "value": "Not in its docs (checked 2026-12-07)",
+          "mark": "undocumented"
+        },
         "conversation_gui_view": {
           "value": "Terminals only; chat is just its own AI panel",
           "mark": "no"
@@ -6664,6 +6814,10 @@
         },
         "always_on_assistant": {
           "value": "Not in its docs (checked 2026-10-15)",
+          "mark": "undocumented"
+        },
+        "scheduled_agent_runs": {
+          "value": "Not in its docs (checked 2026-12-07)",
           "mark": "undocumented"
         },
         "conversation_gui_view": {

@@ -32,6 +32,10 @@
       "value": "Not in its docs (checked 2026-10-06)",
       "mark": "undocumented"
     },
+    "scheduled_agent_runs": {
+      "value": "Cron or one-time next run, even with the app closed",
+      "mark": "yes"
+    },
     "conversation_gui_view": {
       "value": "Agent brief (status, questions, task list) beside a real terminal",
       "mark": "partial"

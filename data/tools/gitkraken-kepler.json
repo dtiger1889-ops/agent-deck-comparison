@@ -32,6 +32,10 @@
       "value": "Ask Kepler chat sees your screen and checks on tasks",
       "mark": "yes"
     },
+    "scheduled_agent_runs": {
+      "value": "Recurring automations; Kepler must be open",
+      "mark": "experimental"
+    },
     "conversation_gui_view": {
       "value": "Rich chat view per session, plus a live Agent Graph",
       "mark": "yes"

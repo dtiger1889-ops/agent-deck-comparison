@@ -32,6 +32,10 @@
       "value": "Not in its docs (checked 2026-09-30)",
       "mark": "undocumented"
     },
+    "scheduled_agent_runs": {
+      "value": "Scheduled workflows on the Pro plan",
+      "mark": "yes"
+    },
     "conversation_gui_view": {
       "value": "Plans, questions and summaries instead of terminal text",
       "mark": "yes"

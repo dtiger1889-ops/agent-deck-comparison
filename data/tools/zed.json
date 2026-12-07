@@ -32,6 +32,10 @@
       "value": "Not in its docs (checked 2026-10-15)",
       "mark": "undocumented"
     },
+    "scheduled_agent_runs": {
+      "value": "Not in its docs (checked 2026-12-07)",
+      "mark": "undocumented"
+    },
     "conversation_gui_view": {
       "value": "Chat threads with tool calls, edits and diffs",
       "mark": "yes"

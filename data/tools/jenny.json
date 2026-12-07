@@ -32,6 +32,10 @@
       "value": "The app is an assistant; reminders only while open",
       "mark": "partial"
     },
+    "scheduled_agent_runs": {
+      "value": "Once, daily or every 30+ minutes; while the app runs",
+      "mark": "yes"
+    },
     "conversation_gui_view": {
       "value": "Chat is the main view",
       "mark": "yes"

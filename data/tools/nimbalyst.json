@@ -32,6 +32,10 @@
       "value": "Crew teammates on scheduled shifts, alpha, off by default",
       "mark": "experimental"
     },
+    "scheduled_agent_runs": {
+      "value": "Recurring runs and one-time wake-ups, while app is open",
+      "mark": "yes"
+    },
     "conversation_gui_view": {
       "value": "Transcript view with edit cards",
       "mark": "yes"
@@ -161,7 +165,7 @@
       "mark": "info"
     },
     "notable_extras": {
-      "value": "Agents schedule their own wake-ups, up to 7 days out",
+      "value": "Accept or reject each agent edit in the rendered document",
       "mark": "info"
     },
     "requirements": {

@@ -32,6 +32,10 @@
       "value": "Not in its docs (checked 2026-09-29)",
       "mark": "undocumented"
     },
+    "scheduled_agent_runs": {
+      "value": "One-time or recurring scheduled tasks, or on a webhook",
+      "mark": "yes"
+    },
     "conversation_gui_view": {
       "value": "Chat threads with expandable tool calls",
       "mark": "yes"

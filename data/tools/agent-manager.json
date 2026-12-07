@@ -32,6 +32,10 @@
       "value": "Not in its docs (checked 2026-09-29)",
       "mark": "undocumented"
     },
+    "scheduled_agent_runs": {
+      "value": "Only from your own cron job calling its CLI",
+      "mark": "partial"
+    },
     "conversation_gui_view": {
       "value": "Last message and reply per row; no full chat view",
       "mark": "partial"

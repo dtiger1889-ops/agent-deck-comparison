@@ -32,6 +32,10 @@
       "value": "Not in its docs (checked 2026-09-30)",
       "mark": "undocumented"
     },
+    "scheduled_agent_runs": {
+      "value": "Recurring app routines: daily or every 5+ minutes",
+      "mark": "yes"
+    },
     "conversation_gui_view": {
       "value": "Transcript view, two side by side",
       "mark": "yes"

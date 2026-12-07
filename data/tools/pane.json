@@ -32,6 +32,10 @@
       "value": "Pane Chat: standing orchestrator chat, reachable by phone",
       "mark": "yes"
     },
+    "scheduled_agent_runs": {
+      "value": "Recurring cron loops, at most hourly; app must run",
+      "mark": "yes"
+    },
     "conversation_gui_view": {
       "value": "Chat tabs for Claude, Codex, Cursor, OpenCode, Antigravity",
       "mark": "yes"

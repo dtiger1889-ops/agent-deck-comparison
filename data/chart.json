@@ -45,6 +45,12 @@
       "group": "Agents & supervision"
     },
     {
+      "key": "scheduled_agent_runs",
+      "label": "Schedules agent runs",
+      "description": "Start an agent at a chosen time or on a repeating schedule.",
+      "group": "Agents & supervision"
+    },
+    {
       "key": "conversation_gui_view",
       "label": "Chat view of a session",
       "description": "Read a session as a conversation instead of raw terminal text.",

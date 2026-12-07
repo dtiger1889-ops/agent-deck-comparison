@@ -32,6 +32,10 @@
       "value": "Not in its docs (checked 2026-09-29)",
       "mark": "undocumented"
     },
+    "scheduled_agent_runs": {
+      "value": "Types a command after a delay or on repeat",
+      "mark": "partial"
+    },
     "conversation_gui_view": {
       "value": "Terminals only; no chat view",
       "mark": "no"

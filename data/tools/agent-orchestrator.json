@@ -32,6 +32,10 @@
       "value": "A lasting orchestrator chat per project, for planning",
       "mark": "partial"
     },
+    "scheduled_agent_runs": {
+      "value": "Recurring cron or calendar rule; app must be running",
+      "mark": "yes"
+    },
     "conversation_gui_view": {
       "value": "Chat view for 16 agents; switch to the terminal anytime",
       "mark": "yes"

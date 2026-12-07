@@ -161,8 +161,12 @@
       "mark": "info"
     },
     "notable_extras": {
-      "value": "Schedule a start for later or the next reset; not tested live",
+      "value": "Lays queued tasks against both usage limits; untested live",
       "mark": "info"
+    },
+    "scheduled_agent_runs": {
+      "value": "Starts once at a set time or after a reset; untested live",
+      "mark": "experimental"
     },
     "requirements": {
       "value": "MSYS2 with tmux, its Python 3.12, and Claude Code",

@@ -32,6 +32,10 @@
       "value": "Always-on cloud agent; still rolling out",
       "mark": "partial"
     },
+    "scheduled_agent_runs": {
+      "value": "Recurring tasks; local ones need the app and PC on",
+      "mark": "yes"
+    },
     "conversation_gui_view": {
       "value": "Chat view with diffs and subagent threads inline",
       "mark": "yes"

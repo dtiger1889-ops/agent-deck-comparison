@@ -96,6 +96,10 @@
       "value": "Not in its docs (checked 2026-10-02)",
       "mark": "undocumented"
     },
+    "scheduled_agent_runs": {
+      "value": "Not in its docs (checked 2026-12-07)",
+      "mark": "undocumented"
+    },
     "knowledge_base": {
       "value": "Not in its docs (checked 2026-10-02)",
       "mark": "undocumented"

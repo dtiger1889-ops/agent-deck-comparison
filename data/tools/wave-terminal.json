@@ -32,6 +32,10 @@
       "value": "Wave AI side panel; can't run commands or direct agents",
       "mark": "partial"
     },
+    "scheduled_agent_runs": {
+      "value": "Not in its docs (checked 2026-12-07)",
+      "mark": "undocumented"
+    },
     "conversation_gui_view": {
       "value": "Terminals only; chat is just its own AI panel",
       "mark": "no"

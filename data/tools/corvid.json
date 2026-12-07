@@ -32,6 +32,10 @@
       "value": "Corvid assistant answers on the board any time",
       "mark": "yes"
     },
+    "scheduled_agent_runs": {
+      "value": "Not in its docs (checked 2026-12-07)",
+      "mark": "undocumented"
+    },
     "conversation_gui_view": {
       "value": "Agents post to a chat board; sessions open as terminals",
       "mark": "partial"

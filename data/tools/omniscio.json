@@ -32,6 +32,10 @@
       "value": "Omni project-manager chat (off by default); voice assistant",
       "mark": "yes"
     },
+    "scheduled_agent_runs": {
+      "value": "Recurring or one-off cron jobs start or wake sessions",
+      "mark": "yes"
+    },
     "conversation_gui_view": {
       "value": "Chat view with plain-English rewrite of replies",
       "mark": "yes"
@@ -161,7 +165,7 @@
       "mark": "info"
     },
     "notable_extras": {
-      "value": "Builds and schedules its own automations; hard spend caps",
+      "value": "Clean Room blank-slate agent for baselines; hard spend caps",
       "mark": "info"
     },
     "requirements": {

@@ -32,6 +32,10 @@
       "value": "Not in its docs (checked 2026-09-30)",
       "mark": "undocumented"
     },
+    "scheduled_agent_runs": {
+      "value": "Not in its docs (checked 2026-12-07)",
+      "mark": "undocumented"
+    },
     "conversation_gui_view": {
       "value": "Popup and phone show the live terminal, not a chat",
       "mark": "no"

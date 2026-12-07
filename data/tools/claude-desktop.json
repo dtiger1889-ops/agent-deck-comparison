@@ -32,6 +32,10 @@
       "value": "Project chat takes work any time (beta); Dispatch retiring",
       "mark": "experimental"
     },
+    "scheduled_agent_runs": {
+      "value": "One-time or recurring; cloud tasks run with your PC off",
+      "mark": "yes"
+    },
     "conversation_gui_view": {
       "value": "Transcript views with tool calls summarized",
       "mark": "yes"
@@ -161,7 +165,7 @@
       "mark": "info"
     },
     "notable_extras": {
-      "value": "Works your other apps; scheduled tasks",
+      "value": "Works your other apps; fixes failing PR checks on its own",
       "mark": "info"
     },
     "requirements": {

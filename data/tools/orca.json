@@ -4,16 +4,16 @@
   "category": "agent manager",
   "where_agents_run": "your machine + remote (SSH worktrees, Remote Orca Server (beta), headless `orca serve`, cloud VM (experimental)); phone companion (beta)",
   "license": "MIT, free",
-  "checked_on": "2026-12-06 (change-report recheck of maturity; full pass 2026-09-30 (docs/release re-check; installed 2026-09-22))",
-  "source_note": "Re-checked 2026-09-30 against all 57 pages of onorca.dev/docs, the v1.4.217 release page, package.json and the repo home. Earlier: desktop and phone installed 2026-09-22, shipped app.asar read, memory measured on one PC. Maturity rechecked 2026-10-18 against the v1.4.229 release page. Maturity rechecked 2026-10-22 against the v1.4.237 release page. Maturity rechecked 2026-10-29 against the v1.4.244 release page. Maturity rechecked 2026-11-01 against the v1.4.245 release page. Maturity rechecked 2026-11-08 against the v1.4.253 release page. Maturity rechecked 2026-11-15 against the v1.4.259 release page. Maturity rechecked 2026-11-22 against the v1.4.269 release page. Maturity rechecked 2026-11-29 against the v1.4.282 release page. Maturity rechecked 2026-12-06 against the v1.4.292 release page.",
+  "checked_on": "2026-12-07 (feature recheck from change reports; full pass 2026-09-30 (docs/release re-check; installed 2026-09-22))",
+  "source_note": "Re-checked 2026-09-30 against all 57 pages of onorca.dev/docs, the v1.4.217 release page, package.json and the repo home. Earlier: desktop and phone installed 2026-09-22, shipped app.asar read, memory measured on one PC. Maturity rechecked 2026-10-18 against the v1.4.229 release page. Maturity rechecked 2026-10-22 against the v1.4.237 release page. Maturity rechecked 2026-10-29 against the v1.4.244 release page. Maturity rechecked 2026-11-01 against the v1.4.245 release page. Maturity rechecked 2026-11-08 against the v1.4.253 release page. Maturity rechecked 2026-11-15 against the v1.4.259 release page. Maturity rechecked 2026-11-22 against the v1.4.269 release page. Maturity rechecked 2026-11-29 against the v1.4.282 release page. Maturity rechecked 2026-12-06 against the v1.4.292 release page. Features rechecked 2026-12-07 against the docs pages in the repo (docs/site/content/docs, 72 pages), release notes v1.4.218 to v1.4.294, package.json and GitHub's language breakdown.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
-      "value": "36 agents preset, plus any CLI agent",
+      "value": "41 agents preset, plus any CLI agent",
       "mark": "yes"
     },
     "harness_count": {
-      "value": "36 preset (\"works with any CLI agent\")",
+      "value": "41 preset (\"works with any CLI agent\")",
       "mark": "info"
     },
     "needs_you_signal": {
@@ -21,27 +21,27 @@
       "mark": "yes"
     },
     "approve_deny_prompt": {
-      "value": "Approval cards in its beta chat view, desktop and phone",
-      "mark": "experimental"
+      "value": "Approval cards in its chat view, desktop and phone",
+      "mark": "yes"
     },
     "cross_provider_delegation": {
       "value": "Workers on any agent, shown as child rows",
       "mark": "yes"
     },
     "always_on_assistant": {
-      "value": "Not in its docs (checked 2026-09-30)",
-      "mark": "undocumented"
+      "value": "Bots: standing agents you reach by chat, Slack or schedule",
+      "mark": "yes"
     },
     "conversation_gui_view": {
-      "value": "Experimental chat view over agent terminals",
-      "mark": "experimental"
+      "value": "Chat view for 20 agents; switch to the terminal anytime",
+      "mark": "yes"
     },
     "real_terminal": {
       "value": "Embedded GPU terminal, splits, restored scrollback",
       "mark": "yes"
     },
     "session_organization": {
-      "value": "Worktree per task; experimental kanban dashboard",
+      "value": "Worktree per task; projects can span several repos",
       "mark": "yes"
     },
     "prompt_scratchpad": {
@@ -61,7 +61,7 @@
       "mark": "yes"
     },
     "usage_hud": {
-      "value": "Usage and resets for 8 agents, 80% warning chip",
+      "value": "Usage and resets for 14 agents and plans, 80% warning chip",
       "mark": "yes"
     },
     "burn_rate_forecast": {
@@ -73,7 +73,7 @@
       "mark": "undocumented"
     },
     "account_hotswap": {
-      "value": "Switch Codex and Claude accounts, no re-login",
+      "value": "Saved accounts for Claude, Codex, Antigravity and 3 more",
       "mark": "yes"
     },
     "vault_task_source": {
@@ -93,12 +93,12 @@
       "mark": "experimental"
     },
     "agent_to_agent_messaging": {
-      "value": "Inbox messages via experimental orchestration",
-      "mark": "experimental"
+      "value": "Agents read and message chat agents by ID via its CLI",
+      "mark": "yes"
     },
     "knowledge_base": {
-      "value": "Leaves memory files to the agents; no store of its own",
-      "mark": "no"
+      "value": "Bots keep their own memory; other agents use their own files",
+      "mark": "partial"
     },
     "native_mobile_app": {
       "value": "iOS and Android companion, beta",
@@ -121,11 +121,11 @@
       "mark": "info"
     },
     "app_shell": {
-      "value": "Electron 43.7.5",
+      "value": "Electron 45.6.1",
       "mark": "info"
     },
     "languages": {
-      "value": "TypeScript ~95%, JavaScript ~4%, Swift <1%",
+      "value": "TypeScript ~96%, JavaScript ~3%, Swift <1%",
       "mark": "info"
     },
     "background_process": {
@@ -149,15 +149,15 @@
       "mark": "info"
     },
     "extensibility": {
-      "value": "Plugins in beta; scriptable CLI, skills",
-      "mark": "experimental"
+      "value": "Plugins on by default; scriptable CLI, skills",
+      "mark": "yes"
     },
     "teams_multiuser": {
-      "value": "Not in its docs (checked 2026-09-30)",
-      "mark": "undocumented"
+      "value": "Teammates can ask your bots from Slack, GitHub or Linear",
+      "mark": "partial"
     },
     "stability_maturity": {
-      "value": "v1.4.292 (2026-12-06), daily builds; chat, plugins, mobile still beta",
+      "value": "v1.4.292 (2026-12-06), daily builds; phone app and remote servers still beta",
       "mark": "info"
     },
     "notable_extras": {

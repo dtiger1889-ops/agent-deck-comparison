@@ -2,18 +2,18 @@
   "name": "VelaTerm",
   "url": "https://velaterm.com",
   "category": "agent manager",
-  "where_agents_run": "your machine + remote machines over SSH (or joined to your account with vela-server); phone or any browser through a pairing link",
+  "where_agents_run": "your machine + remote machines over SSH (or joined to your account with vela-server); its iOS and Android app, or any browser through a pairing link",
   "license": "MIT, free",
-  "checked_on": "2026-12-06 (change-report recheck of maturity; full pass 2026-09-30)",
-  "source_note": "Checked against its README, package.json, the file tree, all 16 English user-manual chapters and the changelog on velaterm.com/docs, and the v0.2.6 release page (2026-09-30). Not installed or run here. Maturity rechecked 2026-10-18 against the v0.2.11 release page. Maturity rechecked 2026-10-22 against the v0.2.13 release page. Maturity rechecked 2026-10-29 against the v0.2.14 release page. Maturity rechecked 2026-11-08 against the v0.3.0 release page. Maturity rechecked 2026-11-22 against the v0.3.4 release page. Maturity rechecked 2026-11-29 against the v0.3.7 release page. Maturity rechecked 2026-12-06 against the v0.3.9 release page.",
+  "checked_on": "2026-12-07 (feature recheck from change reports; full pass 2026-09-30)",
+  "source_note": "Checked against its README, package.json, the file tree, all 16 English user-manual chapters and the changelog on velaterm.com/docs, and the v0.2.6 release page (2026-09-30). Not installed or run here. Maturity rechecked 2026-10-18 against the v0.2.11 release page. Maturity rechecked 2026-10-22 against the v0.2.13 release page. Maturity rechecked 2026-10-29 against the v0.2.14 release page. Maturity rechecked 2026-11-08 against the v0.3.0 release page. Maturity rechecked 2026-11-22 against the v0.3.4 release page. Maturity rechecked 2026-11-29 against the v0.3.7 release page. Maturity rechecked 2026-12-06 against the v0.3.9 release page. Features rechecked 2026-12-07 against the README, docs/changelog.md (v0.2.7 to v0.3.9), the velaterm.com home and download pages, package.json and GitHub's language breakdown; the user-manual chapters were not updated since September.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
-      "value": "14 agents, each run as a managed session",
+      "value": "18 agents, each run as a managed session",
       "mark": "yes"
     },
     "harness_count": {
-      "value": "14, including Claude Code, Codex, OpenCode, Copilot, Cursor",
+      "value": "18 named, including Claude Code, Codex, Copilot, Antigravity",
       "mark": "info"
     },
     "needs_you_signal": {
@@ -25,7 +25,7 @@
       "mark": "yes"
     },
     "cross_provider_delegation": {
-      "value": "Child sessions on any of four agents, under the parent",
+      "value": "Child sessions on any agent, under the parent",
       "mark": "yes"
     },
     "always_on_assistant": {
@@ -33,7 +33,7 @@
       "mark": "undocumented"
     },
     "conversation_gui_view": {
-      "value": "Chat view for 5 agents; switch to terminal view anytime",
+      "value": "Chat view for 13 agents; switch to terminal view anytime",
       "mark": "yes"
     },
     "real_terminal": {
@@ -61,7 +61,7 @@
       "mark": "yes"
     },
     "usage_hud": {
-      "value": "Plan usage and reset times for Claude, Codex, Grok",
+      "value": "Plan usage and resets for Claude, Codex, Grok, Antigravity, ZCode",
       "mark": "yes"
     },
     "burn_rate_forecast": {
@@ -81,7 +81,7 @@
       "mark": "partial"
     },
     "issue_tracker_pipeline": {
-      "value": "Not in its docs; merges branches locally, no PRs",
+      "value": "Not in its docs; opens PRs from its Git panel, not from issues",
       "mark": "undocumented"
     },
     "worktree_management": {
@@ -101,8 +101,8 @@
       "mark": "yes"
     },
     "native_mobile_app": {
-      "value": "iOS and Android app in development, not yet published",
-      "mark": "planned"
+      "value": "iOS (App Store) and Android (Google Play or APK)",
+      "mark": "yes"
     },
     "phone_no_new_app": {
       "value": "Phone browser via a pairing link, encrypted",
@@ -117,7 +117,7 @@
       "mark": "undocumented"
     },
     "os": {
-      "value": "Windows, macOS, Linux; any browser; phone app not yet published",
+      "value": "Windows, macOS, Linux; any browser; iOS and Android app",
       "mark": "info"
     },
     "app_shell": {
@@ -125,7 +125,7 @@
       "mark": "info"
     },
     "languages": {
-      "value": "TypeScript ~46%, Rust ~39%, Python ~8%",
+      "value": "TypeScript ~45%, Rust ~43%, Python ~5%",
       "mark": "info"
     },
     "background_process": {
@@ -149,12 +149,12 @@
       "mark": "info"
     },
     "extensibility": {
-      "value": "Scriptable session commands and agent skills; no plugin API",
+      "value": "Scriptable commands, skills; plugins with no developer guide",
       "mark": "partial"
     },
     "teams_multiuser": {
-      "value": "Not in its docs; sharing is only between your devices",
-      "mark": "undocumented"
+      "value": "Invited accounts can watch a shared host, read-only",
+      "mark": "partial"
     },
     "stability_maturity": {
       "value": "v0.3.9 (2026-12-04); public since July 2026, near-daily releases; account sharing experimental",

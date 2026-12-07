@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "your machine + a self-hosted remote host (VM, server, WSL, Mac mini) over Tailscale or SSH; phone or browser through its web app",
   "license": "AGPL-3.0, free",
-  "checked_on": "2026-12-06 (change-report recheck of maturity; full pass 2026-09-29)",
-  "source_note": "Checked against its README, docs/ folder, source code, latest release (v2.4.138) and runpane.com. Not installed or run here. Maturity rechecked 2026-10-18 against the v2.4.185 release page. Maturity rechecked 2026-10-22 against the v2.4.193 release page. Maturity rechecked 2026-10-29 against the v2.4.207 release page. Maturity rechecked 2026-11-01 against the v2.4.212 release page. Maturity rechecked 2026-11-08 against the v2.4.215 release page. Maturity rechecked 2026-11-15 against the v2.4.227 release page. Maturity rechecked 2026-11-22 against the v2.4.249 release page. Maturity rechecked 2026-11-29 against the v2.4.265 release page. Maturity rechecked 2026-12-06 against the v2.4.275 release page.",
+  "checked_on": "2026-12-07 (feature recheck through v2.4.275; full pass 2026-09-29)",
+  "source_note": "Checked against its README, docs/ folder, source code, latest release (v2.4.138) and runpane.com. Not installed or run here. Maturity rechecked 2026-10-18 against the v2.4.185 release page. Maturity rechecked 2026-10-22 against the v2.4.193 release page. Maturity rechecked 2026-10-29 against the v2.4.207 release page. Maturity rechecked 2026-11-01 against the v2.4.212 release page. Maturity rechecked 2026-11-08 against the v2.4.215 release page. Maturity rechecked 2026-11-15 against the v2.4.227 release page. Maturity rechecked 2026-11-22 against the v2.4.249 release page. Maturity rechecked 2026-11-29 against the v2.4.265 release page. Maturity rechecked 2026-12-06 against the v2.4.275 release page. Feature rows rechecked 2026-12-07 against the README, docs/PANE_NOTIFY.md, CHAT_TABS.md, SESSIONS.md, TODOS.md, APPEARANCE.md, QR_PAIRING.md, NATIVE_MOBILE.md, package.json, the v2.4.275 assets, GitHub's language breakdown and the release notes since 2026-09-29: 16 cells updated (chat tabs, Approvals, App Store iPhone app, desktop dictation, QR pairing, to-do usage-limit pause and others); other rows unchanged.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -13,16 +13,16 @@
       "mark": "yes"
     },
     "harness_count": {
-      "value": "Any CLI agent; 3 with built-in status reading",
+      "value": "Any CLI agent; 6 with built-in support",
       "mark": "info"
     },
     "needs_you_signal": {
-      "value": "Status dots per pane read from the screen; phone push",
+      "value": "Approvals queue, status dots, desktop and phone alerts",
       "mark": "yes"
     },
     "approve_deny_prompt": {
-      "value": "Allow/deny dialog for Claude Code only, when enabled",
-      "mark": "partial"
+      "value": "Claude and chat-tab prompts in Approvals, desktop or phone",
+      "mark": "yes"
     },
     "cross_provider_delegation": {
       "value": "Pane Chat hands work to agent panes, listed together",
@@ -33,15 +33,15 @@
       "mark": "yes"
     },
     "conversation_gui_view": {
-      "value": "Terminals only, by design",
-      "mark": "no"
+      "value": "Chat tabs for Claude, Codex, Cursor, OpenCode, Antigravity",
+      "mark": "yes"
     },
     "real_terminal": {
       "value": "Real terminal per agent, 50,000 lines of scrollback",
       "mark": "yes"
     },
     "session_organization": {
-      "value": "Projects, then panes (one worktree each), then tabs",
+      "value": "Projects, Sessions, panes (one worktree each), tabs, to-dos",
       "mark": "yes"
     },
     "prompt_scratchpad": {
@@ -57,7 +57,7 @@
       "mark": "yes"
     },
     "appearance_control": {
-      "value": "Light and dark palettes plus terminal font and size",
+      "value": "27 themes, a custom theme, terminal font and size",
       "mark": "yes"
     },
     "usage_hud": {
@@ -69,8 +69,8 @@
       "mark": "no"
     },
     "limit_governor": {
-      "value": "Not in its docs (checked 2026-09-29)",
-      "mark": "undocumented"
+      "value": "To-dos wait at a usage limit, nudge the agent at reset",
+      "mark": "partial"
     },
     "account_hotswap": {
       "value": "Not in its docs (checked 2026-09-29)",
@@ -101,11 +101,11 @@
       "mark": "undocumented"
     },
     "native_mobile_app": {
-      "value": "iOS and Android test builds; not in the stores yet",
-      "mark": "experimental"
+      "value": "iPhone app on the App Store; Android app as an APK",
+      "mark": "yes"
     },
     "phone_no_new_app": {
-      "value": "Browser web app; needs Tailscale or an SSH tunnel",
+      "value": "Browser web app; pair by QR code on any network",
       "mark": "yes"
     },
     "remote_ssh": {
@@ -113,19 +113,19 @@
       "mark": "yes"
     },
     "voice_input": {
-      "value": "Dictation in phone and browser; not desktop",
-      "mark": "partial"
+      "value": "Dictation on desktop, phone and browser; needs a voice key",
+      "mark": "yes"
     },
     "os": {
-      "value": "Windows, macOS, Linux; phone through the browser",
+      "value": "Windows, macOS, Linux; iPhone and Android apps, browser",
       "mark": "info"
     },
     "app_shell": {
-      "value": "Electron 41",
+      "value": "Electron 43",
       "mark": "info"
     },
     "languages": {
-      "value": "TypeScript ~84%, Python ~7%",
+      "value": "TypeScript ~88%, Python ~5%",
       "mark": "info"
     },
     "background_process": {
@@ -133,7 +133,7 @@
       "mark": "info"
     },
     "download_size": {
-      "value": "115 MB Windows installer",
+      "value": "v2.4.275: 157 MB Windows installer",
       "mark": "info"
     },
     "ram_vs_claude_desktop": {
@@ -153,8 +153,8 @@
       "mark": "partial"
     },
     "teams_multiuser": {
-      "value": "Not in its docs (checked 2026-09-29)",
-      "mark": "undocumented"
+      "value": "Reach or hand off to a teammate's machine on Tailscale",
+      "mark": "partial"
     },
     "stability_maturity": {
       "value": "v2.4.275, started February 2026, frequent releases",
@@ -169,8 +169,8 @@
       "mark": "info"
     },
     "agent_context_view": {
-      "value": "Not in its docs (checked 2026-10-31)",
-      "mark": "undocumented"
+      "value": "File reads and edits show only as steps in chat tabs",
+      "mark": "no"
     }
   },
   "github_stars": 497

@@ -4,8 +4,8 @@
   "category": "other tool we looked at",
   "where_agents_run": "Wherever you start them; the board runs on your Mac or Linux machine, or one shared machine on a network you trust",
   "license": "AGPL-3.0, free",
-  "checked_on": "2026-12-06 (change-report recheck of maturity; full pass 2026-10-31)",
-  "source_note": "Checked README, license, release assets, language breakdown, and the agent-tool, storage and page code. A small, lightweight task board, not an agent manager: it starts and watches no agents. Your agents connect to it and take cards from it, and it hands each card to one agent at a time. Release 0.2.1. Not installed or run here. Maturity rechecked 2026-11-08 against the v0.4.1 release page. Maturity rechecked 2026-11-15 against the v0.4.2 release page. Maturity rechecked 2026-12-06 against the v0.4.3 release page.",
+  "checked_on": "2026-12-07 (recheck of download size and systems; full pass 2026-10-31)",
+  "source_note": "Checked README, license, release assets, language breakdown, and the agent-tool, storage and page code. A small, lightweight task board, not an agent manager: it starts and watches no agents. Your agents connect to it and take cards from it, and it hands each card to one agent at a time. Release 0.2.1. Not installed or run here. Maturity rechecked 2026-11-08 against the v0.4.1 release page. Maturity rechecked 2026-11-15 against the v0.4.2 release page. Maturity rechecked 2026-12-06 against the v0.4.3 release page. Download size and systems rechecked 2026-12-07 against the v0.4.3 release assets and README, which now include a Windows build.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -117,7 +117,7 @@
       "mark": "undocumented"
     },
     "os": {
-      "value": "macOS, Linux, Raspberry Pi; board in your browser",
+      "value": "macOS, Linux, Raspberry Pi, Windows; board in your browser",
       "mark": "info"
     },
     "app_shell": {
@@ -133,7 +133,7 @@
       "mark": "info"
     },
     "download_size": {
-      "value": "v0.2.1: 1.5 to 1.8 MB archives; 4.1 MB program",
+      "value": "v0.4.3: 1.8 to 2.8 MB archives; 5.3 to 6.9 MB program",
       "mark": "info"
     },
     "ram_vs_claude_desktop": {

@@ -4,16 +4,16 @@
   "category": "agent manager",
   "where_agents_run": "your machine (optionally inside a local Docker container); phone browser on your network (LAN or Tailscale)",
   "license": "MIT, free",
-  "checked_on": "2026-12-06 (change-report recheck of maturity; full pass 2026-10-28 targeted feature recheck)",
-  "source_note": "Checked against its README, PRIVACY.md, AGENTS.md, docs/ folder, package.json, source code and latest release (v3.1.0). Not installed or run here. Rechecked 2026-10-19: session organization and planner against the README and docs/kanban.md (new Markdown Kanban board per project). Rechecked 2026-10-28: README, docs/features.md, docs/kanban.md, docs/phone.md and v5.0.0 release assets. Updated navigation, tours, orchestration, GitHub intake and Android support; older cells were not rechecked. Tours explain changes and do not verify tests; optional tours and briefs consume model usage. Maturity rechecked 2026-10-29 against the v5.1.0 release page. Maturity rechecked 2026-12-06 against the v6.0.0 release page.",
+  "checked_on": "2026-12-07 (feature recheck for v6.0.0; full pass 2026-10-28 targeted feature recheck)",
+  "source_note": "Checked against its README, PRIVACY.md, AGENTS.md, docs/ folder, package.json, source code and latest release (v3.1.0). Not installed or run here. Rechecked 2026-10-19: session organization and planner against the README and docs/kanban.md (new Markdown Kanban board per project). Rechecked 2026-10-28: README, docs/features.md, docs/kanban.md, docs/phone.md and v5.0.0 release assets. Updated navigation, tours, orchestration, GitHub intake and Android support; older cells were not rechecked. Tours explain changes and do not verify tests; optional tours and briefs consume model usage. Maturity rechecked 2026-10-29 against the v5.1.0 release page. Maturity rechecked 2026-12-06 against the v6.0.0 release page. Feature rows rechecked 2026-12-07 against the README, docs/features.md, docs/custom-agents.md, docs/phone.md, package.json and the v5.1.0 and v6.0.0 release notes and assets: agents list, agent count, app shell and download size updated; other rows unchanged.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
-      "value": "Claude Code, Codex, Gemini and more side by side",
+      "value": "Claude Code, Codex, Copilot, OpenCode and more side by side",
       "mark": "yes"
     },
     "harness_count": {
-      "value": "6 built in, plus custom agent commands",
+      "value": "5 built in, plus any terminal agent you add",
       "mark": "info"
     },
     "needs_you_signal": {
@@ -121,7 +121,7 @@
       "mark": "info"
     },
     "app_shell": {
-      "value": "Electron 40 with SolidJS",
+      "value": "Electron 45 with SolidJS",
       "mark": "info"
     },
     "languages": {
@@ -133,7 +133,7 @@
       "mark": "info"
     },
     "download_size": {
-      "value": "v5.0.0: 270 MB dmg, 180 MB AppImage, 140 MB deb",
+      "value": "v6.0.0: 318 MB dmg, 212 MB AppImage, 167 MB deb",
       "mark": "info"
     },
     "ram_vs_claude_desktop": {

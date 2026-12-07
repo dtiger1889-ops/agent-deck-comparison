@@ -4,16 +4,16 @@
   "category": "agent manager",
   "where_agents_run": "your machine, or any host running its daemon (server, Docker, SSH); reached from desktop, phone, browser or CLI via relay or Tailscale",
   "license": "Apache-2.0, free; optional hosted Hub: free plan, Pro $15 per seat per month",
-  "checked_on": "2026-12-06 (change-report recheck of maturity; full pass 2026-09-30; installed 2026-09-06)",
-  "source_note": "Re-checked 2026-09-30 against paseo.sh/llms.txt and 68 docs pages (markdown), the changelog to v0.10.2, the download and Hub pages, package.json and the v0.10.2 release. Earlier: source read and installed/live-tested 2026-09-06. Rechecked 2026-10-16: maturity against the v0.11.4 release, agent count against paseo.sh/docs/supported-providers.md. Maturity rechecked 2026-10-22 against the v0.12.0 release page. Maturity rechecked 2026-10-29 against the v0.14.0 release page. Maturity rechecked 2026-11-08 against the v0.15.3 release page. Maturity rechecked 2026-11-15 against the v0.15.4 release page. Maturity rechecked 2026-11-22 against the v0.17.2 release page. Maturity rechecked 2026-11-29 against the v0.18.1 release page. Maturity rechecked 2026-12-06 against the v0.19.2 release page.",
+  "checked_on": "2026-12-07 (feature recheck from change reports; full pass 2026-09-30; installed 2026-09-06)",
+  "source_note": "Re-checked 2026-09-30 against paseo.sh/llms.txt and 68 docs pages (markdown), the changelog to v0.10.2, the download and Hub pages, package.json and the v0.10.2 release. Earlier: source read and installed/live-tested 2026-09-06. Rechecked 2026-10-16: maturity against the v0.11.4 release, agent count against paseo.sh/docs/supported-providers.md. Maturity rechecked 2026-10-22 against the v0.12.0 release page. Maturity rechecked 2026-10-29 against the v0.14.0 release page. Maturity rechecked 2026-11-08 against the v0.15.3 release page. Maturity rechecked 2026-11-15 against the v0.15.4 release page. Maturity rechecked 2026-11-22 against the v0.17.2 release page. Maturity rechecked 2026-11-29 against the v0.18.1 release page. Maturity rechecked 2026-12-06 against the v0.19.2 release page. Features rechecked 2026-12-07 against the public-docs pages in the repo (the source of paseo.sh/docs, 82 English pages), CHANGELOG.md 0.10.3 to 0.19.3, package.json and GitHub's language breakdown.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
-      "value": "Claude Code, Codex, OpenCode and 30+ more",
+      "value": "Claude Code, Codex, OpenCode and 40+ more",
       "mark": "yes"
     },
     "harness_count": {
-      "value": "43: 6 built in, 37 in its catalog, plus custom",
+      "value": "48: 10 built in, 38 in its catalog, plus custom",
       "mark": "info"
     },
     "needs_you_signal": {
@@ -61,12 +61,12 @@
       "mark": "yes"
     },
     "usage_hud": {
-      "value": "Plan usage for Claude, Codex, Copilot, Cursor and 3 more",
+      "value": "Plan usage, spend and resets for Claude, Codex, Copilot and more",
       "mark": "yes"
     },
     "burn_rate_forecast": {
-      "value": "Plan usage only; no forecast in docs",
-      "mark": "undocumented"
+      "value": "Shows when your pace will use up a quota before it resets",
+      "mark": "yes"
     },
     "limit_governor": {
       "value": "Not in its docs (checked 2026-09-30)",
@@ -81,7 +81,7 @@
       "mark": "undocumented"
     },
     "issue_tracker_pipeline": {
-      "value": "GitHub issues and PRs start agents; no Jira",
+      "value": "GitHub and Linear issues start agents; no Jira",
       "mark": "partial"
     },
     "worktree_management": {
@@ -125,7 +125,7 @@
       "mark": "info"
     },
     "languages": {
-      "value": "TypeScript ~98%, JavaScript ~1%",
+      "value": "TypeScript ~92%, JavaScript ~2%, Kotlin ~2%",
       "mark": "info"
     },
     "background_process": {

@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "Your Mac; phone browser over your Tailscale network",
   "license": "AGPL-3.0; Ghostty core MIT; free",
-  "checked_on": "2026-12-06 (change-report recheck of maturity; full pass 2026-10-28)",
-  "source_note": "Checked README, license, release assets, language breakdown, and Swift orchestration, phone and usage code. Release 1.8.4; current documentation may describe newer changes. Not installed or run here. The board demo labels most background tiles as stand-ins. Maturity rechecked 2026-11-08 against the 1.9.1 release page. Maturity rechecked 2026-11-15 against the 1.9.4 release page. Maturity rechecked 2026-11-29 against the 1.9.4.1 release page. Maturity rechecked 2026-12-06 against the 2.1.0 release page.",
+  "checked_on": "2026-12-07 (feature recheck for v2.1.0; full pass 2026-10-28)",
+  "source_note": "Checked README, license, release assets, language breakdown, and Swift orchestration, phone and usage code. Release 1.8.4; current documentation may describe newer changes. Not installed or run here. The board demo labels most background tiles as stand-ins. Maturity rechecked 2026-11-08 against the 1.9.1 release page. Maturity rechecked 2026-11-15 against the 1.9.4 release page. Maturity rechecked 2026-11-29 against the 1.9.4.1 release page. Maturity rechecked 2026-12-06 against the 2.1.0 release page. Feature rows rechecked 2026-12-07 against the README, the 1.8.5 to 2.1.0 release notes, the 2.1.0 release assets and GitHub's language breakdown: worktrees, languages and download size updated; other rows unchanged.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -85,7 +85,7 @@
       "mark": "undocumented"
     },
     "worktree_management": {
-      "value": "Agent races give each competitor its own worktree",
+      "value": "A worktree per agent for groups, races and night shift",
       "mark": "yes"
     },
     "planner_orchestrator": {
@@ -125,7 +125,7 @@
       "mark": "info"
     },
     "languages": {
-      "value": "Zig 61%, Swift 29%, JavaScript 2%",
+      "value": "Zig 58%, Swift 27%, C 5%",
       "mark": "info"
     },
     "background_process": {
@@ -133,7 +133,7 @@
       "mark": "info"
     },
     "download_size": {
-      "value": "v1.8.4: 22.2 MB Apple silicon zip",
+      "value": "v2.1.0: 25.7 MB Apple silicon zip",
       "mark": "info"
     },
     "ram_vs_claude_desktop": {

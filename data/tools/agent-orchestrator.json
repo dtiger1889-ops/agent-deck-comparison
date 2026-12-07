@@ -2,10 +2,10 @@
   "name": "Agent Orchestrator (AO)",
   "url": "https://github.com/OrchestratorInc/agent-orchestrator",
   "category": "agent manager",
-  "where_agents_run": "your machine; phone app over home Wi-Fi or Tailscale; cloud workspaces behind a waitlist",
+  "where_agents_run": "your machine, your own Linux VM as a remote host, or hosted cloud workspaces (optionally on your own compute account); phone app over home Wi-Fi, a tunnel or Tailscale",
   "license": "Apache-2.0, free",
-  "checked_on": "2026-12-06 (change-report recheck of maturity; full pass 2026-09-30)",
-  "source_note": "Checked 2026-09-30 against the README, docs/STATUS.md, go.work and frontend/package.json, docs.orchestrator.inc (intro, capabilities, trackers, Connect Mobile, FAQ, migration), orchestrator.inc and its changelog, and the v0.13.2 release. Not installed. Rechecked 2026-10-16: the repo moved to OrchestratorInc; agent count against its README's supported-agents list. Rechecked 2026-10-19: agent count against the README and the docs' built-in agent table (docs.orchestrator.inc/plugins/agents). Maturity rechecked 2026-10-22 against the v0.14.5 release page. Maturity rechecked 2026-10-29 against the v0.14.7 release page. Maturity rechecked 2026-11-01 against the v0.14.8 release page. Maturity rechecked 2026-11-08 against the v0.14.10 release page. Maturity rechecked 2026-11-15 against the v0.15.1 release page. Maturity rechecked 2026-11-22 against the v0.15.3 release page. Maturity rechecked 2026-11-29 against the v0.15.7 release page. Maturity rechecked 2026-12-06 against the v0.15.9 release page.",
+  "checked_on": "2026-12-07 (feature recheck from change reports; full pass 2026-09-30)",
+  "source_note": "Checked 2026-09-30 against the README, docs/STATUS.md, go.work and frontend/package.json, docs.orchestrator.inc (intro, capabilities, trackers, Connect Mobile, FAQ, migration), orchestrator.inc and its changelog, and the v0.13.2 release. Not installed. Rechecked 2026-10-16: the repo moved to OrchestratorInc; agent count against its README's supported-agents list. Rechecked 2026-10-19: agent count against the README and the docs' built-in agent table (docs.orchestrator.inc/plugins/agents). Maturity rechecked 2026-10-22 against the v0.14.5 release page. Maturity rechecked 2026-10-29 against the v0.14.7 release page. Maturity rechecked 2026-11-01 against the v0.14.8 release page. Maturity rechecked 2026-11-08 against the v0.14.10 release page. Maturity rechecked 2026-11-15 against the v0.15.1 release page. Maturity rechecked 2026-11-22 against the v0.15.3 release page. Maturity rechecked 2026-11-29 against the v0.15.7 release page. Maturity rechecked 2026-12-06 against the v0.15.9 release page. Features rechecked 2026-12-07 against the README, docs.orchestrator.inc/llms-full.txt, release notes since 2026-09-30, frontend/package.json and GitHub's language breakdown.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -13,7 +13,7 @@
       "mark": "yes"
     },
     "harness_count": {
-      "value": "36 per its README; 35 in its docs agent table",
+      "value": "44 per its README; 40 in its docs agent table",
       "mark": "info"
     },
     "needs_you_signal": {
@@ -33,7 +33,7 @@
       "mark": "partial"
     },
     "conversation_gui_view": {
-      "value": "Chat view for Codex, Claude Code, OpenCode, Droid",
+      "value": "Chat view for 16 agents; switch to the terminal anytime",
       "mark": "yes"
     },
     "real_terminal": {
@@ -73,15 +73,15 @@
       "mark": "undocumented"
     },
     "account_hotswap": {
-      "value": "Switch Codex accounts without re-login; Codex only",
-      "mark": "partial"
+      "value": "Claude Code and Codex accounts, picked per session",
+      "mark": "yes"
     },
     "vault_task_source": {
       "value": "Not in its docs (checked 2026-09-30)",
       "mark": "undocumented"
     },
     "issue_tracker_pipeline": {
-      "value": "GitHub issues only, opt-in; then PR, CI and review loop",
+      "value": "GitHub and GitLab issues, opt-in; then PR, CI, review loop",
       "mark": "partial"
     },
     "worktree_management": {
@@ -109,11 +109,11 @@
       "mark": "no"
     },
     "remote_ssh": {
-      "value": "Local by design; its FAQ says not to expose it remotely",
-      "mark": "no"
+      "value": "Your own Linux VM or other computer as a remote host",
+      "mark": "yes"
     },
     "voice_input": {
-      "value": "Dictation in the phone app",
+      "value": "Dictation in the phone app and on macOS",
       "mark": "yes"
     },
     "os": {
@@ -121,11 +121,11 @@
       "mark": "info"
     },
     "app_shell": {
-      "value": "Electron ^33.0.0, plus a separate Go backend",
+      "value": "Electron ^44.7.0, plus a separate Go backend",
       "mark": "info"
     },
     "languages": {
-      "value": "Go ~59%, TypeScript ~38%",
+      "value": "TypeScript ~51%, Go ~47%",
       "mark": "info"
     },
     "background_process": {
@@ -153,8 +153,8 @@
       "mark": "partial"
     },
     "teams_multiuser": {
-      "value": "Desktop is single-user; cloud version on a waitlist",
-      "mark": "planned"
+      "value": "Share a session or project to watch or write; signed-in users",
+      "mark": "yes"
     },
     "stability_maturity": {
       "value": "v0.15.9 (2026-12-02), nightly builds; rebuilt in Go, old npm CLI frozen",

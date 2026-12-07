@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-06",
+  "snapshot_date": "2026-12-07",
   "snapshot_note": "Cells come from each tool's own docs/posts at the dates shown; not re-verified beyond that pass.",
   "features": [
     {
@@ -266,16 +266,16 @@
       "category": "agent manager",
       "where_agents_run": "your machine + remote (SSH worktrees, Remote Orca Server (beta), headless `orca serve`, cloud VM (experimental)); phone companion (beta)",
       "license": "MIT, free",
-      "checked_on": "2026-12-06 (change-report recheck of maturity; full pass 2026-09-30 (docs/release re-check; installed 2026-09-22))",
-      "source_note": "Re-checked 2026-09-30 against all 57 pages of onorca.dev/docs, the v1.4.217 release page, package.json and the repo home. Earlier: desktop and phone installed 2026-09-22, shipped app.asar read, memory measured on one PC. Maturity rechecked 2026-10-18 against the v1.4.229 release page. Maturity rechecked 2026-10-22 against the v1.4.237 release page. Maturity rechecked 2026-10-29 against the v1.4.244 release page. Maturity rechecked 2026-11-01 against the v1.4.245 release page. Maturity rechecked 2026-11-08 against the v1.4.253 release page. Maturity rechecked 2026-11-15 against the v1.4.259 release page. Maturity rechecked 2026-11-22 against the v1.4.269 release page. Maturity rechecked 2026-11-29 against the v1.4.282 release page. Maturity rechecked 2026-12-06 against the v1.4.292 release page.",
+      "checked_on": "2026-12-07 (feature recheck from change reports; full pass 2026-09-30 (docs/release re-check; installed 2026-09-22))",
+      "source_note": "Re-checked 2026-09-30 against all 57 pages of onorca.dev/docs, the v1.4.217 release page, package.json and the repo home. Earlier: desktop and phone installed 2026-09-22, shipped app.asar read, memory measured on one PC. Maturity rechecked 2026-10-18 against the v1.4.229 release page. Maturity rechecked 2026-10-22 against the v1.4.237 release page. Maturity rechecked 2026-10-29 against the v1.4.244 release page. Maturity rechecked 2026-11-01 against the v1.4.245 release page. Maturity rechecked 2026-11-08 against the v1.4.253 release page. Maturity rechecked 2026-11-15 against the v1.4.259 release page. Maturity rechecked 2026-11-22 against the v1.4.269 release page. Maturity rechecked 2026-11-29 against the v1.4.282 release page. Maturity rechecked 2026-12-06 against the v1.4.292 release page. Features rechecked 2026-12-07 against the docs pages in the repo (docs/site/content/docs, 72 pages), release notes v1.4.218 to v1.4.294, package.json and GitHub's language breakdown.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
-          "value": "36 agents preset, plus any CLI agent",
+          "value": "41 agents preset, plus any CLI agent",
           "mark": "yes"
         },
         "harness_count": {
-          "value": "36 preset (\"works with any CLI agent\")",
+          "value": "41 preset (\"works with any CLI agent\")",
           "mark": "info"
         },
         "needs_you_signal": {
@@ -283,27 +283,27 @@
           "mark": "yes"
         },
         "approve_deny_prompt": {
-          "value": "Approval cards in its beta chat view, desktop and phone",
-          "mark": "experimental"
+          "value": "Approval cards in its chat view, desktop and phone",
+          "mark": "yes"
         },
         "cross_provider_delegation": {
           "value": "Workers on any agent, shown as child rows",
           "mark": "yes"
         },
         "always_on_assistant": {
-          "value": "Not in its docs (checked 2026-09-30)",
-          "mark": "undocumented"
+          "value": "Bots: standing agents you reach by chat, Slack or schedule",
+          "mark": "yes"
         },
         "conversation_gui_view": {
-          "value": "Experimental chat view over agent terminals",
-          "mark": "experimental"
+          "value": "Chat view for 20 agents; switch to the terminal anytime",
+          "mark": "yes"
         },
         "real_terminal": {
           "value": "Embedded GPU terminal, splits, restored scrollback",
           "mark": "yes"
         },
         "session_organization": {
-          "value": "Worktree per task; experimental kanban dashboard",
+          "value": "Worktree per task; projects can span several repos",
           "mark": "yes"
         },
         "prompt_scratchpad": {
@@ -323,7 +323,7 @@
           "mark": "yes"
         },
         "usage_hud": {
-          "value": "Usage and resets for 8 agents, 80% warning chip",
+          "value": "Usage and resets for 14 agents and plans, 80% warning chip",
           "mark": "yes"
         },
         "burn_rate_forecast": {
@@ -335,7 +335,7 @@
           "mark": "undocumented"
         },
         "account_hotswap": {
-          "value": "Switch Codex and Claude accounts, no re-login",
+          "value": "Saved accounts for Claude, Codex, Antigravity and 3 more",
           "mark": "yes"
         },
         "vault_task_source": {
@@ -355,12 +355,12 @@
           "mark": "experimental"
         },
         "agent_to_agent_messaging": {
-          "value": "Inbox messages via experimental orchestration",
-          "mark": "experimental"
+          "value": "Agents read and message chat agents by ID via its CLI",
+          "mark": "yes"
         },
         "knowledge_base": {
-          "value": "Leaves memory files to the agents; no store of its own",
-          "mark": "no"
+          "value": "Bots keep their own memory; other agents use their own files",
+          "mark": "partial"
         },
         "native_mobile_app": {
           "value": "iOS and Android companion, beta",
@@ -383,11 +383,11 @@
           "mark": "info"
         },
         "app_shell": {
-          "value": "Electron 43.7.5",
+          "value": "Electron 45.6.1",
           "mark": "info"
         },
         "languages": {
-          "value": "TypeScript ~95%, JavaScript ~4%, Swift <1%",
+          "value": "TypeScript ~96%, JavaScript ~3%, Swift <1%",
           "mark": "info"
         },
         "background_process": {
@@ -411,15 +411,15 @@
           "mark": "info"
         },
         "extensibility": {
-          "value": "Plugins in beta; scriptable CLI, skills",
-          "mark": "experimental"
+          "value": "Plugins on by default; scriptable CLI, skills",
+          "mark": "yes"
         },
         "teams_multiuser": {
-          "value": "Not in its docs (checked 2026-09-30)",
-          "mark": "undocumented"
+          "value": "Teammates can ask your bots from Slack, GitHub or Linear",
+          "mark": "partial"
         },
         "stability_maturity": {
-          "value": "v1.4.292 (2026-12-06), daily builds; chat, plugins, mobile still beta",
+          "value": "v1.4.292 (2026-12-06), daily builds; phone app and remote servers still beta",
           "mark": "info"
         },
         "notable_extras": {
@@ -441,18 +441,18 @@
       "name": "VelaTerm",
       "url": "https://velaterm.com",
       "category": "agent manager",
-      "where_agents_run": "your machine + remote machines over SSH (or joined to your account with vela-server); phone or any browser through a pairing link",
+      "where_agents_run": "your machine + remote machines over SSH (or joined to your account with vela-server); its iOS and Android app, or any browser through a pairing link",
       "license": "MIT, free",
-      "checked_on": "2026-12-06 (change-report recheck of maturity; full pass 2026-09-30)",
-      "source_note": "Checked against its README, package.json, the file tree, all 16 English user-manual chapters and the changelog on velaterm.com/docs, and the v0.2.6 release page (2026-09-30). Not installed or run here. Maturity rechecked 2026-10-18 against the v0.2.11 release page. Maturity rechecked 2026-10-22 against the v0.2.13 release page. Maturity rechecked 2026-10-29 against the v0.2.14 release page. Maturity rechecked 2026-11-08 against the v0.3.0 release page. Maturity rechecked 2026-11-22 against the v0.3.4 release page. Maturity rechecked 2026-11-29 against the v0.3.7 release page. Maturity rechecked 2026-12-06 against the v0.3.9 release page.",
+      "checked_on": "2026-12-07 (feature recheck from change reports; full pass 2026-09-30)",
+      "source_note": "Checked against its README, package.json, the file tree, all 16 English user-manual chapters and the changelog on velaterm.com/docs, and the v0.2.6 release page (2026-09-30). Not installed or run here. Maturity rechecked 2026-10-18 against the v0.2.11 release page. Maturity rechecked 2026-10-22 against the v0.2.13 release page. Maturity rechecked 2026-10-29 against the v0.2.14 release page. Maturity rechecked 2026-11-08 against the v0.3.0 release page. Maturity rechecked 2026-11-22 against the v0.3.4 release page. Maturity rechecked 2026-11-29 against the v0.3.7 release page. Maturity rechecked 2026-12-06 against the v0.3.9 release page. Features rechecked 2026-12-07 against the README, docs/changelog.md (v0.2.7 to v0.3.9), the velaterm.com home and download pages, package.json and GitHub's language breakdown; the user-manual chapters were not updated since September.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
-          "value": "14 agents, each run as a managed session",
+          "value": "18 agents, each run as a managed session",
           "mark": "yes"
         },
         "harness_count": {
-          "value": "14, including Claude Code, Codex, OpenCode, Copilot, Cursor",
+          "value": "18 named, including Claude Code, Codex, Copilot, Antigravity",
           "mark": "info"
         },
         "needs_you_signal": {
@@ -464,7 +464,7 @@
           "mark": "yes"
         },
         "cross_provider_delegation": {
-          "value": "Child sessions on any of four agents, under the parent",
+          "value": "Child sessions on any agent, under the parent",
           "mark": "yes"
         },
         "always_on_assistant": {
@@ -472,7 +472,7 @@
           "mark": "undocumented"
         },
         "conversation_gui_view": {
-          "value": "Chat view for 5 agents; switch to terminal view anytime",
+          "value": "Chat view for 13 agents; switch to terminal view anytime",
           "mark": "yes"
         },
         "real_terminal": {
@@ -500,7 +500,7 @@
           "mark": "yes"
         },
         "usage_hud": {
-          "value": "Plan usage and reset times for Claude, Codex, Grok",
+          "value": "Plan usage and resets for Claude, Codex, Grok, Antigravity, ZCode",
           "mark": "yes"
         },
         "burn_rate_forecast": {
@@ -520,7 +520,7 @@
           "mark": "partial"
         },
         "issue_tracker_pipeline": {
-          "value": "Not in its docs; merges branches locally, no PRs",
+          "value": "Not in its docs; opens PRs from its Git panel, not from issues",
           "mark": "undocumented"
         },
         "worktree_management": {
@@ -540,8 +540,8 @@
           "mark": "yes"
         },
         "native_mobile_app": {
-          "value": "iOS and Android app in development, not yet published",
-          "mark": "planned"
+          "value": "iOS (App Store) and Android (Google Play or APK)",
+          "mark": "yes"
         },
         "phone_no_new_app": {
           "value": "Phone browser via a pairing link, encrypted",
@@ -556,7 +556,7 @@
           "mark": "undocumented"
         },
         "os": {
-          "value": "Windows, macOS, Linux; any browser; phone app not yet published",
+          "value": "Windows, macOS, Linux; any browser; iOS and Android app",
           "mark": "info"
         },
         "app_shell": {
@@ -564,7 +564,7 @@
           "mark": "info"
         },
         "languages": {
-          "value": "TypeScript ~46%, Rust ~39%, Python ~8%",
+          "value": "TypeScript ~45%, Rust ~43%, Python ~5%",
           "mark": "info"
         },
         "background_process": {
@@ -588,12 +588,12 @@
           "mark": "info"
         },
         "extensibility": {
-          "value": "Scriptable session commands and agent skills; no plugin API",
+          "value": "Scriptable commands, skills; plugins with no developer guide",
           "mark": "partial"
         },
         "teams_multiuser": {
-          "value": "Not in its docs; sharing is only between your devices",
-          "mark": "undocumented"
+          "value": "Invited accounts can watch a shared host, read-only",
+          "mark": "partial"
         },
         "stability_maturity": {
           "value": "v0.3.9 (2026-12-04); public since July 2026, near-daily releases; account sharing experimental",
@@ -797,16 +797,16 @@
       "category": "agent manager",
       "where_agents_run": "your machine, or any host running its daemon (server, Docker, SSH); reached from desktop, phone, browser or CLI via relay or Tailscale",
       "license": "Apache-2.0, free; optional hosted Hub: free plan, Pro $15 per seat per month",
-      "checked_on": "2026-12-06 (change-report recheck of maturity; full pass 2026-09-30; installed 2026-09-06)",
-      "source_note": "Re-checked 2026-09-30 against paseo.sh/llms.txt and 68 docs pages (markdown), the changelog to v0.10.2, the download and Hub pages, package.json and the v0.10.2 release. Earlier: source read and installed/live-tested 2026-09-06. Rechecked 2026-10-16: maturity against the v0.11.4 release, agent count against paseo.sh/docs/supported-providers.md. Maturity rechecked 2026-10-22 against the v0.12.0 release page. Maturity rechecked 2026-10-29 against the v0.14.0 release page. Maturity rechecked 2026-11-08 against the v0.15.3 release page. Maturity rechecked 2026-11-15 against the v0.15.4 release page. Maturity rechecked 2026-11-22 against the v0.17.2 release page. Maturity rechecked 2026-11-29 against the v0.18.1 release page. Maturity rechecked 2026-12-06 against the v0.19.2 release page.",
+      "checked_on": "2026-12-07 (feature recheck from change reports; full pass 2026-09-30; installed 2026-09-06)",
+      "source_note": "Re-checked 2026-09-30 against paseo.sh/llms.txt and 68 docs pages (markdown), the changelog to v0.10.2, the download and Hub pages, package.json and the v0.10.2 release. Earlier: source read and installed/live-tested 2026-09-06. Rechecked 2026-10-16: maturity against the v0.11.4 release, agent count against paseo.sh/docs/supported-providers.md. Maturity rechecked 2026-10-22 against the v0.12.0 release page. Maturity rechecked 2026-10-29 against the v0.14.0 release page. Maturity rechecked 2026-11-08 against the v0.15.3 release page. Maturity rechecked 2026-11-15 against the v0.15.4 release page. Maturity rechecked 2026-11-22 against the v0.17.2 release page. Maturity rechecked 2026-11-29 against the v0.18.1 release page. Maturity rechecked 2026-12-06 against the v0.19.2 release page. Features rechecked 2026-12-07 against the public-docs pages in the repo (the source of paseo.sh/docs, 82 English pages), CHANGELOG.md 0.10.3 to 0.19.3, package.json and GitHub's language breakdown.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
-          "value": "Claude Code, Codex, OpenCode and 30+ more",
+          "value": "Claude Code, Codex, OpenCode and 40+ more",
           "mark": "yes"
         },
         "harness_count": {
-          "value": "43: 6 built in, 37 in its catalog, plus custom",
+          "value": "48: 10 built in, 38 in its catalog, plus custom",
           "mark": "info"
         },
         "needs_you_signal": {
@@ -854,12 +854,12 @@
           "mark": "yes"
         },
         "usage_hud": {
-          "value": "Plan usage for Claude, Codex, Copilot, Cursor and 3 more",
+          "value": "Plan usage, spend and resets for Claude, Codex, Copilot and more",
           "mark": "yes"
         },
         "burn_rate_forecast": {
-          "value": "Plan usage only; no forecast in docs",
-          "mark": "undocumented"
+          "value": "Shows when your pace will use up a quota before it resets",
+          "mark": "yes"
         },
         "limit_governor": {
           "value": "Not in its docs (checked 2026-09-30)",
@@ -874,7 +874,7 @@
           "mark": "undocumented"
         },
         "issue_tracker_pipeline": {
-          "value": "GitHub issues and PRs start agents; no Jira",
+          "value": "GitHub and Linear issues start agents; no Jira",
           "mark": "partial"
         },
         "worktree_management": {
@@ -918,7 +918,7 @@
           "mark": "info"
         },
         "languages": {
-          "value": "TypeScript ~98%, JavaScript ~1%",
+          "value": "TypeScript ~92%, JavaScript ~2%, Kotlin ~2%",
           "mark": "info"
         },
         "background_process": {
@@ -972,10 +972,10 @@
       "name": "Agent Orchestrator (AO)",
       "url": "https://github.com/OrchestratorInc/agent-orchestrator",
       "category": "agent manager",
-      "where_agents_run": "your machine; phone app over home Wi-Fi or Tailscale; cloud workspaces behind a waitlist",
+      "where_agents_run": "your machine, your own Linux VM as a remote host, or hosted cloud workspaces (optionally on your own compute account); phone app over home Wi-Fi, a tunnel or Tailscale",
       "license": "Apache-2.0, free",
-      "checked_on": "2026-12-06 (change-report recheck of maturity; full pass 2026-09-30)",
-      "source_note": "Checked 2026-09-30 against the README, docs/STATUS.md, go.work and frontend/package.json, docs.orchestrator.inc (intro, capabilities, trackers, Connect Mobile, FAQ, migration), orchestrator.inc and its changelog, and the v0.13.2 release. Not installed. Rechecked 2026-10-16: the repo moved to OrchestratorInc; agent count against its README's supported-agents list. Rechecked 2026-10-19: agent count against the README and the docs' built-in agent table (docs.orchestrator.inc/plugins/agents). Maturity rechecked 2026-10-22 against the v0.14.5 release page. Maturity rechecked 2026-10-29 against the v0.14.7 release page. Maturity rechecked 2026-11-01 against the v0.14.8 release page. Maturity rechecked 2026-11-08 against the v0.14.10 release page. Maturity rechecked 2026-11-15 against the v0.15.1 release page. Maturity rechecked 2026-11-22 against the v0.15.3 release page. Maturity rechecked 2026-11-29 against the v0.15.7 release page. Maturity rechecked 2026-12-06 against the v0.15.9 release page.",
+      "checked_on": "2026-12-07 (feature recheck from change reports; full pass 2026-09-30)",
+      "source_note": "Checked 2026-09-30 against the README, docs/STATUS.md, go.work and frontend/package.json, docs.orchestrator.inc (intro, capabilities, trackers, Connect Mobile, FAQ, migration), orchestrator.inc and its changelog, and the v0.13.2 release. Not installed. Rechecked 2026-10-16: the repo moved to OrchestratorInc; agent count against its README's supported-agents list. Rechecked 2026-10-19: agent count against the README and the docs' built-in agent table (docs.orchestrator.inc/plugins/agents). Maturity rechecked 2026-10-22 against the v0.14.5 release page. Maturity rechecked 2026-10-29 against the v0.14.7 release page. Maturity rechecked 2026-11-01 against the v0.14.8 release page. Maturity rechecked 2026-11-08 against the v0.14.10 release page. Maturity rechecked 2026-11-15 against the v0.15.1 release page. Maturity rechecked 2026-11-22 against the v0.15.3 release page. Maturity rechecked 2026-11-29 against the v0.15.7 release page. Maturity rechecked 2026-12-06 against the v0.15.9 release page. Features rechecked 2026-12-07 against the README, docs.orchestrator.inc/llms-full.txt, release notes since 2026-09-30, frontend/package.json and GitHub's language breakdown.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -983,7 +983,7 @@
           "mark": "yes"
         },
         "harness_count": {
-          "value": "36 per its README; 35 in its docs agent table",
+          "value": "44 per its README; 40 in its docs agent table",
           "mark": "info"
         },
         "needs_you_signal": {
@@ -1003,7 +1003,7 @@
           "mark": "partial"
         },
         "conversation_gui_view": {
-          "value": "Chat view for Codex, Claude Code, OpenCode, Droid",
+          "value": "Chat view for 16 agents; switch to the terminal anytime",
           "mark": "yes"
         },
         "real_terminal": {
@@ -1043,15 +1043,15 @@
           "mark": "undocumented"
         },
         "account_hotswap": {
-          "value": "Switch Codex accounts without re-login; Codex only",
-          "mark": "partial"
+          "value": "Claude Code and Codex accounts, picked per session",
+          "mark": "yes"
         },
         "vault_task_source": {
           "value": "Not in its docs (checked 2026-09-30)",
           "mark": "undocumented"
         },
         "issue_tracker_pipeline": {
-          "value": "GitHub issues only, opt-in; then PR, CI and review loop",
+          "value": "GitHub and GitLab issues, opt-in; then PR, CI, review loop",
           "mark": "partial"
         },
         "worktree_management": {
@@ -1079,11 +1079,11 @@
           "mark": "no"
         },
         "remote_ssh": {
-          "value": "Local by design; its FAQ says not to expose it remotely",
-          "mark": "no"
+          "value": "Your own Linux VM or other computer as a remote host",
+          "mark": "yes"
         },
         "voice_input": {
-          "value": "Dictation in the phone app",
+          "value": "Dictation in the phone app and on macOS",
           "mark": "yes"
         },
         "os": {
@@ -1091,11 +1091,11 @@
           "mark": "info"
         },
         "app_shell": {
-          "value": "Electron ^33.0.0, plus a separate Go backend",
+          "value": "Electron ^44.7.0, plus a separate Go backend",
           "mark": "info"
         },
         "languages": {
-          "value": "Go ~59%, TypeScript ~38%",
+          "value": "TypeScript ~51%, Go ~47%",
           "mark": "info"
         },
         "background_process": {
@@ -1123,8 +1123,8 @@
           "mark": "partial"
         },
         "teams_multiuser": {
-          "value": "Desktop is single-user; cloud version on a waitlist",
-          "mark": "planned"
+          "value": "Share a session or project to watch or write; signed-in users",
+          "mark": "yes"
         },
         "stability_maturity": {
           "value": "v0.15.9 (2026-12-02), nightly builds; rebuilt in Go, old npm CLI frozen",
@@ -1151,8 +1151,8 @@
       "category": "agent manager",
       "where_agents_run": "your machine + a self-hosted remote host (VM, server, WSL, Mac mini) over Tailscale or SSH; phone or browser through its web app",
       "license": "AGPL-3.0, free",
-      "checked_on": "2026-12-06 (change-report recheck of maturity; full pass 2026-09-29)",
-      "source_note": "Checked against its README, docs/ folder, source code, latest release (v2.4.138) and runpane.com. Not installed or run here. Maturity rechecked 2026-10-18 against the v2.4.185 release page. Maturity rechecked 2026-10-22 against the v2.4.193 release page. Maturity rechecked 2026-10-29 against the v2.4.207 release page. Maturity rechecked 2026-11-01 against the v2.4.212 release page. Maturity rechecked 2026-11-08 against the v2.4.215 release page. Maturity rechecked 2026-11-15 against the v2.4.227 release page. Maturity rechecked 2026-11-22 against the v2.4.249 release page. Maturity rechecked 2026-11-29 against the v2.4.265 release page. Maturity rechecked 2026-12-06 against the v2.4.275 release page.",
+      "checked_on": "2026-12-07 (feature recheck through v2.4.275; full pass 2026-09-29)",
+      "source_note": "Checked against its README, docs/ folder, source code, latest release (v2.4.138) and runpane.com. Not installed or run here. Maturity rechecked 2026-10-18 against the v2.4.185 release page. Maturity rechecked 2026-10-22 against the v2.4.193 release page. Maturity rechecked 2026-10-29 against the v2.4.207 release page. Maturity rechecked 2026-11-01 against the v2.4.212 release page. Maturity rechecked 2026-11-08 against the v2.4.215 release page. Maturity rechecked 2026-11-15 against the v2.4.227 release page. Maturity rechecked 2026-11-22 against the v2.4.249 release page. Maturity rechecked 2026-11-29 against the v2.4.265 release page. Maturity rechecked 2026-12-06 against the v2.4.275 release page. Feature rows rechecked 2026-12-07 against the README, docs/PANE_NOTIFY.md, CHAT_TABS.md, SESSIONS.md, TODOS.md, APPEARANCE.md, QR_PAIRING.md, NATIVE_MOBILE.md, package.json, the v2.4.275 assets, GitHub's language breakdown and the release notes since 2026-09-29: 16 cells updated (chat tabs, Approvals, App Store iPhone app, desktop dictation, QR pairing, to-do usage-limit pause and others); other rows unchanged.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -1160,16 +1160,16 @@
           "mark": "yes"
         },
         "harness_count": {
-          "value": "Any CLI agent; 3 with built-in status reading",
+          "value": "Any CLI agent; 6 with built-in support",
           "mark": "info"
         },
         "needs_you_signal": {
-          "value": "Status dots per pane read from the screen; phone push",
+          "value": "Approvals queue, status dots, desktop and phone alerts",
           "mark": "yes"
         },
         "approve_deny_prompt": {
-          "value": "Allow/deny dialog for Claude Code only, when enabled",
-          "mark": "partial"
+          "value": "Claude and chat-tab prompts in Approvals, desktop or phone",
+          "mark": "yes"
         },
         "cross_provider_delegation": {
           "value": "Pane Chat hands work to agent panes, listed together",
@@ -1180,15 +1180,15 @@
           "mark": "yes"
         },
         "conversation_gui_view": {
-          "value": "Terminals only, by design",
-          "mark": "no"
+          "value": "Chat tabs for Claude, Codex, Cursor, OpenCode, Antigravity",
+          "mark": "yes"
         },
         "real_terminal": {
           "value": "Real terminal per agent, 50,000 lines of scrollback",
           "mark": "yes"
         },
         "session_organization": {
-          "value": "Projects, then panes (one worktree each), then tabs",
+          "value": "Projects, Sessions, panes (one worktree each), tabs, to-dos",
           "mark": "yes"
         },
         "prompt_scratchpad": {
@@ -1204,7 +1204,7 @@
           "mark": "yes"
         },
         "appearance_control": {
-          "value": "Light and dark palettes plus terminal font and size",
+          "value": "27 themes, a custom theme, terminal font and size",
           "mark": "yes"
         },
         "usage_hud": {
@@ -1216,8 +1216,8 @@
           "mark": "no"
         },
         "limit_governor": {
-          "value": "Not in its docs (checked 2026-09-29)",
-          "mark": "undocumented"
+          "value": "To-dos wait at a usage limit, nudge the agent at reset",
+          "mark": "partial"
         },
         "account_hotswap": {
           "value": "Not in its docs (checked 2026-09-29)",
@@ -1248,11 +1248,11 @@
           "mark": "undocumented"
         },
         "native_mobile_app": {
-          "value": "iOS and Android test builds; not in the stores yet",
-          "mark": "experimental"
+          "value": "iPhone app on the App Store; Android app as an APK",
+          "mark": "yes"
         },
         "phone_no_new_app": {
-          "value": "Browser web app; needs Tailscale or an SSH tunnel",
+          "value": "Browser web app; pair by QR code on any network",
           "mark": "yes"
         },
         "remote_ssh": {
@@ -1260,19 +1260,19 @@
           "mark": "yes"
         },
         "voice_input": {
-          "value": "Dictation in phone and browser; not desktop",
-          "mark": "partial"
+          "value": "Dictation on desktop, phone and browser; needs a voice key",
+          "mark": "yes"
         },
         "os": {
-          "value": "Windows, macOS, Linux; phone through the browser",
+          "value": "Windows, macOS, Linux; iPhone and Android apps, browser",
           "mark": "info"
         },
         "app_shell": {
-          "value": "Electron 41",
+          "value": "Electron 43",
           "mark": "info"
         },
         "languages": {
-          "value": "TypeScript ~84%, Python ~7%",
+          "value": "TypeScript ~88%, Python ~5%",
           "mark": "info"
         },
         "background_process": {
@@ -1280,7 +1280,7 @@
           "mark": "info"
         },
         "download_size": {
-          "value": "115 MB Windows installer",
+          "value": "v2.4.275: 157 MB Windows installer",
           "mark": "info"
         },
         "ram_vs_claude_desktop": {
@@ -1300,8 +1300,8 @@
           "mark": "partial"
         },
         "teams_multiuser": {
-          "value": "Not in its docs (checked 2026-09-29)",
-          "mark": "undocumented"
+          "value": "Reach or hand off to a teammate's machine on Tailscale",
+          "mark": "partial"
         },
         "stability_maturity": {
           "value": "v2.4.275, started February 2026, frequent releases",
@@ -1316,8 +1316,8 @@
           "mark": "info"
         },
         "agent_context_view": {
-          "value": "Not in its docs (checked 2026-10-31)",
-          "mark": "undocumented"
+          "value": "File reads and edits show only as steps in chat tabs",
+          "mark": "no"
         }
       },
       "github_stars": 497
@@ -2212,9 +2212,9 @@
       "url": "https://github.com/amirfish1/claude-command-center",
       "category": "agent manager",
       "where_agents_run": "your machine, plus other machines you pair over SSH; phone or any browser on your own network (Tailscale)",
-      "license": "Source-available: free for non-commercial use, commercial use needs permission (MIT before 2026-07-28)",
-      "checked_on": "2026-12-06 (change-report recheck of maturity; full pass 2026-09-30)",
-      "source_note": "Checked against its README, docs/ folder, source code and latest release (v5.35.0). Not installed or run here. Maturity rechecked 2026-10-18 against the v5.38.0 release page. Maturity rechecked 2026-10-22 against the v5.39.0 release page. Maturity rechecked 2026-10-29 against the v5.41.1 release page. Maturity rechecked 2026-11-01 against the v5.42.0 release page. Maturity rechecked 2026-11-08 against the v5.43.0 release page. Maturity rechecked 2026-11-15 against the v5.46.0 release page. Maturity rechecked 2026-11-22 against the v7.0.0 release page. Maturity rechecked 2026-11-29 against the v7.1.0 release page. Maturity rechecked 2026-12-06 against the v7.4.0 release page.",
+      "license": "Source-available (FSL-1.1-MIT): free to use at work, not to resell or host as a rival; each release turns MIT after two years (MIT before 2026-07-28)",
+      "checked_on": "2026-12-07 (feature recheck through v7.4.0; full pass 2026-09-30)",
+      "source_note": "Checked against its README, docs/ folder, source code and latest release (v5.35.0). Not installed or run here. Maturity rechecked 2026-10-18 against the v5.38.0 release page. Maturity rechecked 2026-10-22 against the v5.39.0 release page. Maturity rechecked 2026-10-29 against the v5.41.1 release page. Maturity rechecked 2026-11-01 against the v5.42.0 release page. Maturity rechecked 2026-11-08 against the v5.43.0 release page. Maturity rechecked 2026-11-15 against the v5.46.0 release page. Maturity rechecked 2026-11-22 against the v7.0.0 release page. Maturity rechecked 2026-11-29 against the v7.1.0 release page. Maturity rechecked 2026-12-06 against the v7.4.0 release page. Feature rows rechecked 2026-12-07 against the README, docs/features.md, engine-support.md, oncall.md, install.md, the v7.3.0 DMG, GitHub's language breakdown and the release notes since 2026-09-30: engines, needs-you alerts, accounts, license, languages and download size updated; other rows unchanged.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -2222,11 +2222,11 @@
           "mark": "yes"
         },
         "harness_count": {
-          "value": "8, plus 3 more read-only",
+          "value": "13, plus Copilot and eve read-only",
           "mark": "info"
         },
         "needs_you_signal": {
-          "value": "Needs-you flag on each session row",
+          "value": "Needs-you flag per session; On-call messages your phone",
           "mark": "yes"
         },
         "approve_deny_prompt": {
@@ -2282,7 +2282,7 @@
           "mark": "partial"
         },
         "account_hotswap": {
-          "value": "API key profiles per spawn; not logins",
+          "value": "API key profiles per spawn; two Antigravity sign-ins",
           "mark": "partial"
         },
         "vault_task_source": {
@@ -2334,7 +2334,7 @@
           "mark": "info"
         },
         "languages": {
-          "value": "Python ~60%, JavaScript ~28%",
+          "value": "Python ~61%, JavaScript ~30%",
           "mark": "info"
         },
         "background_process": {
@@ -2342,7 +2342,7 @@
           "mark": "info"
         },
         "download_size": {
-          "value": "1.2 MB macOS app (fetches source on first run)",
+          "value": "v7.3.0: 3.7 MB macOS app (fetches source on first run)",
           "mark": "info"
         },
         "ram_vs_claude_desktop": {
@@ -2354,7 +2354,7 @@
           "mark": "no"
         },
         "license_cost": {
-          "value": "Source-available; free for non-commercial use",
+          "value": "Source-available (FSL-1.1-MIT); free, also at work",
           "mark": "info"
         },
         "extensibility": {
@@ -3629,8 +3629,8 @@
       "category": "other tool we looked at",
       "where_agents_run": "Wherever you start them; the board runs on your Mac or Linux machine, or one shared machine on a network you trust",
       "license": "AGPL-3.0, free",
-      "checked_on": "2026-12-06 (change-report recheck of maturity; full pass 2026-10-31)",
-      "source_note": "Checked README, license, release assets, language breakdown, and the agent-tool, storage and page code. A small, lightweight task board, not an agent manager: it starts and watches no agents. Your agents connect to it and take cards from it, and it hands each card to one agent at a time. Release 0.2.1. Not installed or run here. Maturity rechecked 2026-11-08 against the v0.4.1 release page. Maturity rechecked 2026-11-15 against the v0.4.2 release page. Maturity rechecked 2026-12-06 against the v0.4.3 release page.",
+      "checked_on": "2026-12-07 (recheck of download size and systems; full pass 2026-10-31)",
+      "source_note": "Checked README, license, release assets, language breakdown, and the agent-tool, storage and page code. A small, lightweight task board, not an agent manager: it starts and watches no agents. Your agents connect to it and take cards from it, and it hands each card to one agent at a time. Release 0.2.1. Not installed or run here. Maturity rechecked 2026-11-08 against the v0.4.1 release page. Maturity rechecked 2026-11-15 against the v0.4.2 release page. Maturity rechecked 2026-12-06 against the v0.4.3 release page. Download size and systems rechecked 2026-12-07 against the v0.4.3 release assets and README, which now include a Windows build.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -3742,7 +3742,7 @@
           "mark": "undocumented"
         },
         "os": {
-          "value": "macOS, Linux, Raspberry Pi; board in your browser",
+          "value": "macOS, Linux, Raspberry Pi, Windows; board in your browser",
           "mark": "info"
         },
         "app_shell": {
@@ -3758,7 +3758,7 @@
           "mark": "info"
         },
         "download_size": {
-          "value": "v0.2.1: 1.5 to 1.8 MB archives; 4.1 MB program",
+          "value": "v0.4.3: 1.8 to 2.8 MB archives; 5.3 to 6.9 MB program",
           "mark": "info"
         },
         "ram_vs_claude_desktop": {
@@ -4868,16 +4868,16 @@
       "category": "agent manager",
       "where_agents_run": "your machine (optionally inside a local Docker container); phone browser on your network (LAN or Tailscale)",
       "license": "MIT, free",
-      "checked_on": "2026-12-06 (change-report recheck of maturity; full pass 2026-10-28 targeted feature recheck)",
-      "source_note": "Checked against its README, PRIVACY.md, AGENTS.md, docs/ folder, package.json, source code and latest release (v3.1.0). Not installed or run here. Rechecked 2026-10-19: session organization and planner against the README and docs/kanban.md (new Markdown Kanban board per project). Rechecked 2026-10-28: README, docs/features.md, docs/kanban.md, docs/phone.md and v5.0.0 release assets. Updated navigation, tours, orchestration, GitHub intake and Android support; older cells were not rechecked. Tours explain changes and do not verify tests; optional tours and briefs consume model usage. Maturity rechecked 2026-10-29 against the v5.1.0 release page. Maturity rechecked 2026-12-06 against the v6.0.0 release page.",
+      "checked_on": "2026-12-07 (feature recheck for v6.0.0; full pass 2026-10-28 targeted feature recheck)",
+      "source_note": "Checked against its README, PRIVACY.md, AGENTS.md, docs/ folder, package.json, source code and latest release (v3.1.0). Not installed or run here. Rechecked 2026-10-19: session organization and planner against the README and docs/kanban.md (new Markdown Kanban board per project). Rechecked 2026-10-28: README, docs/features.md, docs/kanban.md, docs/phone.md and v5.0.0 release assets. Updated navigation, tours, orchestration, GitHub intake and Android support; older cells were not rechecked. Tours explain changes and do not verify tests; optional tours and briefs consume model usage. Maturity rechecked 2026-10-29 against the v5.1.0 release page. Maturity rechecked 2026-12-06 against the v6.0.0 release page. Feature rows rechecked 2026-12-07 against the README, docs/features.md, docs/custom-agents.md, docs/phone.md, package.json and the v5.1.0 and v6.0.0 release notes and assets: agents list, agent count, app shell and download size updated; other rows unchanged.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
-          "value": "Claude Code, Codex, Gemini and more side by side",
+          "value": "Claude Code, Codex, Copilot, OpenCode and more side by side",
           "mark": "yes"
         },
         "harness_count": {
-          "value": "6 built in, plus custom agent commands",
+          "value": "5 built in, plus any terminal agent you add",
           "mark": "info"
         },
         "needs_you_signal": {
@@ -4985,7 +4985,7 @@
           "mark": "info"
         },
         "app_shell": {
-          "value": "Electron 40 with SolidJS",
+          "value": "Electron 45 with SolidJS",
           "mark": "info"
         },
         "languages": {
@@ -4997,7 +4997,7 @@
           "mark": "info"
         },
         "download_size": {
-          "value": "v5.0.0: 270 MB dmg, 180 MB AppImage, 140 MB deb",
+          "value": "v6.0.0: 318 MB dmg, 212 MB AppImage, 167 MB deb",
           "mark": "info"
         },
         "ram_vs_claude_desktop": {
@@ -5217,13 +5217,13 @@
       "github_stars": 4
     },
     {
-      "name": "Superset",
-      "url": "https://superset.sh",
+      "name": "Paradev",
+      "url": "https://paradev.com",
       "category": "agent manager",
-      "where_agents_run": "your machine; other machines you add through its relay; its cloud workspaces where your account has them; iPhone and iPad app reaches them",
-      "license": "Elastic-2.0 (source-available); desktop app free, Pro $20 per user per month ($15 billed yearly)",
-      "checked_on": "2026-12-06 (change-report recheck of maturity; full pass 2026-09-30)",
-      "source_note": "Checked against docs.superset.sh (full docs text), superset.sh llms.txt, pricing and mobile blog posts, the repo README and desktop package.json, and the latest release (desktop v1.33.0). Not installed or run here. Rechecked 2026-10-19: iPad support, platforms and cloud workspace wording against the README and docs text, and plugins against superset.sh/plugins. Maturity rechecked 2026-10-22 against the desktop v1.39.0 release page. Maturity rechecked 2026-10-29 against the desktop v2.0.0 release page, now in the ParadevAI/Paradev repo. Maturity rechecked 2026-11-01 against the desktop v2.0.2 release page. Maturity rechecked 2026-11-08 against the desktop v2.0.6 release page. Maturity rechecked 2026-11-15 against the desktop v2.0.8 release page. Maturity rechecked 2026-11-22 against the desktop v2.0.11 release page. Maturity rechecked 2026-11-29 against the desktop v2.0.12 release page. Maturity rechecked 2026-12-06 against the desktop-v2.0.15 release page.",
+      "where_agents_run": "your machine; other machines you add through its relay (Pro plan); its cloud workspaces (Team and Ultra plans); iPhone, iPad and Android apps reach them",
+      "license": "MIT (open source); desktop app and CLI free, Pro $20 per user per month ($16 billed yearly), Team $60, Ultra $200",
+      "checked_on": "2026-12-07 (full docs pass after the rename from Superset to Paradev)",
+      "source_note": "Paradev was named Superset until late October 2026; superset.sh and docs.superset.sh now forward to paradev.com and docs.paradev.com. Checked 2026-12-07 against the full docs text (docs.paradev.com/llms-full.txt), the paradev.com home and pricing pages, the ParadevAI/Paradev README and apps/desktop/package.json, and the desktop-v2.0.15 release assets. Not installed or run here. Earlier: full pass 2026-09-30 against docs.superset.sh; maturity rechecked against each new release page from 2026-10-22 to 2026-12-06.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -5231,7 +5231,7 @@
           "mark": "yes"
         },
         "harness_count": {
-          "value": "20 named CLIs plus its own chat; others via custom command",
+          "value": "22 built-in CLIs plus its own chat; others as custom agents",
           "mark": "info"
         },
         "needs_you_signal": {
@@ -5239,20 +5239,20 @@
           "mark": "yes"
         },
         "approve_deny_prompt": {
-          "value": "Its own chat agent only; others ask in their terminal",
-          "mark": "partial"
+          "value": "Approve or decline in chat for 5 agents; full access by default",
+          "mark": "yes"
         },
         "cross_provider_delegation": {
           "value": "Coordinator hands parts to any agent, one workspace each",
           "mark": "yes"
         },
         "always_on_assistant": {
-          "value": "@superset Slack bot files tasks and starts agents (Pro)",
+          "value": "@Paradev Slack bot files tasks and starts agents (Pro)",
           "mark": "partial"
         },
         "conversation_gui_view": {
-          "value": "Chat for its own agent only; others are terminals",
-          "mark": "partial"
+          "value": "Chat view for Claude Code, Codex, OpenCode, Antigravity, Pi",
+          "mark": "yes"
         },
         "real_terminal": {
           "value": "Agent's own terminal per workspace, survives restarts",
@@ -5287,7 +5287,7 @@
           "mark": "undocumented"
         },
         "limit_governor": {
-          "value": "Not in its docs (checked 2026-09-30)",
+          "value": "Not in its docs (checked 2026-12-07)",
           "mark": "undocumented"
         },
         "account_hotswap": {
@@ -5315,11 +5315,11 @@
           "mark": "yes"
         },
         "knowledge_base": {
-          "value": "Not in its docs (checked 2026-09-30)",
+          "value": "Not in its docs (checked 2026-12-07)",
           "mark": "undocumented"
         },
         "native_mobile_app": {
-          "value": "iPhone and iPad app (iOS 26, Pro plan); Android waitlist",
+          "value": "iPhone, iPad and Android apps (Pro plan; iOS 26 or later)",
           "mark": "yes"
         },
         "phone_no_new_app": {
@@ -5331,15 +5331,15 @@
           "mark": "yes"
         },
         "voice_input": {
-          "value": "Dictation in the iPhone app only",
+          "value": "Dictation in the phone app only",
           "mark": "partial"
         },
         "os": {
-          "value": "macOS; Linux experimental; no Windows yet; iPhone, iPad app",
+          "value": "macOS; Linux experimental; no Windows yet; iPhone, iPad, Android app",
           "mark": "info"
         },
         "app_shell": {
-          "value": "Electron 41.10.3 desktop app",
+          "value": "Electron 44.10.0 desktop app",
           "mark": "info"
         },
         "languages": {
@@ -5351,7 +5351,7 @@
           "mark": "info"
         },
         "download_size": {
-          "value": "v1.33.0: 434 MB Apple Silicon dmg, 446 MB Intel dmg, 537 MB Linux AppImage",
+          "value": "v2.0.15: 253 MB Apple Silicon dmg, 265 MB Intel dmg, 281 MB Linux AppImage",
           "mark": "info"
         },
         "ram_vs_claude_desktop": {
@@ -5363,15 +5363,15 @@
           "mark": "partial"
         },
         "license_cost": {
-          "value": "Elastic-2.0; desktop free, Pro $20/user/month ($15 yearly)",
+          "value": "MIT; desktop free, Pro $20/user/month ($16 yearly)",
           "mark": "info"
         },
         "extensibility": {
-          "value": "Plugins for every agent, CLI, SDK, MCP server, themes",
+          "value": "Plugins for Claude Code and Codex; CLI, SDK, MCP server, themes",
           "mark": "yes"
         },
         "teams_multiuser": {
-          "value": "Organizations, shared machines; SSO on Enterprise",
+          "value": "Organizations, shared hosts, org plugins; SSO on Enterprise",
           "mark": "yes"
         },
         "stability_maturity": {
@@ -5387,11 +5387,11 @@
           "mark": "info"
         },
         "agent_context_view": {
-          "value": "Not in its docs (checked 2026-10-31)",
+          "value": "Not in its docs (checked 2026-12-07)",
           "mark": "undocumented"
         }
       },
-      "github_stars": 14740
+      "github_stars": 17223
     },
     {
       "name": "T3 Code",
@@ -5399,16 +5399,16 @@
       "category": "agent manager",
       "where_agents_run": "your machine + another machine you pair or reach over SSH (Linux or Apple Silicon Mac); phone, browser or another desktop app control it through T3 Connect, Tailscale or a local network",
       "license": "MIT, free",
-      "checked_on": "2026-12-06 (change-report recheck of maturity; teams rechecked 2026-10-31; full pass 2026-09-29)",
-      "source_note": "Checked against its README, docs/ folder, source code at commit 4222485, latest stable release (v0.0.43) and t3.codes. Not installed or run here. Maturity rechecked 2026-10-18 against the v0.1.0 release page. Maturity rechecked 2026-10-22 against the v0.1.1 release page. Maturity rechecked 2026-10-29 against the v0.1.4 release page. Teams rechecked 2026-10-31 against its guest-links doc. Maturity rechecked 2026-11-01 against the v0.1.6 release page. Maturity rechecked 2026-11-08 against the v0.1.7 release page. Maturity rechecked 2026-11-15 against the v0.1.9 release page. Maturity rechecked 2026-11-22 against the v0.1.11 release page. Maturity rechecked 2026-11-29 against the v0.1.13 release page. Maturity rechecked 2026-12-06 against the v0.1.14 release page.",
+      "checked_on": "2026-12-07 (feature recheck through v0.1.14; full pass 2026-09-29)",
+      "source_note": "Checked against its README, docs/ folder, source code at commit 4222485, latest stable release (v0.0.43) and t3.codes. Not installed or run here. Maturity rechecked 2026-10-18 against the v0.1.0 release page. Maturity rechecked 2026-10-22 against the v0.1.1 release page. Maturity rechecked 2026-10-29 against the v0.1.4 release page. Teams rechecked 2026-10-31 against its guest-links doc. Maturity rechecked 2026-11-01 against the v0.1.6 release page. Maturity rechecked 2026-11-08 against the v0.1.7 release page. Maturity rechecked 2026-11-15 against the v0.1.9 release page. Maturity rechecked 2026-11-22 against the v0.1.11 release page. Maturity rechecked 2026-11-29 against the v0.1.13 release page. Maturity rechecked 2026-12-06 against the v0.1.14 release page. Feature rows rechecked 2026-12-07 against the README, docs/user (subagents, source-control, voice-input, outside-agents, guest-links, usage, workflows, tools, terminal, portable-handoffs), apps/desktop/package.json, the v0.1.14 assets, GitHub's language breakdown and the stable release notes since 2026-09-29: 10 cells updated (agents list, delegation, issue intake, planner, agent messaging, voice, extensibility, guests, download size); other rows unchanged.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
-          "value": "6 agents side by side in one sidebar, your own logins",
+          "value": "9 agents plus any ACP agent in one sidebar, your own logins",
           "mark": "yes"
         },
         "harness_count": {
-          "value": "6: Claude Code, Codex, Cursor, Grok, OpenCode, Antigravity",
+          "value": "9 named, plus any ACP agent",
           "mark": "info"
         },
         "needs_you_signal": {
@@ -5420,8 +5420,8 @@
           "mark": "yes"
         },
         "cross_provider_delegation": {
-          "value": "All agents in one sidebar; no agent-to-agent hand-off",
-          "mark": "partial"
+          "value": "Hands a task to another agent in a child thread",
+          "mark": "yes"
         },
         "always_on_assistant": {
           "value": "Not in its docs (checked 2026-09-29)",
@@ -5476,20 +5476,20 @@
           "mark": "no"
         },
         "issue_tracker_pipeline": {
-          "value": "Full pull request flow on 6 hosts; no issue intake",
-          "mark": "partial"
+          "value": "Issues from GitHub, Linear, Jira and more, linked to PRs",
+          "mark": "yes"
         },
         "worktree_management": {
           "value": "New worktree per thread, one per model",
           "mark": "yes"
         },
         "planner_orchestrator": {
-          "value": "Plan mode for one agent; no splitting across agents",
-          "mark": "partial"
+          "value": "A thread splits work across agents, worktrees and machines",
+          "mark": "yes"
         },
         "agent_to_agent_messaging": {
-          "value": "No way for one thread to message another",
-          "mark": "no"
+          "value": "Agents start and message threads through T3's MCP tools",
+          "mark": "yes"
         },
         "knowledge_base": {
           "value": "Not in its docs (checked 2026-09-29)",
@@ -5508,8 +5508,8 @@
           "mark": "yes"
         },
         "voice_input": {
-          "value": "Dictation in the iPhone app only",
-          "mark": "partial"
+          "value": "Dictation on desktop, web, iPhone and Android",
+          "mark": "yes"
         },
         "os": {
           "value": "Windows, macOS, Linux; iOS, Android; any browser",
@@ -5528,7 +5528,7 @@
           "mark": "info"
         },
         "download_size": {
-          "value": "209 MB Windows installer",
+          "value": "v0.1.14: 394 MB Windows installer",
           "mark": "info"
         },
         "ram_vs_claude_desktop": {
@@ -5544,11 +5544,11 @@
           "mark": "info"
         },
         "extensibility": {
-          "value": "No plugins or SDK; custom themes only",
-          "mark": "no"
+          "value": "MCP for outside agents, CLI, script workflows; no plugins",
+          "mark": "partial"
         },
         "teams_multiuser": {
-          "value": "Guest links (beta): a teammate follows one thread, no account",
+          "value": "Guest links (Labs): a guest watches, you approve messages",
           "mark": "experimental"
         },
         "stability_maturity": {
@@ -5753,8 +5753,8 @@
       "category": "agent manager",
       "where_agents_run": "Your Mac; phone browser over your Tailscale network",
       "license": "AGPL-3.0; Ghostty core MIT; free",
-      "checked_on": "2026-12-06 (change-report recheck of maturity; full pass 2026-10-28)",
-      "source_note": "Checked README, license, release assets, language breakdown, and Swift orchestration, phone and usage code. Release 1.8.4; current documentation may describe newer changes. Not installed or run here. The board demo labels most background tiles as stand-ins. Maturity rechecked 2026-11-08 against the 1.9.1 release page. Maturity rechecked 2026-11-15 against the 1.9.4 release page. Maturity rechecked 2026-11-29 against the 1.9.4.1 release page. Maturity rechecked 2026-12-06 against the 2.1.0 release page.",
+      "checked_on": "2026-12-07 (feature recheck for v2.1.0; full pass 2026-10-28)",
+      "source_note": "Checked README, license, release assets, language breakdown, and Swift orchestration, phone and usage code. Release 1.8.4; current documentation may describe newer changes. Not installed or run here. The board demo labels most background tiles as stand-ins. Maturity rechecked 2026-11-08 against the 1.9.1 release page. Maturity rechecked 2026-11-15 against the 1.9.4 release page. Maturity rechecked 2026-11-29 against the 1.9.4.1 release page. Maturity rechecked 2026-12-06 against the 2.1.0 release page. Feature rows rechecked 2026-12-07 against the README, the 1.8.5 to 2.1.0 release notes, the 2.1.0 release assets and GitHub's language breakdown: worktrees, languages and download size updated; other rows unchanged.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -5834,7 +5834,7 @@
           "mark": "undocumented"
         },
         "worktree_management": {
-          "value": "Agent races give each competitor its own worktree",
+          "value": "A worktree per agent for groups, races and night shift",
           "mark": "yes"
         },
         "planner_orchestrator": {
@@ -5874,7 +5874,7 @@
           "mark": "info"
         },
         "languages": {
-          "value": "Zig 61%, Swift 29%, JavaScript 2%",
+          "value": "Zig 58%, Swift 27%, C 5%",
           "mark": "info"
         },
         "background_process": {
@@ -5882,7 +5882,7 @@
           "mark": "info"
         },
         "download_size": {
-          "value": "v1.8.4: 22.2 MB Apple silicon zip",
+          "value": "v2.1.0: 25.7 MB Apple silicon zip",
           "mark": "info"
         },
         "ram_vs_claude_desktop": {
@@ -6638,8 +6638,8 @@
       "category": "agent manager",
       "where_agents_run": "your machine, plus remote machines over SSH and WSL",
       "license": "GPL-3.0-or-later with some Apache-2.0 parts; free, Pro $10 a month",
-      "checked_on": "2026-12-06 (change-report recheck of maturity; full pass 2026-10-15)",
-      "source_note": "Checked against its docs (AI overview, Agent Panel, External Agents, Parallel Agents, Terminal Threads, Tool Permissions, Instructions, Skills, remote development, collaboration, themes, extensions, git, plans and pricing, installation), its pricing page, its blog posts on Parallel Agents, Terminal Threads, Agent Metrics and Zed 1.0, GitHub repo data and the thread status code in the source. Not installed or run here. Maturity rechecked 2026-10-22 against the v1.25.2 release page. Maturity rechecked 2026-10-29 against the v1.26.2 release page. Maturity rechecked 2026-11-08 against the v1.27.0 release page. Maturity rechecked 2026-11-15 against the v1.28.1 release page. Maturity rechecked 2026-11-22 against the v1.29.3 release page (star count not rechecked). Maturity rechecked 2026-11-29 against the v1.30.2 release page (star count not rechecked). Maturity rechecked 2026-12-06 against the v1.31.0 release page (star count not rechecked).",
+      "checked_on": "2026-12-07 (recheck of star count; full pass 2026-10-15)",
+      "source_note": "Checked against its docs (AI overview, Agent Panel, External Agents, Parallel Agents, Terminal Threads, Tool Permissions, Instructions, Skills, remote development, collaboration, themes, extensions, git, plans and pricing, installation), its pricing page, its blog posts on Parallel Agents, Terminal Threads, Agent Metrics and Zed 1.0, GitHub repo data and the thread status code in the source. Not installed or run here. Maturity rechecked 2026-10-22 against the v1.25.2 release page. Maturity rechecked 2026-10-29 against the v1.26.2 release page. Maturity rechecked 2026-11-08 against the v1.27.0 release page. Maturity rechecked 2026-11-15 against the v1.28.1 release page. Maturity rechecked 2026-11-22 against the v1.29.3 release page (star count not rechecked). Maturity rechecked 2026-11-29 against the v1.30.2 release page (star count not rechecked). Maturity rechecked 2026-12-06 against the v1.31.0 release page (star count not rechecked). Star count rechecked 2026-12-07 against the GitHub API.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -6791,7 +6791,7 @@
           "mark": "yes"
         },
         "stability_maturity": {
-          "value": "v1.31.0; 1.0 since April 2026; ~91,800 stars",
+          "value": "v1.31.0; 1.0 since April 2026; ~96,500 stars",
           "mark": "info"
         },
         "notable_extras": {
@@ -6807,7 +6807,7 @@
           "mark": "partial"
         }
       },
-      "github_stars": 91756
+      "github_stars": 96483
     }
   ]
 }

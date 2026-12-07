@@ -1,11 +1,11 @@
 {
-  "name": "Superset",
-  "url": "https://superset.sh",
+  "name": "Paradev",
+  "url": "https://paradev.com",
   "category": "agent manager",
-  "where_agents_run": "your machine; other machines you add through its relay; its cloud workspaces where your account has them; iPhone and iPad app reaches them",
-  "license": "Elastic-2.0 (source-available); desktop app free, Pro $20 per user per month ($15 billed yearly)",
-  "checked_on": "2026-12-06 (change-report recheck of maturity; full pass 2026-09-30)",
-  "source_note": "Checked against docs.superset.sh (full docs text), superset.sh llms.txt, pricing and mobile blog posts, the repo README and desktop package.json, and the latest release (desktop v1.33.0). Not installed or run here. Rechecked 2026-10-19: iPad support, platforms and cloud workspace wording against the README and docs text, and plugins against superset.sh/plugins. Maturity rechecked 2026-10-22 against the desktop v1.39.0 release page. Maturity rechecked 2026-10-29 against the desktop v2.0.0 release page, now in the ParadevAI/Paradev repo. Maturity rechecked 2026-11-01 against the desktop v2.0.2 release page. Maturity rechecked 2026-11-08 against the desktop v2.0.6 release page. Maturity rechecked 2026-11-15 against the desktop v2.0.8 release page. Maturity rechecked 2026-11-22 against the desktop v2.0.11 release page. Maturity rechecked 2026-11-29 against the desktop v2.0.12 release page. Maturity rechecked 2026-12-06 against the desktop-v2.0.15 release page.",
+  "where_agents_run": "your machine; other machines you add through its relay (Pro plan); its cloud workspaces (Team and Ultra plans); iPhone, iPad and Android apps reach them",
+  "license": "MIT (open source); desktop app and CLI free, Pro $20 per user per month ($16 billed yearly), Team $60, Ultra $200",
+  "checked_on": "2026-12-07 (full docs pass after the rename from Superset to Paradev)",
+  "source_note": "Paradev was named Superset until late October 2026; superset.sh and docs.superset.sh now forward to paradev.com and docs.paradev.com. Checked 2026-12-07 against the full docs text (docs.paradev.com/llms-full.txt), the paradev.com home and pricing pages, the ParadevAI/Paradev README and apps/desktop/package.json, and the desktop-v2.0.15 release assets. Not installed or run here. Earlier: full pass 2026-09-30 against docs.superset.sh; maturity rechecked against each new release page from 2026-10-22 to 2026-12-06.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -13,7 +13,7 @@
       "mark": "yes"
     },
     "harness_count": {
-      "value": "20 named CLIs plus its own chat; others via custom command",
+      "value": "22 built-in CLIs plus its own chat; others as custom agents",
       "mark": "info"
     },
     "needs_you_signal": {
@@ -21,20 +21,20 @@
       "mark": "yes"
     },
     "approve_deny_prompt": {
-      "value": "Its own chat agent only; others ask in their terminal",
-      "mark": "partial"
+      "value": "Approve or decline in chat for 5 agents; full access by default",
+      "mark": "yes"
     },
     "cross_provider_delegation": {
       "value": "Coordinator hands parts to any agent, one workspace each",
       "mark": "yes"
     },
     "always_on_assistant": {
-      "value": "@superset Slack bot files tasks and starts agents (Pro)",
+      "value": "@Paradev Slack bot files tasks and starts agents (Pro)",
       "mark": "partial"
     },
     "conversation_gui_view": {
-      "value": "Chat for its own agent only; others are terminals",
-      "mark": "partial"
+      "value": "Chat view for Claude Code, Codex, OpenCode, Antigravity, Pi",
+      "mark": "yes"
     },
     "real_terminal": {
       "value": "Agent's own terminal per workspace, survives restarts",
@@ -69,7 +69,7 @@
       "mark": "undocumented"
     },
     "limit_governor": {
-      "value": "Not in its docs (checked 2026-09-30)",
+      "value": "Not in its docs (checked 2026-12-07)",
       "mark": "undocumented"
     },
     "account_hotswap": {
@@ -97,11 +97,11 @@
       "mark": "yes"
     },
     "knowledge_base": {
-      "value": "Not in its docs (checked 2026-09-30)",
+      "value": "Not in its docs (checked 2026-12-07)",
       "mark": "undocumented"
     },
     "native_mobile_app": {
-      "value": "iPhone and iPad app (iOS 26, Pro plan); Android waitlist",
+      "value": "iPhone, iPad and Android apps (Pro plan; iOS 26 or later)",
       "mark": "yes"
     },
     "phone_no_new_app": {
@@ -113,15 +113,15 @@
       "mark": "yes"
     },
     "voice_input": {
-      "value": "Dictation in the iPhone app only",
+      "value": "Dictation in the phone app only",
       "mark": "partial"
     },
     "os": {
-      "value": "macOS; Linux experimental; no Windows yet; iPhone, iPad app",
+      "value": "macOS; Linux experimental; no Windows yet; iPhone, iPad, Android app",
       "mark": "info"
     },
     "app_shell": {
-      "value": "Electron 41.10.3 desktop app",
+      "value": "Electron 44.10.0 desktop app",
       "mark": "info"
     },
     "languages": {
@@ -133,7 +133,7 @@
       "mark": "info"
     },
     "download_size": {
-      "value": "v1.33.0: 434 MB Apple Silicon dmg, 446 MB Intel dmg, 537 MB Linux AppImage",
+      "value": "v2.0.15: 253 MB Apple Silicon dmg, 265 MB Intel dmg, 281 MB Linux AppImage",
       "mark": "info"
     },
     "ram_vs_claude_desktop": {
@@ -145,15 +145,15 @@
       "mark": "partial"
     },
     "license_cost": {
-      "value": "Elastic-2.0; desktop free, Pro $20/user/month ($15 yearly)",
+      "value": "MIT; desktop free, Pro $20/user/month ($16 yearly)",
       "mark": "info"
     },
     "extensibility": {
-      "value": "Plugins for every agent, CLI, SDK, MCP server, themes",
+      "value": "Plugins for Claude Code and Codex; CLI, SDK, MCP server, themes",
       "mark": "yes"
     },
     "teams_multiuser": {
-      "value": "Organizations, shared machines; SSO on Enterprise",
+      "value": "Organizations, shared hosts, org plugins; SSO on Enterprise",
       "mark": "yes"
     },
     "stability_maturity": {
@@ -169,9 +169,9 @@
       "mark": "info"
     },
     "agent_context_view": {
-      "value": "Not in its docs (checked 2026-10-31)",
+      "value": "Not in its docs (checked 2026-12-07)",
       "mark": "undocumented"
     }
   },
-  "github_stars": 14740
+  "github_stars": 17223
 }

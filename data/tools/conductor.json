@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "your Mac, or Conductor's cloud sandboxes (paid plans), which keep running after you close the app",
   "license": "Closed source; free, Pro $50/month, Teams $60 per user per month",
-  "checked_on": "2026-12-07 (feature recheck through 0.104.1; full pass 2026-09-30)",
-  "source_note": "Checked against conductor.build/llms-full.txt (all docs, pricing and FAQ pages), the homepage, the changelog index and the 0.77-0.89 release notes, the installer file sizes (v0.89.2), and a June 2026 engineering write-up on performance.dev for the app shell. No public source repo. Not installed or run here. Rechecked 2026-10-16: maturity against the 0.91.0 changelog entry. Feature rows rechecked 2026-12-07 against conductor.build/llms-full.txt (install, FAQ, cloud FAQ, harnesses, Remote Control, Big Terminal Mode), the homepage and the 0.90.0-0.104.1 release notes: 14 cells updated (Muse Code and Antigravity agents, agents that start and message other agents, iPhone app and Mac remote control, auto-resume at usage limits, on-device dictation, themes, cost display, Electron in place of Tauri, background service); other rows unchanged. Maturity rechecked 2026-12-07 against the changelog (0.104.1); pricing could not be reconfirmed.",
+  "checked_on": "2026-12-07 (follow-up recheck of notable extras and download size; full pass 2026-09-30)",
+  "source_note": "Checked against conductor.build/llms-full.txt (all docs, pricing and FAQ pages), the homepage, the changelog index and the 0.77-0.89 release notes, the installer file sizes (v0.89.2), and a June 2026 engineering write-up on performance.dev for the app shell. No public source repo. Not installed or run here. Rechecked 2026-10-16: maturity against the 0.91.0 changelog entry. Feature rows rechecked 2026-12-07 against conductor.build/llms-full.txt (install, FAQ, cloud FAQ, harnesses, Remote Control, Big Terminal Mode), the homepage and the 0.90.0-0.104.1 release notes: 14 cells updated (Muse Code and Antigravity agents, agents that start and message other agents, iPhone app and Mac remote control, auto-resume at usage limits, on-device dictation, themes, cost display, Electron in place of Tauri, background service); other rows unchanged. Maturity rechecked 2026-12-07 against the changelog (0.104.1); pricing could not be reconfirmed. Follow-up 2026-12-07: Notable extras re-picked to Spotlight testing (docs/reference/scripts/spotlight-testing) since another tool now also undoes agent turns, and download size set to not published because the site, its scripts and the changelog give no installer size for the Electron builds.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -137,7 +137,7 @@
       "mark": "info"
     },
     "download_size": {
-      "value": "v0.89.2: 80 MB Apple silicon dmg, 86 MB Intel dmg",
+      "value": "Not published; its site and changelog give no size",
       "mark": "info"
     },
     "ram_vs_claude_desktop": {
@@ -165,7 +165,7 @@
       "mark": "info"
     },
     "notable_extras": {
-      "value": "Checkpoints: roll the code back to any earlier chat turn",
+      "value": "Spotlight: live-test one workspace in your main repo folder",
       "mark": "info"
     },
     "requirements": {

@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "your machine (projects, local folders or git worktrees, optional WSL connection on Windows), a remote Linux host over SSH, or Google-managed Remote Agents (Pro and Ultra, rolling out); driven from any browser or phone through its Remote Control web page",
   "license": "Proprietary, closed source; free tier plus paid Google AI plans",
-  "checked_on": "2026-12-07 (feature recheck through v2.38.0; full pass 2026-09-29)",
-  "source_note": "Docs-verified: official docs, changelog, launch blog and download page read; installer sizes and app shell read from the v2.18.1 downloads; not installed or run. Maturity rechecked 2026-10-18 against the changelog (v2.24.0, 2026-10-15). Maturity rechecked 2026-10-22 against the changelog (v2.25.0, 2026-10-20). Feature rows rechecked 2026-12-07 against the changelog (v2.25.0 to v2.38.0), llms.txt and the docs pages for SSH, Remote Control, Remote Agents, Swarm, Teamwork, Settings, Voice mode, Models, SDK overview and the download page: 9 cells updated (SSH hosts in the desktop app, Teamwork and Swarm, font size, built-in browser, voice mode, Googlebook, context gauge, MCP apps); other rows unchanged.",
+  "checked_on": "2026-12-07 (follow-up recheck of download size; full pass 2026-09-29)",
+  "source_note": "Docs-verified: official docs, changelog, launch blog and download page read; installer sizes and app shell read from the v2.18.1 downloads; not installed or run. Maturity rechecked 2026-10-18 against the changelog (v2.24.0, 2026-10-15). Maturity rechecked 2026-10-22 against the changelog (v2.25.0, 2026-10-20). Feature rows rechecked 2026-12-07 against the changelog (v2.25.0 to v2.38.0), llms.txt and the docs pages for SSH, Remote Control, Remote Agents, Swarm, Teamwork, Settings, Voice mode, Models, SDK overview and the download page: 9 cells updated (SSH hosts in the desktop app, Teamwork and Swarm, font size, built-in browser, voice mode, Googlebook, context gauge, MCP apps); other rows unchanged. Download size rechecked 2026-12-07 from the file sizes of the v2.39.0 app installers linked on antigravity.google/download (x64 Windows, both macOS dmgs, both Linux archives).",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -137,7 +137,7 @@
       "mark": "info"
     },
     "download_size": {
-      "value": "164 MB Windows installer",
+      "value": "v2.39.0: 174 MB Windows, 247-256 MB macOS dmg, 210-217 MB Linux",
       "mark": "info"
     },
     "ram_vs_claude_desktop": {
@@ -161,7 +161,7 @@
       "mark": "partial"
     },
     "stability_maturity": {
-      "value": "Version 2.38; 2.0 launched May 2026; parts in preview",
+      "value": "Version 2.39; 2.0 launched May 2026; parts in preview",
       "mark": "info"
     },
     "notable_extras": {

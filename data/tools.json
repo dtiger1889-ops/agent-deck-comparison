@@ -1358,8 +1358,8 @@
       "category": "agent manager",
       "where_agents_run": "your machine (terminal-native, tmux-hosted; phone reaches it over an existing SSH tunnel)",
       "license": "MIT, free, your own subscriptions",
-      "checked_on": "2026-10-09 (author's own build; every cell reviewed against the code and its recorded live checks)",
-      "source_note": "Author's own project (open source, pre-release, published as-is). Cells describe the author's current build, which is newer than the public repo (last updated 2026-09-28). Held to the same rules as every other tool here, weak spots included.",
+      "checked_on": "2026-12-07 (author's own build; every cell with changed evidence re-checked against the code; full review 2026-10-09)",
+      "source_note": "Author's own project (open source, pre-release, published as-is). Cells describe the author's current build, which can be newer than the public repo (last updated 2026-12-07). Held to the same rules as every other tool here, weak spots included.",
       "is_authors_own": true,
       "features": {
         "multi_provider_supervision": {
@@ -1475,8 +1475,8 @@
           "mark": "no"
         },
         "voice_input": {
-          "value": "None",
-          "mark": "no"
+          "value": "Voice puck (Home Assistant) to the Assistant; no dictation",
+          "mark": "partial"
         },
         "license_cost": {
           "value": "MIT, free; pre-release; uses your own subscriptions",
@@ -2263,8 +2263,8 @@
       "category": "agent manager",
       "where_agents_run": "your machine, plus other machines you pair over SSH; phone or any browser on your own network (Tailscale)",
       "license": "Source-available (FSL-1.1-MIT): free to use at work, not to resell or host as a rival; each release turns MIT after two years (MIT before 2026-07-28)",
-      "checked_on": "2026-12-07 (feature recheck through v7.4.0; full pass 2026-09-30)",
-      "source_note": "Checked against its README, docs/ folder, source code and latest release (v5.35.0). Not installed or run here. Maturity rechecked 2026-10-18 against the v5.38.0 release page. Maturity rechecked 2026-10-22 against the v5.39.0 release page. Maturity rechecked 2026-10-29 against the v5.41.1 release page. Maturity rechecked 2026-11-01 against the v5.42.0 release page. Maturity rechecked 2026-11-08 against the v5.43.0 release page. Maturity rechecked 2026-11-15 against the v5.46.0 release page. Maturity rechecked 2026-11-22 against the v7.0.0 release page. Maturity rechecked 2026-11-29 against the v7.1.0 release page. Maturity rechecked 2026-12-06 against the v7.4.0 release page. Feature rows rechecked 2026-12-07 against the README, docs/features.md, engine-support.md, oncall.md, install.md, the v7.3.0 DMG, GitHub's language breakdown and the release notes since 2026-09-30: engines, needs-you alerts, accounts, license, languages and download size updated; other rows unchanged.",
+      "checked_on": "2026-12-07 (follow-up recheck of teams; full pass 2026-09-30)",
+      "source_note": "Checked against its README, docs/ folder, source code and latest release (v5.35.0). Not installed or run here. Maturity rechecked 2026-10-18 against the v5.38.0 release page. Maturity rechecked 2026-10-22 against the v5.39.0 release page. Maturity rechecked 2026-10-29 against the v5.41.1 release page. Maturity rechecked 2026-11-01 against the v5.42.0 release page. Maturity rechecked 2026-11-08 against the v5.43.0 release page. Maturity rechecked 2026-11-15 against the v5.46.0 release page. Maturity rechecked 2026-11-22 against the v7.0.0 release page. Maturity rechecked 2026-11-29 against the v7.1.0 release page. Maturity rechecked 2026-12-06 against the v7.4.0 release page. Feature rows rechecked 2026-12-07 against the README, docs/features.md, engine-support.md, oncall.md, install.md, the v7.3.0 DMG, GitHub's language breakdown and the release notes since 2026-09-30: engines, needs-you alerts, accounts, license, languages and download size updated; other rows unchanged. Teams rechecked 2026-12-07 against docs/roadmap.md, docs/architecture.md and docs/oncall-escalation.md: a hosted multi-user mode is out of scope, and the opt-in on-call preview can page backup people.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -2416,7 +2416,7 @@
           "mark": "yes"
         },
         "teams_multiuser": {
-          "value": "Single-user local tool by design",
+          "value": "No multi-user mode; on-call can page a backup person",
           "mark": "no"
         },
         "stability_maturity": {
@@ -2625,8 +2625,8 @@
       "category": "agent manager",
       "where_agents_run": "your Mac, or Conductor's cloud sandboxes (paid plans), which keep running after you close the app",
       "license": "Closed source; free, Pro $50/month, Teams $60 per user per month",
-      "checked_on": "2026-12-07 (feature recheck through 0.104.1; full pass 2026-09-30)",
-      "source_note": "Checked against conductor.build/llms-full.txt (all docs, pricing and FAQ pages), the homepage, the changelog index and the 0.77-0.89 release notes, the installer file sizes (v0.89.2), and a June 2026 engineering write-up on performance.dev for the app shell. No public source repo. Not installed or run here. Rechecked 2026-10-16: maturity against the 0.91.0 changelog entry. Feature rows rechecked 2026-12-07 against conductor.build/llms-full.txt (install, FAQ, cloud FAQ, harnesses, Remote Control, Big Terminal Mode), the homepage and the 0.90.0-0.104.1 release notes: 14 cells updated (Muse Code and Antigravity agents, agents that start and message other agents, iPhone app and Mac remote control, auto-resume at usage limits, on-device dictation, themes, cost display, Electron in place of Tauri, background service); other rows unchanged. Maturity rechecked 2026-12-07 against the changelog (0.104.1); pricing could not be reconfirmed.",
+      "checked_on": "2026-12-07 (follow-up recheck of notable extras and download size; full pass 2026-09-30)",
+      "source_note": "Checked against conductor.build/llms-full.txt (all docs, pricing and FAQ pages), the homepage, the changelog index and the 0.77-0.89 release notes, the installer file sizes (v0.89.2), and a June 2026 engineering write-up on performance.dev for the app shell. No public source repo. Not installed or run here. Rechecked 2026-10-16: maturity against the 0.91.0 changelog entry. Feature rows rechecked 2026-12-07 against conductor.build/llms-full.txt (install, FAQ, cloud FAQ, harnesses, Remote Control, Big Terminal Mode), the homepage and the 0.90.0-0.104.1 release notes: 14 cells updated (Muse Code and Antigravity agents, agents that start and message other agents, iPhone app and Mac remote control, auto-resume at usage limits, on-device dictation, themes, cost display, Electron in place of Tauri, background service); other rows unchanged. Maturity rechecked 2026-12-07 against the changelog (0.104.1); pricing could not be reconfirmed. Follow-up 2026-12-07: Notable extras re-picked to Spotlight testing (docs/reference/scripts/spotlight-testing) since another tool now also undoes agent turns, and download size set to not published because the site, its scripts and the changelog give no installer size for the Electron builds.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -2758,7 +2758,7 @@
           "mark": "info"
         },
         "download_size": {
-          "value": "v0.89.2: 80 MB Apple silicon dmg, 86 MB Intel dmg",
+          "value": "Not published; its site and changelog give no size",
           "mark": "info"
         },
         "ram_vs_claude_desktop": {
@@ -2786,7 +2786,7 @@
           "mark": "info"
         },
         "notable_extras": {
-          "value": "Checkpoints: roll the code back to any earlier chat turn",
+          "value": "Spotlight: live-test one workspace in your main repo folder",
           "mark": "info"
         },
         "requirements": {
@@ -3349,8 +3349,8 @@
       "category": "agent manager",
       "where_agents_run": "your machine (projects, local folders or git worktrees, optional WSL connection on Windows), a remote Linux host over SSH, or Google-managed Remote Agents (Pro and Ultra, rolling out); driven from any browser or phone through its Remote Control web page",
       "license": "Proprietary, closed source; free tier plus paid Google AI plans",
-      "checked_on": "2026-12-07 (feature recheck through v2.38.0; full pass 2026-09-29)",
-      "source_note": "Docs-verified: official docs, changelog, launch blog and download page read; installer sizes and app shell read from the v2.18.1 downloads; not installed or run. Maturity rechecked 2026-10-18 against the changelog (v2.24.0, 2026-10-15). Maturity rechecked 2026-10-22 against the changelog (v2.25.0, 2026-10-20). Feature rows rechecked 2026-12-07 against the changelog (v2.25.0 to v2.38.0), llms.txt and the docs pages for SSH, Remote Control, Remote Agents, Swarm, Teamwork, Settings, Voice mode, Models, SDK overview and the download page: 9 cells updated (SSH hosts in the desktop app, Teamwork and Swarm, font size, built-in browser, voice mode, Googlebook, context gauge, MCP apps); other rows unchanged.",
+      "checked_on": "2026-12-07 (follow-up recheck of download size; full pass 2026-09-29)",
+      "source_note": "Docs-verified: official docs, changelog, launch blog and download page read; installer sizes and app shell read from the v2.18.1 downloads; not installed or run. Maturity rechecked 2026-10-18 against the changelog (v2.24.0, 2026-10-15). Maturity rechecked 2026-10-22 against the changelog (v2.25.0, 2026-10-20). Feature rows rechecked 2026-12-07 against the changelog (v2.25.0 to v2.38.0), llms.txt and the docs pages for SSH, Remote Control, Remote Agents, Swarm, Teamwork, Settings, Voice mode, Models, SDK overview and the download page: 9 cells updated (SSH hosts in the desktop app, Teamwork and Swarm, font size, built-in browser, voice mode, Googlebook, context gauge, MCP apps); other rows unchanged. Download size rechecked 2026-12-07 from the file sizes of the v2.39.0 app installers linked on antigravity.google/download (x64 Windows, both macOS dmgs, both Linux archives).",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -3482,7 +3482,7 @@
           "mark": "info"
         },
         "download_size": {
-          "value": "164 MB Windows installer",
+          "value": "v2.39.0: 174 MB Windows, 247-256 MB macOS dmg, 210-217 MB Linux",
           "mark": "info"
         },
         "ram_vs_claude_desktop": {
@@ -3506,7 +3506,7 @@
           "mark": "partial"
         },
         "stability_maturity": {
-          "value": "Version 2.38; 2.0 launched May 2026; parts in preview",
+          "value": "Version 2.39; 2.0 launched May 2026; parts in preview",
           "mark": "info"
         },
         "notable_extras": {
@@ -4435,8 +4435,8 @@
       "category": "agent manager",
       "where_agents_run": "your machine, or a remote host over SSH per session; optionally a session's file and command tools in Archil cloud machines (your own Archil account); Devin runs in Cognition's cloud; phone reaches it via browser (same Wi-Fi, or Tailscale)",
       "license": "Closed source; free plan, Pro $20/month or $192/year; AI usage billed by your own provider account or key",
-      "checked_on": "2026-12-07 (feature recheck against docs and site as of v0.1.138; full pass 2026-09-30)",
-      "source_note": "Checked against docs.omniscio.com (full docs page, v0.1.108), its features, roadmap, download, EULA and terms pages, the homepage, and installer file sizes. No public source repo. Not installed or run here. Rechecked 2026-10-19: where agents run against its Archil workspace docs page (docs.omniscio.com/library/archil-workspace.html). Feature rows rechecked 2026-12-07 against the docs library index and its pages on switching providers, ACP agents, Devin, phone access, SSH Remote, Archil, multiple Claude accounts, usage forecast, model limits, rate-limited sessions, Omni, Chief of Staff, Vault agent tools and system requirements, plus omniscio.com pricing, download and features pages and installer sizes for v0.1.138: 8 cells updated (coding agents, account switching, limits, standing assistant, teams, price, download size, requirements); other rows unchanged.",
+      "checked_on": "2026-12-07 (follow-up recheck of issue trackers to pull requests; full pass 2026-09-30)",
+      "source_note": "Checked against docs.omniscio.com (full docs page, v0.1.108), its features, roadmap, download, EULA and terms pages, the homepage, and installer file sizes. No public source repo. Not installed or run here. Rechecked 2026-10-19: where agents run against its Archil workspace docs page (docs.omniscio.com/library/archil-workspace.html). Feature rows rechecked 2026-12-07 against the docs library index and its pages on switching providers, ACP agents, Devin, phone access, SSH Remote, Archil, multiple Claude accounts, usage forecast, model limits, rate-limited sessions, Omni, Chief of Staff, Vault agent tools and system requirements, plus omniscio.com pricing, download and features pages and installer sizes for v0.1.138: 8 cells updated (coding agents, account switching, limits, standing assistant, teams, price, download size, requirements); other rows unchanged. Issue-to-pull-request rechecked 2026-12-07 against the GitHub plugin, Jira board and branch-creation pages: Fix this issue hands a GitHub issue to an agent that opens a pull request, with review and address-review sessions; the Jira board is in development and starts no agents.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -4516,8 +4516,8 @@
           "mark": "partial"
         },
         "issue_tracker_pipeline": {
-          "value": "Jira issues start agents; no issue-to-PR flow",
-          "mark": "partial"
+          "value": "GitHub issue to agent to pull request, then review",
+          "mark": "yes"
         },
         "worktree_management": {
           "value": "Optional worktree per session, merged back when done",
@@ -4797,8 +4797,8 @@
       "category": "agent manager",
       "where_agents_run": "cloud (Oyren codespaces, one-hour minimum then billed by the minute, deliberately not your machine); a device beta by request runs them on approved Macs or 64-bit Raspberry Pis; agents on your own computer can also work its board over MCP",
       "license": "Closed source; free workspace, Pro $2.99/month, Max $5.99/month (one yearly payment, no automatic renewal); codespaces, AI and PDF scans paid in credits",
-      "checked_on": "2026-12-07 (feature and pricing recheck; full pass 2026-09-30)",
-      "source_note": "Checked against oyren.ai llms.txt, the codespaces, plans, platforms and feature pages (cloud computer, kanban, supervised loops, MCP server, second brain), two guides, a use-case page and two blog posts. Desktop download links redirect to the homepage. No public repo found. Not tried here. Feature rows and pricing rechecked 2026-12-07 against llms.txt, the plans, codespaces, GitHub, MCP servers, kanban, desktop, iPad, platforms, business, devices and FAQ pages and two blog posts: 5 cells updated (permission prompts, OS, tablet apps, teams, cost) plus the where-agents-run and licence notes; other rows unchanged.",
+      "checked_on": "2026-12-07 (follow-up recheck of alerts when you're needed; full pass 2026-09-30)",
+      "source_note": "Checked against oyren.ai llms.txt, the codespaces, plans, platforms and feature pages (cloud computer, kanban, supervised loops, MCP server, second brain), two guides, a use-case page and two blog posts. Desktop download links redirect to the homepage. No public repo found. Not tried here. Feature rows and pricing rechecked 2026-12-07 against llms.txt, the plans, codespaces, GitHub, MCP servers, kanban, desktop, iPad, platforms, business, devices and FAQ pages and two blog posts: 5 cells updated (permission prompts, OS, tablet apps, teams, cost) plus the where-agents-run and licence notes; other rows unchanged. Alerts rechecked 2026-12-07 against the kanban page, the supervised-loops and phone-steering posts, llms.txt and the FAQ: a waiting question stays on the card and board until answered; the earlier email claim was not found again.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -4810,7 +4810,7 @@
           "mark": "info"
         },
         "needs_you_signal": {
-          "value": "Emails you the question when a board card is blocked",
+          "value": "Question waits on its card until you answer; no push in docs",
           "mark": "yes"
         },
         "approve_deny_prompt": {
@@ -5702,8 +5702,8 @@
       "category": "agent manager",
       "where_agents_run": "your machine (or another computer or Docker/VPS you own); phone or browser controls it through its cloud relay",
       "license": "Closed source; Free plan, Pro $49/month ($39 billed yearly), $10/month per extra machine",
-      "checked_on": "2026-10-31 (recheck of price and usage-limit handling; full pass 2026-09-30)",
-      "source_note": "Checked against teleclod.com llms.txt and llms-full.txt, the homepage and FAQ text in its site bundle, its public release feed (/api/releases/all) and four blog posts. No public repo, no independent reviews found. Not installed or run here. Maturity rechecked 2026-10-18 against its release feed (/api/releases/all). Price and usage-limit handling rechecked 2026-10-31 against teleclod.com and its plans page.",
+      "checked_on": "2026-12-07 (follow-up recheck of usage-limit handling; full pass 2026-09-30)",
+      "source_note": "Checked against teleclod.com llms.txt and llms-full.txt, the homepage and FAQ text in its site bundle, its public release feed (/api/releases/all) and four blog posts. No public repo, no independent reviews found. Not installed or run here. Maturity rechecked 2026-10-18 against its release feed (/api/releases/all). Price and usage-limit handling rechecked 2026-10-31 against teleclod.com and its plans page. Usage-limit handling rechecked 2026-12-07 against the teleclod.com homepage: it waits out the reset and resumes, with no pause before the limit, so it is marked partial like the other tools that do the same.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -5771,8 +5771,8 @@
           "mark": "undocumented"
         },
         "limit_governor": {
-          "value": "Waits out a Claude session limit, then resumes the task",
-          "mark": "yes"
+          "value": "Waits out a Claude limit, then resumes; no early pause",
+          "mark": "partial"
         },
         "account_hotswap": {
           "value": "Not in its docs (checked 2026-09-30)",

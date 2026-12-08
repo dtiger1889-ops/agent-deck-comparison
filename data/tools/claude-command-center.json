@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "your machine, plus other machines you pair over SSH; phone or any browser on your own network (Tailscale)",
   "license": "Source-available (FSL-1.1-MIT): free to use at work, not to resell or host as a rival; each release turns MIT after two years (MIT before 2026-07-28)",
-  "checked_on": "2026-12-07 (feature recheck through v7.4.0; full pass 2026-09-30)",
-  "source_note": "Checked against its README, docs/ folder, source code and latest release (v5.35.0). Not installed or run here. Maturity rechecked 2026-10-18 against the v5.38.0 release page. Maturity rechecked 2026-10-22 against the v5.39.0 release page. Maturity rechecked 2026-10-29 against the v5.41.1 release page. Maturity rechecked 2026-11-01 against the v5.42.0 release page. Maturity rechecked 2026-11-08 against the v5.43.0 release page. Maturity rechecked 2026-11-15 against the v5.46.0 release page. Maturity rechecked 2026-11-22 against the v7.0.0 release page. Maturity rechecked 2026-11-29 against the v7.1.0 release page. Maturity rechecked 2026-12-06 against the v7.4.0 release page. Feature rows rechecked 2026-12-07 against the README, docs/features.md, engine-support.md, oncall.md, install.md, the v7.3.0 DMG, GitHub's language breakdown and the release notes since 2026-09-30: engines, needs-you alerts, accounts, license, languages and download size updated; other rows unchanged.",
+  "checked_on": "2026-12-07 (follow-up recheck of teams; full pass 2026-09-30)",
+  "source_note": "Checked against its README, docs/ folder, source code and latest release (v5.35.0). Not installed or run here. Maturity rechecked 2026-10-18 against the v5.38.0 release page. Maturity rechecked 2026-10-22 against the v5.39.0 release page. Maturity rechecked 2026-10-29 against the v5.41.1 release page. Maturity rechecked 2026-11-01 against the v5.42.0 release page. Maturity rechecked 2026-11-08 against the v5.43.0 release page. Maturity rechecked 2026-11-15 against the v5.46.0 release page. Maturity rechecked 2026-11-22 against the v7.0.0 release page. Maturity rechecked 2026-11-29 against the v7.1.0 release page. Maturity rechecked 2026-12-06 against the v7.4.0 release page. Feature rows rechecked 2026-12-07 against the README, docs/features.md, engine-support.md, oncall.md, install.md, the v7.3.0 DMG, GitHub's language breakdown and the release notes since 2026-09-30: engines, needs-you alerts, accounts, license, languages and download size updated; other rows unchanged. Teams rechecked 2026-12-07 against docs/roadmap.md, docs/architecture.md and docs/oncall-escalation.md: a hosted multi-user mode is out of scope, and the opt-in on-call preview can page backup people.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -157,7 +157,7 @@
       "mark": "yes"
     },
     "teams_multiuser": {
-      "value": "Single-user local tool by design",
+      "value": "No multi-user mode; on-call can page a backup person",
       "mark": "no"
     },
     "stability_maturity": {

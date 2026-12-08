@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "your machine (or another computer or Docker/VPS you own); phone or browser controls it through its cloud relay",
   "license": "Closed source; Free plan, Pro $49/month ($39 billed yearly), $10/month per extra machine",
-  "checked_on": "2026-10-31 (recheck of price and usage-limit handling; full pass 2026-09-30)",
-  "source_note": "Checked against teleclod.com llms.txt and llms-full.txt, the homepage and FAQ text in its site bundle, its public release feed (/api/releases/all) and four blog posts. No public repo, no independent reviews found. Not installed or run here. Maturity rechecked 2026-10-18 against its release feed (/api/releases/all). Price and usage-limit handling rechecked 2026-10-31 against teleclod.com and its plans page.",
+  "checked_on": "2026-12-07 (follow-up recheck of usage-limit handling; full pass 2026-09-30)",
+  "source_note": "Checked against teleclod.com llms.txt and llms-full.txt, the homepage and FAQ text in its site bundle, its public release feed (/api/releases/all) and four blog posts. No public repo, no independent reviews found. Not installed or run here. Maturity rechecked 2026-10-18 against its release feed (/api/releases/all). Price and usage-limit handling rechecked 2026-10-31 against teleclod.com and its plans page. Usage-limit handling rechecked 2026-12-07 against the teleclod.com homepage: it waits out the reset and resumes, with no pause before the limit, so it is marked partial like the other tools that do the same.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -73,8 +73,8 @@
       "mark": "undocumented"
     },
     "limit_governor": {
-      "value": "Waits out a Claude session limit, then resumes the task",
-      "mark": "yes"
+      "value": "Waits out a Claude limit, then resumes; no early pause",
+      "mark": "partial"
     },
     "account_hotswap": {
       "value": "Not in its docs (checked 2026-09-30)",

@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "cloud (Oyren codespaces, one-hour minimum then billed by the minute, deliberately not your machine); a device beta by request runs them on approved Macs or 64-bit Raspberry Pis; agents on your own computer can also work its board over MCP",
   "license": "Closed source; free workspace, Pro $2.99/month, Max $5.99/month (one yearly payment, no automatic renewal); codespaces, AI and PDF scans paid in credits",
-  "checked_on": "2026-12-07 (feature and pricing recheck; full pass 2026-09-30)",
-  "source_note": "Checked against oyren.ai llms.txt, the codespaces, plans, platforms and feature pages (cloud computer, kanban, supervised loops, MCP server, second brain), two guides, a use-case page and two blog posts. Desktop download links redirect to the homepage. No public repo found. Not tried here. Feature rows and pricing rechecked 2026-12-07 against llms.txt, the plans, codespaces, GitHub, MCP servers, kanban, desktop, iPad, platforms, business, devices and FAQ pages and two blog posts: 5 cells updated (permission prompts, OS, tablet apps, teams, cost) plus the where-agents-run and licence notes; other rows unchanged.",
+  "checked_on": "2026-12-07 (follow-up recheck of alerts when you're needed; full pass 2026-09-30)",
+  "source_note": "Checked against oyren.ai llms.txt, the codespaces, plans, platforms and feature pages (cloud computer, kanban, supervised loops, MCP server, second brain), two guides, a use-case page and two blog posts. Desktop download links redirect to the homepage. No public repo found. Not tried here. Feature rows and pricing rechecked 2026-12-07 against llms.txt, the plans, codespaces, GitHub, MCP servers, kanban, desktop, iPad, platforms, business, devices and FAQ pages and two blog posts: 5 cells updated (permission prompts, OS, tablet apps, teams, cost) plus the where-agents-run and licence notes; other rows unchanged. Alerts rechecked 2026-12-07 against the kanban page, the supervised-loops and phone-steering posts, llms.txt and the FAQ: a waiting question stays on the card and board until answered; the earlier email claim was not found again.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -17,7 +17,7 @@
       "mark": "info"
     },
     "needs_you_signal": {
-      "value": "Emails you the question when a board card is blocked",
+      "value": "Question waits on its card until you answer; no push in docs",
       "mark": "yes"
     },
     "approve_deny_prompt": {

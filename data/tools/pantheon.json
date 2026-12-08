@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "your machine (terminal-native, tmux-hosted; phone reaches it over an existing SSH tunnel)",
   "license": "MIT, free, your own subscriptions",
-  "checked_on": "2026-10-09 (author's own build; every cell reviewed against the code and its recorded live checks)",
-  "source_note": "Author's own project (open source, pre-release, published as-is). Cells describe the author's current build, which is newer than the public repo (last updated 2026-09-28). Held to the same rules as every other tool here, weak spots included.",
+  "checked_on": "2026-12-07 (author's own build; every cell with changed evidence re-checked against the code; full review 2026-10-09)",
+  "source_note": "Author's own project (open source, pre-release, published as-is). Cells describe the author's current build, which can be newer than the public repo (last updated 2026-12-07). Held to the same rules as every other tool here, weak spots included.",
   "is_authors_own": true,
   "features": {
     "multi_provider_supervision": {
@@ -121,8 +121,8 @@
       "mark": "no"
     },
     "voice_input": {
-      "value": "None",
-      "mark": "no"
+      "value": "Voice puck (Home Assistant) to the Assistant; no dictation",
+      "mark": "partial"
     },
     "license_cost": {
       "value": "MIT, free; pre-release; uses your own subscriptions",

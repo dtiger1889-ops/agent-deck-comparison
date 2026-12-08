@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "your machine, or a remote host over SSH per session; optionally a session's file and command tools in Archil cloud machines (your own Archil account); Devin runs in Cognition's cloud; phone reaches it via browser (same Wi-Fi, or Tailscale)",
   "license": "Closed source; free plan, Pro $20/month or $192/year; AI usage billed by your own provider account or key",
-  "checked_on": "2026-12-07 (feature recheck against docs and site as of v0.1.138; full pass 2026-09-30)",
-  "source_note": "Checked against docs.omniscio.com (full docs page, v0.1.108), its features, roadmap, download, EULA and terms pages, the homepage, and installer file sizes. No public source repo. Not installed or run here. Rechecked 2026-10-19: where agents run against its Archil workspace docs page (docs.omniscio.com/library/archil-workspace.html). Feature rows rechecked 2026-12-07 against the docs library index and its pages on switching providers, ACP agents, Devin, phone access, SSH Remote, Archil, multiple Claude accounts, usage forecast, model limits, rate-limited sessions, Omni, Chief of Staff, Vault agent tools and system requirements, plus omniscio.com pricing, download and features pages and installer sizes for v0.1.138: 8 cells updated (coding agents, account switching, limits, standing assistant, teams, price, download size, requirements); other rows unchanged.",
+  "checked_on": "2026-12-07 (follow-up recheck of issue trackers to pull requests; full pass 2026-09-30)",
+  "source_note": "Checked against docs.omniscio.com (full docs page, v0.1.108), its features, roadmap, download, EULA and terms pages, the homepage, and installer file sizes. No public source repo. Not installed or run here. Rechecked 2026-10-19: where agents run against its Archil workspace docs page (docs.omniscio.com/library/archil-workspace.html). Feature rows rechecked 2026-12-07 against the docs library index and its pages on switching providers, ACP agents, Devin, phone access, SSH Remote, Archil, multiple Claude accounts, usage forecast, model limits, rate-limited sessions, Omni, Chief of Staff, Vault agent tools and system requirements, plus omniscio.com pricing, download and features pages and installer sizes for v0.1.138: 8 cells updated (coding agents, account switching, limits, standing assistant, teams, price, download size, requirements); other rows unchanged. Issue-to-pull-request rechecked 2026-12-07 against the GitHub plugin, Jira board and branch-creation pages: Fix this issue hands a GitHub issue to an agent that opens a pull request, with review and address-review sessions; the Jira board is in development and starts no agents.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -85,8 +85,8 @@
       "mark": "partial"
     },
     "issue_tracker_pipeline": {
-      "value": "Jira issues start agents; no issue-to-PR flow",
-      "mark": "partial"
+      "value": "GitHub issue to agent to pull request, then review",
+      "mark": "yes"
     },
     "worktree_management": {
       "value": "Optional worktree per session, merged back when done",

@@ -137,7 +137,7 @@
       "mark": "info"
     },
     "download_size": {
-      "value": "v0.1.138: 460 MB Windows setup, 631-640 MB macOS dmg, 600 MB Linux AppImage",
+      "value": "v0.1.138: 460 MB Windows, 631-640 MB Mac, 600 MB Linux",
       "mark": "info"
     },
     "ram_vs_claude_desktop": {
@@ -169,7 +169,7 @@
       "mark": "info"
     },
     "requirements": {
-      "value": "A Claude or other agent login, or an API key; 16 GB RAM recommended",
+      "value": "An agent login or an API key; 16 GB RAM recommended",
       "mark": "info"
     },
     "agent_context_view": {

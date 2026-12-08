@@ -1475,8 +1475,8 @@
           "mark": "no"
         },
         "voice_input": {
-          "value": "Talk to the Assistant via Home Assistant; no built-in mic",
-          "mark": "partial"
+          "value": "Speak to the Assistant via Home Assistant (optional)",
+          "mark": "yes"
         },
         "license_cost": {
           "value": "MIT, free; pre-release; uses your own subscriptions",
@@ -3128,7 +3128,7 @@
           "mark": "info"
         },
         "download_size": {
-          "value": "v0.1.42: 12 MB Windows installer, 95 MB Linux AppImage, 18 MB deb",
+          "value": "v0.1.42: 12 MB Windows, 95 MB AppImage, 18 MB deb",
           "mark": "info"
         },
         "ram_vs_claude_desktop": {
@@ -3482,7 +3482,7 @@
           "mark": "info"
         },
         "download_size": {
-          "value": "v2.39.0: 174 MB Windows, 247-256 MB macOS dmg, 210-217 MB Linux",
+          "value": "v2.39.0: 174 MB Windows, 247-256 MB Mac, 210-217 MB Linux",
           "mark": "info"
         },
         "ram_vs_claude_desktop": {
@@ -3615,8 +3615,8 @@
           "mark": "no"
         },
         "worktree_management": {
-          "value": "Write-mode helper tasks get their own worktree",
-          "mark": "partial"
+          "value": "Each write-mode helper task gets its own worktree",
+          "mark": "yes"
         },
         "planner_orchestrator": {
           "value": "Plan mode; splits work into linked chats that report back",
@@ -3663,7 +3663,7 @@
           "mark": "info"
         },
         "download_size": {
-          "value": "v1.9.1: 245 MB Windows, 178 MB Mac dmg, 292 MB AppImage, 263 MB deb",
+          "value": "v1.9.1: 245 MB Windows, 178 MB Mac, 263-292 MB Linux",
           "mark": "info"
         },
         "ram_vs_claude_desktop": {
@@ -4568,7 +4568,7 @@
           "mark": "info"
         },
         "download_size": {
-          "value": "v0.1.138: 460 MB Windows setup, 631-640 MB macOS dmg, 600 MB Linux AppImage",
+          "value": "v0.1.138: 460 MB Windows, 631-640 MB Mac, 600 MB Linux",
           "mark": "info"
         },
         "ram_vs_claude_desktop": {
@@ -4600,7 +4600,7 @@
           "mark": "info"
         },
         "requirements": {
-          "value": "A Claude or other agent login, or an API key; 16 GB RAM recommended",
+          "value": "An agent login or an API key; 16 GB RAM recommended",
           "mark": "info"
         },
         "agent_context_view": {
@@ -4942,7 +4942,7 @@
           "mark": "no"
         },
         "license_cost": {
-          "value": "Closed source; free plan, Pro $35.88/year; codespaces $0.18/hour",
+          "value": "Closed; free plan, Pro $35.88/year, codespaces $0.18/hour",
           "mark": "info"
         },
         "extensibility": {

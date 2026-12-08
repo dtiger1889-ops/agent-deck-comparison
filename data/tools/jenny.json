@@ -89,8 +89,8 @@
       "mark": "no"
     },
     "worktree_management": {
-      "value": "Write-mode helper tasks get their own worktree",
-      "mark": "partial"
+      "value": "Each write-mode helper task gets its own worktree",
+      "mark": "yes"
     },
     "planner_orchestrator": {
       "value": "Plan mode; splits work into linked chats that report back",
@@ -137,7 +137,7 @@
       "mark": "info"
     },
     "download_size": {
-      "value": "v1.9.1: 245 MB Windows, 178 MB Mac dmg, 292 MB AppImage, 263 MB deb",
+      "value": "v1.9.1: 245 MB Windows, 178 MB Mac, 263-292 MB Linux",
       "mark": "info"
     },
     "ram_vs_claude_desktop": {

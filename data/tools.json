@@ -1475,7 +1475,7 @@
           "mark": "no"
         },
         "voice_input": {
-          "value": "Voice puck (Home Assistant) to the Assistant; no dictation",
+          "value": "Talk to the Assistant via Home Assistant; no built-in mic",
           "mark": "partial"
         },
         "license_cost": {
@@ -2082,8 +2082,8 @@
       "category": "agent manager",
       "where_agents_run": "your machine (local checkout or a git worktree per chat) + SSH hosts + OpenAI-hosted Codex cloud chats; your phone reaches the desktop through Remote in the ChatGPT mobile app",
       "license": "Closed source; included in every ChatGPT plan: Free $0, Go $8/mo, Plus $20/mo, Pro $100-500/mo, Business $20/user/mo, Enterprise and Edu by contract",
-      "checked_on": "2026-09-29 (docs pass)",
-      "source_note": "Checked against learn.chatgpt.com (the Codex and ChatGPT desktop app docs that developers.openai.com/codex/app now redirects to), its What's new page, the pricing page, the official download links, and openai/codex GitHub issues for the app shell. Since 2026-07-09 the Codex app ships inside the ChatGPT desktop app. Not installed or run here.",
+      "checked_on": "2026-12-08 (change-report recheck of always-on assistant and phone access; full pass 2026-09-29)",
+      "source_note": "Checked against learn.chatgpt.com (the Codex and ChatGPT desktop app docs that developers.openai.com/codex/app now redirects to), its What's new page, the pricing page, the official download links, and openai/codex GitHub issues for the app shell. Since 2026-07-09 the Codex app ships inside the ChatGPT desktop app. Not installed or run here. Rechecked 2026-12-08 against its What's new entries to November 17 and the dots and dot channels pages: the always-on agent (your dot) is now out on Pro, Business and Enterprise plans, and you can text it by iMessage or RCS in a beta.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -2107,8 +2107,8 @@
           "mark": "partial"
         },
         "always_on_assistant": {
-          "value": "Always-on cloud agent; still rolling out",
-          "mark": "partial"
+          "value": "Your dot: always-on cloud agent that can use your PC",
+          "mark": "yes"
         },
         "scheduled_agent_runs": {
           "value": "Recurring tasks; local ones need the app and PC on",
@@ -2187,7 +2187,7 @@
           "mark": "yes"
         },
         "phone_no_new_app": {
-          "value": "Cloud tasks in a phone browser; local ones need the app",
+          "value": "Text your dot (beta, Pro); cloud tasks in a phone browser",
           "mark": "partial"
         },
         "remote_ssh": {
@@ -2987,8 +2987,8 @@
       "category": "agent manager",
       "where_agents_run": "Your computer, on your own Claude Code or Codex sign-in",
       "license": "Closed source; free during the beta",
-      "checked_on": "2026-11-01 (documentation pass)",
-      "source_note": "Checked rundrover.com: homepage, all nine docs pages, download page, changelog, beta terms, its release feed (/api/releases) and the README of its public feedback repo; clicked through its sample-data demo (a ticket's four tabs and all nine Settings pages). Docs rechecked later the same day, when a ninth page (What Drover is and is not) had appeared. The app itself has no public repo. Not installed or run here.",
+      "checked_on": "2026-12-08 (change-report recheck of maturity and download size; full pass 2026-11-01)",
+      "source_note": "Checked rundrover.com: homepage, all nine docs pages, download page, changelog, beta terms, its release feed (/api/releases) and the README of its public feedback repo; clicked through its sample-data demo (a ticket's four tabs and all nine Settings pages). Docs rechecked later the same day, when a ninth page (What Drover is and is not) had appeared. The app itself has no public repo. Not installed or run here. Maturity and download size rechecked 2026-12-08 against its release feed (/api/releases) and download page, now beta v0.1.42.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -3128,7 +3128,7 @@
           "mark": "info"
         },
         "download_size": {
-          "value": "v0.1.35: 11 MB Windows installer, 95 MB Linux AppImage, 18 MB deb",
+          "value": "v0.1.42: 12 MB Windows installer, 95 MB Linux AppImage, 18 MB deb",
           "mark": "info"
         },
         "ram_vs_claude_desktop": {
@@ -3152,7 +3152,7 @@
           "mark": "no"
         },
         "stability_maturity": {
-          "value": "Beta v0.1.35 (2026-11-01); not tested here",
+          "value": "Beta v0.1.42 (2026-11-20); not tested here",
           "mark": "info"
         },
         "notable_extras": {
@@ -3166,10 +3166,10 @@
       "name": "GitKraken Kepler",
       "url": "https://www.gitkraken.com/kepler",
       "category": "agent manager",
-      "where_agents_run": "your machine (Windows, macOS, Linux), or another machine over SSH or WSL (paid plans); phone or another computer reaches it through a browser link (paid plans)",
-      "license": "Closed source; free in public preview, some features need a paid GitKraken plan",
-      "checked_on": "2026-10-31 (recheck of always-on assistant; full pass 2026-09-30)",
-      "source_note": "Checked against all 18 Kepler pages on help.gitkraken.com (Sept 2026), the Kepler 0.x release notes (v0.11.0, Sept 29 2026), the gitkraken.com/kepler product page and FAQ, installer file sizes, and the public gk-ade GitHub repo (issues only, no source). Not installed or run here. Always-on assistant rechecked 2026-10-31 against its Quick Answers help page.",
+      "where_agents_run": "your machine (Windows, macOS, Linux), or another machine over SSH or WSL; phone or another computer reaches it through a browser link (Remote Access)",
+      "license": "Closed source; free in public preview; needs a GitKraken account",
+      "checked_on": "2026-12-08 (change-report recheck of usage limits, plan needs and maturity; full pass 2026-09-30)",
+      "source_note": "Checked against all 18 Kepler pages on help.gitkraken.com (Sept 2026), the Kepler 0.x release notes (v0.11.0, Sept 29 2026), the gitkraken.com/kepler product page and FAQ, installer file sizes, and the public gk-ade GitHub repo (issues only, no source). Not installed or run here. Always-on assistant rechecked 2026-10-31 against its Quick Answers help page. Rechecked 2026-12-08 against the release notes to v0.25.0 and the Remote Access and phone help pages: it now waits for a usage limit to reset or switches account (no pause before the limit), and its docs no longer say any feature needs a paid plan.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -3237,8 +3237,8 @@
           "mark": "undocumented"
         },
         "limit_governor": {
-          "value": "Not in its docs (checked 2026-09-30)",
-          "mark": "undocumented"
+          "value": "Waits for the reset or switches account; no early pause",
+          "mark": "partial"
         },
         "account_hotswap": {
           "value": "Several logins per agent, picked per session",
@@ -3273,11 +3273,11 @@
           "mark": "no"
         },
         "phone_no_new_app": {
-          "value": "Phone browser via QR code link, paid plans",
+          "value": "Phone browser through Remote Access, same account",
           "mark": "yes"
         },
         "remote_ssh": {
-          "value": "SSH hosts and WSL; installs its server itself (paid plans)",
+          "value": "SSH hosts and WSL; installs its server itself",
           "mark": "yes"
         },
         "voice_input": {
@@ -3313,7 +3313,7 @@
           "mark": "no"
         },
         "license_cost": {
-          "value": "Closed source; free in preview, some features need a paid plan",
+          "value": "Closed source; free in preview with a GitKraken account",
           "mark": "info"
         },
         "extensibility": {
@@ -3325,7 +3325,7 @@
           "mark": "partial"
         },
         "stability_maturity": {
-          "value": "v0.11.0 public preview, releases every few weeks",
+          "value": "v0.25.0 (2026-11-25) public preview, frequent releases",
           "mark": "info"
         },
         "notable_extras": {
@@ -3333,7 +3333,7 @@
           "mark": "n/a"
         },
         "requirements": {
-          "value": "Free GitKraken account and one installed coding agent",
+          "value": "A GitKraken account and one installed coding agent",
           "mark": "info"
         },
         "agent_context_view": {
@@ -3530,8 +3530,8 @@
       "category": "other tool we looked at",
       "where_agents_run": "your machine, on a local model (Ollama, llama-server, vLLM or another OpenAI-compatible server), or optionally a cloud model through ChatGPT sign-in or the Codex CLI; optional self-hosted browser host via Docker (experimental)",
       "license": "MIT, free",
-      "checked_on": "2026-11-29 (change-report recheck of maturity; full pass 2026-09-30)",
-      "source_note": "Checked against its README, RELEASE_NOTES (to 1.2.0), docs index, FAQ, tools reference, architecture, themes, Remote Control and browser-hosting docs, and the v1.2.0 release assets. A single local-model assistant with its own IDE, not a manager of coding-agent CLIs. Not installed or run here. Maturity rechecked 2026-10-18 against the v1.5.0 release page. Rechecked 2026-10-19: v1.5.0 release notes, assets and the README for linked chats, messages between chats, git proposals, platforms, sizes and cloud model options. Maturity rechecked 2026-10-29 against the v1.6.0 release page. Maturity rechecked 2026-11-08 against the v1.6.1 release page. Maturity rechecked 2026-11-15 against the v1.7.0 release page. Maturity rechecked 2026-11-22 against the v1.8.7 release page. Maturity rechecked 2026-11-29 against the v1.9.1 release page.",
+      "checked_on": "2026-12-08 (change-report recheck of voice input, browser, worktrees, teams and download size; full pass 2026-09-30)",
+      "source_note": "Checked against its README, RELEASE_NOTES (to 1.2.0), docs index, FAQ, tools reference, architecture, themes, Remote Control and browser-hosting docs, and the v1.2.0 release assets. A single local-model assistant with its own IDE, not a manager of coding-agent CLIs. Not installed or run here. Maturity rechecked 2026-10-18 against the v1.5.0 release page. Rechecked 2026-10-19: v1.5.0 release notes, assets and the README for linked chats, messages between chats, git proposals, platforms, sizes and cloud model options. Maturity rechecked 2026-10-29 against the v1.6.0 release page. Maturity rechecked 2026-11-08 against the v1.6.1 release page. Maturity rechecked 2026-11-15 against the v1.7.0 release page. Maturity rechecked 2026-11-22 against the v1.8.7 release page. Maturity rechecked 2026-11-29 against the v1.9.1 release page. Rechecked 2026-12-08 against RELEASE_NOTES for 1.6.0 to 1.9.1 and the v1.9.1 assets: dictation (1.6.0), a browser panel (1.7.0), team hosting (1.8.0) and worktrees for write-mode helper tasks (1.9.0) are new.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -3583,7 +3583,7 @@
           "mark": "yes"
         },
         "builtin_editors_browser": {
-          "value": "Monaco IDE, terminal, PDF and DOCX editing; no browser",
+          "value": "Monaco IDE, terminal, browser panel, PDF and DOCX",
           "mark": "yes"
         },
         "appearance_control": {
@@ -3615,8 +3615,8 @@
           "mark": "no"
         },
         "worktree_management": {
-          "value": "Not in its docs (checked 2026-09-30)",
-          "mark": "undocumented"
+          "value": "Write-mode helper tasks get their own worktree",
+          "mark": "partial"
         },
         "planner_orchestrator": {
           "value": "Plan mode; splits work into linked chats that report back",
@@ -3643,8 +3643,8 @@
           "mark": "undocumented"
         },
         "voice_input": {
-          "value": "Not in its docs (checked 2026-09-30)",
-          "mark": "undocumented"
+          "value": "Push-to-talk dictation, recognized on your PC",
+          "mark": "yes"
         },
         "os": {
           "value": "Windows; Linux x64 and Apple Silicon Mac experimental",
@@ -3663,7 +3663,7 @@
           "mark": "info"
         },
         "download_size": {
-          "value": "v1.5.0: 266 MB Windows, 222 MB Mac dmg, 335 MB AppImage, 297 MB deb",
+          "value": "v1.9.1: 245 MB Windows, 178 MB Mac dmg, 292 MB AppImage, 263 MB deb",
           "mark": "info"
         },
         "ram_vs_claude_desktop": {
@@ -3683,8 +3683,8 @@
           "mark": "yes"
         },
         "teams_multiuser": {
-          "value": "Built for one owner, including the browser host",
-          "mark": "no"
+          "value": "Team hosting: up to 8 members, roles, shared projects",
+          "mark": "yes"
         },
         "stability_maturity": {
           "value": "v1.9.1 (2026-11-27); one-person hobby project since Aug 2026",
@@ -5702,8 +5702,8 @@
       "category": "agent manager",
       "where_agents_run": "your machine (or another computer or Docker/VPS you own); phone or browser controls it through its cloud relay",
       "license": "Closed source; Free plan, Pro $49/month ($39 billed yearly), $10/month per extra machine",
-      "checked_on": "2026-12-07 (follow-up recheck of usage-limit handling; full pass 2026-09-30)",
-      "source_note": "Checked against teleclod.com llms.txt and llms-full.txt, the homepage and FAQ text in its site bundle, its public release feed (/api/releases/all) and four blog posts. No public repo, no independent reviews found. Not installed or run here. Maturity rechecked 2026-10-18 against its release feed (/api/releases/all). Price and usage-limit handling rechecked 2026-10-31 against teleclod.com and its plans page. Usage-limit handling rechecked 2026-12-07 against the teleclod.com homepage: it waits out the reset and resumes, with no pause before the limit, so it is marked partial like the other tools that do the same.",
+      "checked_on": "2026-12-08 (change-report recheck of maturity and download size; full pass 2026-09-30)",
+      "source_note": "Checked against teleclod.com llms.txt and llms-full.txt, the homepage and FAQ text in its site bundle, its public release feed (/api/releases/all) and four blog posts. No public repo, no independent reviews found. Not installed or run here. Maturity rechecked 2026-10-18 against its release feed (/api/releases/all). Price and usage-limit handling rechecked 2026-10-31 against teleclod.com and its plans page. Usage-limit handling rechecked 2026-12-07 against the teleclod.com homepage: it waits out the reset and resumes, with no pause before the limit, so it is marked partial like the other tools that do the same. Maturity and download size rechecked 2026-12-08 against its release feed (/api/releases/all), now v1.0.34 on Windows and macOS.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -5835,7 +5835,7 @@
           "mark": "info"
         },
         "download_size": {
-          "value": "628 MB macOS universal (v1.0.28), 417 MB Windows x64 (v1.0.29)",
+          "value": "v1.0.34: 512 MB macOS universal, 390 MB Windows x64",
           "mark": "info"
         },
         "ram_vs_claude_desktop": {
@@ -5859,7 +5859,7 @@
           "mark": "partial"
         },
         "stability_maturity": {
-          "value": "v1.0.31 (Windows and macOS); no public reviews found",
+          "value": "v1.0.34 (Windows and macOS); no public reviews found",
           "mark": "info"
         },
         "notable_extras": {
@@ -6064,8 +6064,8 @@
       "category": "agent manager",
       "where_agents_run": "your machine (desktop app or a local web server opened in your browser); a self-hosted server you reach through a tunnel; phone or another computer through the browser after pairing",
       "license": "Apache-2.0, free",
-      "checked_on": "2026-09-29 (repo/docs pass)",
-      "source_note": "Checked against its README, docs/ folder, source code, releases (last stable v0.1.44, 2026-04-24; npx-only v0.1.45 prerelease, 2026-09-19) and the shutdown announcement at vibekanban.com/blog/shutdown. The company announced a sunset on 2026-04-10; the kanban board and hosted issues were retired in v0.1.44 and the project is now community maintained. Not installed or run here.",
+      "checked_on": "2026-12-08 (change-report recheck of maturity, agents, teams and download size; full pass 2026-09-29)",
+      "source_note": "Checked against its README, docs/ folder, source code, releases (last stable v0.1.44, 2026-04-24; npx-only v0.1.45 prerelease, 2026-09-19) and the shutdown announcement at vibekanban.com/blog/shutdown. The company announced a sunset on 2026-04-10; the kanban board and hosted issues were retired in v0.1.44 and the project is now community maintained. Not installed or run here. Rechecked 2026-12-08 against the v0.1.46 to v0.1.48 release pages: the hosted cloud has shut down (its features return only on a self-hosted server), agents can be added from the ACP registry, and releases now ship only as npx downloads, no app installers.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -6073,7 +6073,7 @@
           "mark": "yes"
         },
         "harness_count": {
-          "value": "10, including Claude Code, Codex, Gemini CLI, Copilot",
+          "value": "10 built in, plus agents from the ACP registry",
           "mark": "info"
         },
         "needs_you_signal": {
@@ -6197,7 +6197,7 @@
           "mark": "info"
         },
         "download_size": {
-          "value": "39 MB Windows installer",
+          "value": "v0.1.48: 49-51 MB per system via npx; no app installer",
           "mark": "info"
         },
         "ram_vs_claude_desktop": {
@@ -6217,11 +6217,11 @@
           "mark": "partial"
         },
         "teams_multiuser": {
-          "value": "Hosted teams removed; self-hosted teams unclear",
+          "value": "Organizations only with a self-hosted cloud server",
           "mark": "partial"
         },
         "stability_maturity": {
-          "value": "Shutdown announced April 2026; community maintained",
+          "value": "v0.1.48 (2026-12-05); sunsetting, hosted cloud shut down",
           "mark": "info"
         },
         "notable_extras": {

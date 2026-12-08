@@ -121,7 +121,7 @@
       "mark": "no"
     },
     "voice_input": {
-      "value": "Voice puck (Home Assistant) to the Assistant; no dictation",
+      "value": "Talk to the Assistant via Home Assistant; no built-in mic",
       "mark": "partial"
     },
     "license_cost": {

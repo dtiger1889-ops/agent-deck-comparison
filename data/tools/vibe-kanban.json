@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "your machine (desktop app or a local web server opened in your browser); a self-hosted server you reach through a tunnel; phone or another computer through the browser after pairing",
   "license": "Apache-2.0, free",
-  "checked_on": "2026-09-29 (repo/docs pass)",
-  "source_note": "Checked against its README, docs/ folder, source code, releases (last stable v0.1.44, 2026-04-24; npx-only v0.1.45 prerelease, 2026-09-19) and the shutdown announcement at vibekanban.com/blog/shutdown. The company announced a sunset on 2026-04-10; the kanban board and hosted issues were retired in v0.1.44 and the project is now community maintained. Not installed or run here.",
+  "checked_on": "2026-12-08 (change-report recheck of maturity, agents, teams and download size; full pass 2026-09-29)",
+  "source_note": "Checked against its README, docs/ folder, source code, releases (last stable v0.1.44, 2026-04-24; npx-only v0.1.45 prerelease, 2026-09-19) and the shutdown announcement at vibekanban.com/blog/shutdown. The company announced a sunset on 2026-04-10; the kanban board and hosted issues were retired in v0.1.44 and the project is now community maintained. Not installed or run here. Rechecked 2026-12-08 against the v0.1.46 to v0.1.48 release pages: the hosted cloud has shut down (its features return only on a self-hosted server), agents can be added from the ACP registry, and releases now ship only as npx downloads, no app installers.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -13,7 +13,7 @@
       "mark": "yes"
     },
     "harness_count": {
-      "value": "10, including Claude Code, Codex, Gemini CLI, Copilot",
+      "value": "10 built in, plus agents from the ACP registry",
       "mark": "info"
     },
     "needs_you_signal": {
@@ -137,7 +137,7 @@
       "mark": "info"
     },
     "download_size": {
-      "value": "39 MB Windows installer",
+      "value": "v0.1.48: 49-51 MB per system via npx; no app installer",
       "mark": "info"
     },
     "ram_vs_claude_desktop": {
@@ -157,11 +157,11 @@
       "mark": "partial"
     },
     "teams_multiuser": {
-      "value": "Hosted teams removed; self-hosted teams unclear",
+      "value": "Organizations only with a self-hosted cloud server",
       "mark": "partial"
     },
     "stability_maturity": {
-      "value": "Shutdown announced April 2026; community maintained",
+      "value": "v0.1.48 (2026-12-05); sunsetting, hosted cloud shut down",
       "mark": "info"
     },
     "notable_extras": {

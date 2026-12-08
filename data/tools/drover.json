@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "Your computer, on your own Claude Code or Codex sign-in",
   "license": "Closed source; free during the beta",
-  "checked_on": "2026-11-01 (documentation pass)",
-  "source_note": "Checked rundrover.com: homepage, all nine docs pages, download page, changelog, beta terms, its release feed (/api/releases) and the README of its public feedback repo; clicked through its sample-data demo (a ticket's four tabs and all nine Settings pages). Docs rechecked later the same day, when a ninth page (What Drover is and is not) had appeared. The app itself has no public repo. Not installed or run here.",
+  "checked_on": "2026-12-08 (change-report recheck of maturity and download size; full pass 2026-11-01)",
+  "source_note": "Checked rundrover.com: homepage, all nine docs pages, download page, changelog, beta terms, its release feed (/api/releases) and the README of its public feedback repo; clicked through its sample-data demo (a ticket's four tabs and all nine Settings pages). Docs rechecked later the same day, when a ninth page (What Drover is and is not) had appeared. The app itself has no public repo. Not installed or run here. Maturity and download size rechecked 2026-12-08 against its release feed (/api/releases) and download page, now beta v0.1.42.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -145,7 +145,7 @@
       "mark": "info"
     },
     "download_size": {
-      "value": "v0.1.35: 11 MB Windows installer, 95 MB Linux AppImage, 18 MB deb",
+      "value": "v0.1.42: 12 MB Windows installer, 95 MB Linux AppImage, 18 MB deb",
       "mark": "info"
     },
     "ram_vs_claude_desktop": {
@@ -169,7 +169,7 @@
       "mark": "no"
     },
     "stability_maturity": {
-      "value": "Beta v0.1.35 (2026-11-01); not tested here",
+      "value": "Beta v0.1.42 (2026-11-20); not tested here",
       "mark": "info"
     },
     "notable_extras": {

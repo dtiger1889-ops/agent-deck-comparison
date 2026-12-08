@@ -2,10 +2,10 @@
   "name": "GitKraken Kepler",
   "url": "https://www.gitkraken.com/kepler",
   "category": "agent manager",
-  "where_agents_run": "your machine (Windows, macOS, Linux), or another machine over SSH or WSL (paid plans); phone or another computer reaches it through a browser link (paid plans)",
-  "license": "Closed source; free in public preview, some features need a paid GitKraken plan",
-  "checked_on": "2026-10-31 (recheck of always-on assistant; full pass 2026-09-30)",
-  "source_note": "Checked against all 18 Kepler pages on help.gitkraken.com (Sept 2026), the Kepler 0.x release notes (v0.11.0, Sept 29 2026), the gitkraken.com/kepler product page and FAQ, installer file sizes, and the public gk-ade GitHub repo (issues only, no source). Not installed or run here. Always-on assistant rechecked 2026-10-31 against its Quick Answers help page.",
+  "where_agents_run": "your machine (Windows, macOS, Linux), or another machine over SSH or WSL; phone or another computer reaches it through a browser link (Remote Access)",
+  "license": "Closed source; free in public preview; needs a GitKraken account",
+  "checked_on": "2026-12-08 (change-report recheck of usage limits, plan needs and maturity; full pass 2026-09-30)",
+  "source_note": "Checked against all 18 Kepler pages on help.gitkraken.com (Sept 2026), the Kepler 0.x release notes (v0.11.0, Sept 29 2026), the gitkraken.com/kepler product page and FAQ, installer file sizes, and the public gk-ade GitHub repo (issues only, no source). Not installed or run here. Always-on assistant rechecked 2026-10-31 against its Quick Answers help page. Rechecked 2026-12-08 against the release notes to v0.25.0 and the Remote Access and phone help pages: it now waits for a usage limit to reset or switches account (no pause before the limit), and its docs no longer say any feature needs a paid plan.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -73,8 +73,8 @@
       "mark": "undocumented"
     },
     "limit_governor": {
-      "value": "Not in its docs (checked 2026-09-30)",
-      "mark": "undocumented"
+      "value": "Waits for the reset or switches account; no early pause",
+      "mark": "partial"
     },
     "account_hotswap": {
       "value": "Several logins per agent, picked per session",
@@ -109,11 +109,11 @@
       "mark": "no"
     },
     "phone_no_new_app": {
-      "value": "Phone browser via QR code link, paid plans",
+      "value": "Phone browser through Remote Access, same account",
       "mark": "yes"
     },
     "remote_ssh": {
-      "value": "SSH hosts and WSL; installs its server itself (paid plans)",
+      "value": "SSH hosts and WSL; installs its server itself",
       "mark": "yes"
     },
     "voice_input": {
@@ -149,7 +149,7 @@
       "mark": "no"
     },
     "license_cost": {
-      "value": "Closed source; free in preview, some features need a paid plan",
+      "value": "Closed source; free in preview with a GitKraken account",
       "mark": "info"
     },
     "extensibility": {
@@ -161,7 +161,7 @@
       "mark": "partial"
     },
     "stability_maturity": {
-      "value": "v0.11.0 public preview, releases every few weeks",
+      "value": "v0.25.0 (2026-11-25) public preview, frequent releases",
       "mark": "info"
     },
     "notable_extras": {
@@ -169,7 +169,7 @@
       "mark": "n/a"
     },
     "requirements": {
-      "value": "Free GitKraken account and one installed coding agent",
+      "value": "A GitKraken account and one installed coding agent",
       "mark": "info"
     },
     "agent_context_view": {

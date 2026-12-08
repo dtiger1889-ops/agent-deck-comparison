@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "your machine (local checkout or a git worktree per chat) + SSH hosts + OpenAI-hosted Codex cloud chats; your phone reaches the desktop through Remote in the ChatGPT mobile app",
   "license": "Closed source; included in every ChatGPT plan: Free $0, Go $8/mo, Plus $20/mo, Pro $100-500/mo, Business $20/user/mo, Enterprise and Edu by contract",
-  "checked_on": "2026-09-29 (docs pass)",
-  "source_note": "Checked against learn.chatgpt.com (the Codex and ChatGPT desktop app docs that developers.openai.com/codex/app now redirects to), its What's new page, the pricing page, the official download links, and openai/codex GitHub issues for the app shell. Since 2026-07-09 the Codex app ships inside the ChatGPT desktop app. Not installed or run here.",
+  "checked_on": "2026-12-08 (change-report recheck of always-on assistant and phone access; full pass 2026-09-29)",
+  "source_note": "Checked against learn.chatgpt.com (the Codex and ChatGPT desktop app docs that developers.openai.com/codex/app now redirects to), its What's new page, the pricing page, the official download links, and openai/codex GitHub issues for the app shell. Since 2026-07-09 the Codex app ships inside the ChatGPT desktop app. Not installed or run here. Rechecked 2026-12-08 against its What's new entries to November 17 and the dots and dot channels pages: the always-on agent (your dot) is now out on Pro, Business and Enterprise plans, and you can text it by iMessage or RCS in a beta.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -29,8 +29,8 @@
       "mark": "partial"
     },
     "always_on_assistant": {
-      "value": "Always-on cloud agent; still rolling out",
-      "mark": "partial"
+      "value": "Your dot: always-on cloud agent that can use your PC",
+      "mark": "yes"
     },
     "scheduled_agent_runs": {
       "value": "Recurring tasks; local ones need the app and PC on",
@@ -109,7 +109,7 @@
       "mark": "yes"
     },
     "phone_no_new_app": {
-      "value": "Cloud tasks in a phone browser; local ones need the app",
+      "value": "Text your dot (beta, Pro); cloud tasks in a phone browser",
       "mark": "partial"
     },
     "remote_ssh": {

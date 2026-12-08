@@ -9,11 +9,11 @@
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
-      "value": "Claude Code, Codex, Cursor, OpenCode in one crew",
+      "value": "Claude Code, Codex, Cursor, OpenCode, Kiro in one crew",
       "mark": "yes"
     },
     "harness_count": {
-      "value": "4 run as a crew; Kiro joins through its MCP server",
+      "value": "5 run as a crew; Grok Build attaches through its plugin",
       "mark": "info"
     },
     "needs_you_signal": {
@@ -33,7 +33,7 @@
       "mark": "partial"
     },
     "scheduled_agent_runs": {
-      "value": "Not in its docs (checked 2026-12-07)",
+      "value": "Not in its docs (checked 2026-12-08)",
       "mark": "undocumented"
     },
     "conversation_gui_view": {
@@ -85,8 +85,8 @@
       "mark": "undocumented"
     },
     "issue_tracker_pipeline": {
-      "value": "Not in its docs (checked 2026-10-20)",
-      "mark": "undocumented"
+      "value": "GitHub issue starts a mission; no issue-to-PR flow shown",
+      "mark": "partial"
     },
     "worktree_management": {
       "value": "Each writing agent gets its own worktree",
@@ -137,7 +137,7 @@
       "mark": "info"
     },
     "download_size": {
-      "value": "v0.7.19: 1.13 GB Apple silicon dmg",
+      "value": "v0.8.2: 1.13 GB Apple silicon dmg",
       "mark": "info"
     },
     "ram_vs_claude_desktop": {
@@ -149,7 +149,7 @@
       "mark": "yes"
     },
     "license_cost": {
-      "value": "PolyForm NC, unverified (repo offline); Team beta $20/mo",
+      "value": "PolyForm NC, unverified; 1 person free; Team $20/person/mo",
       "mark": "info"
     },
     "extensibility": {

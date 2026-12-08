@@ -81,7 +81,7 @@
       "mark": "no"
     },
     "builtin_editors_browser": {
-      "value": "Terminal editor pane beside a session; not walked live",
+      "value": "Terminal editor pane beside a session; test deck only",
       "mark": "experimental"
     },
     "native_mobile_app": {
@@ -165,7 +165,7 @@
       "mark": "info"
     },
     "scheduled_agent_runs": {
-      "value": "Starts once at a set time or after a reset; untested live",
+      "value": "Starts once at a set time or after a reset; not fully walked",
       "mark": "experimental"
     },
     "requirements": {

@@ -33,7 +33,7 @@
       "mark": "undocumented"
     },
     "scheduled_agent_runs": {
-      "value": "Recurring app routines: daily or every 5+ minutes",
+      "value": "Recurring app routines, daily or every 5+ min; CCC must run",
       "mark": "yes"
     },
     "conversation_gui_view": {

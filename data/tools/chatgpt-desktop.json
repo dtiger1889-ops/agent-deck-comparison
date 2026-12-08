@@ -53,8 +53,8 @@
       "mark": "partial"
     },
     "saved_prompt_library": {
-      "value": "Skills and scheduled prompts; no saved-prompt list",
-      "mark": "partial"
+      "value": "Reusable skills you run by $ or the slash menu",
+      "mark": "yes"
     },
     "builtin_editors_browser": {
       "value": "Built-in browser, diff editing, pull request view",

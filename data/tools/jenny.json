@@ -33,7 +33,7 @@
       "mark": "partial"
     },
     "scheduled_agent_runs": {
-      "value": "Once, daily or every 30+ minutes; while the app runs",
+      "value": "Main chat only: once, daily or every 30+ min; app must run",
       "mark": "yes"
     },
     "conversation_gui_view": {

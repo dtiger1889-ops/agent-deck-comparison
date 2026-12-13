@@ -4,8 +4,8 @@
   "category": "other tool we looked at",
   "where_agents_run": "your machine, on a local model (Ollama, llama-server, vLLM or another OpenAI-compatible server), or optionally a cloud model through ChatGPT sign-in or the Codex CLI; optional self-hosted browser host via Docker (experimental)",
   "license": "MIT, free",
-  "checked_on": "2026-12-08 (change-report recheck of voice input, browser, worktrees, teams and download size; full pass 2026-09-30)",
-  "source_note": "Checked against its README, RELEASE_NOTES (to 1.2.0), docs index, FAQ, tools reference, architecture, themes, Remote Control and browser-hosting docs, and the v1.2.0 release assets. A single local-model assistant with its own IDE, not a manager of coding-agent CLIs. Not installed or run here. Maturity rechecked 2026-10-18 against the v1.5.0 release page. Rechecked 2026-10-19: v1.5.0 release notes, assets and the README for linked chats, messages between chats, git proposals, platforms, sizes and cloud model options. Maturity rechecked 2026-10-29 against the v1.6.0 release page. Maturity rechecked 2026-11-08 against the v1.6.1 release page. Maturity rechecked 2026-11-15 against the v1.7.0 release page. Maturity rechecked 2026-11-22 against the v1.8.7 release page. Maturity rechecked 2026-11-29 against the v1.9.1 release page. Rechecked 2026-12-08 against RELEASE_NOTES for 1.6.0 to 1.9.1 and the v1.9.1 assets: dictation (1.6.0), a browser panel (1.7.0), team hosting (1.8.0) and worktrees for write-mode helper tasks (1.9.0) are new.",
+  "checked_on": "2026-12-13 (change-report recheck of maturity; full pass 2026-09-30)",
+  "source_note": "Checked against its README, RELEASE_NOTES (to 1.2.0), docs index, FAQ, tools reference, architecture, themes, Remote Control and browser-hosting docs, and the v1.2.0 release assets. A single local-model assistant with its own IDE, not a manager of coding-agent CLIs. Not installed or run here. Maturity rechecked 2026-10-18 against the v1.5.0 release page. Rechecked 2026-10-19: v1.5.0 release notes, assets and the README for linked chats, messages between chats, git proposals, platforms, sizes and cloud model options. Maturity rechecked 2026-10-29 against the v1.6.0 release page. Maturity rechecked 2026-11-08 against the v1.6.1 release page. Maturity rechecked 2026-11-15 against the v1.7.0 release page. Maturity rechecked 2026-11-22 against the v1.8.7 release page. Maturity rechecked 2026-11-29 against the v1.9.1 release page. Rechecked 2026-12-08 against RELEASE_NOTES for 1.6.0 to 1.9.1 and the v1.9.1 assets: dictation (1.6.0), a browser panel (1.7.0), team hosting (1.8.0) and worktrees for write-mode helper tasks (1.9.0) are new. Maturity rechecked 2026-12-13 against the v1.11.2 release page.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -161,7 +161,7 @@
       "mark": "yes"
     },
     "stability_maturity": {
-      "value": "v1.9.1 (2026-11-27); one-person hobby project since Aug 2026",
+      "value": "v1.11.2 (2026-12-09); one-person hobby project since Aug 2026",
       "mark": "info"
     },
     "notable_extras": {

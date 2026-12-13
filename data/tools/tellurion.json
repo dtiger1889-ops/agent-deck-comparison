@@ -3,9 +3,9 @@
   "url": "https://github.com/steventsvik/Tellurion",
   "category": "agent manager",
   "where_agents_run": "Your Mac; phone browser over your Tailscale network",
-  "license": "AGPL-3.0; Ghostty core MIT; free",
-  "checked_on": "2026-12-07 (feature recheck for v2.1.0; full pass 2026-10-28)",
-  "source_note": "Checked README, license, release assets, language breakdown, and Swift orchestration, phone and usage code. Release 1.8.4; current documentation may describe newer changes. Not installed or run here. The board demo labels most background tiles as stand-ins. Maturity rechecked 2026-11-08 against the 1.9.1 release page. Maturity rechecked 2026-11-15 against the 1.9.4 release page. Maturity rechecked 2026-11-29 against the 1.9.4.1 release page. Maturity rechecked 2026-12-06 against the 2.1.0 release page. Feature rows rechecked 2026-12-07 against the README, the 1.8.5 to 2.1.0 release notes, the 2.1.0 release assets and GitHub's language breakdown: worktrees, languages and download size updated; other rows unchanged.",
+  "license": "MIT (since 2.1.1; earlier releases AGPL-3.0); free",
+  "checked_on": "2026-12-13 (change-report recheck of scheduled agent runs, license and maturity; full pass 2026-10-28)",
+  "source_note": "Checked README, license, release assets, language breakdown, and Swift orchestration, phone and usage code. Release 1.8.4; current documentation may describe newer changes. Not installed or run here. The board demo labels most background tiles as stand-ins. Maturity rechecked 2026-11-08 against the 1.9.1 release page. Maturity rechecked 2026-11-15 against the 1.9.4 release page. Maturity rechecked 2026-11-29 against the 1.9.4.1 release page. Maturity rechecked 2026-12-06 against the 2.1.0 release page. Feature rows rechecked 2026-12-07 against the README, the 1.8.5 to 2.1.0 release notes, the 2.1.0 release assets and GitHub's language breakdown: worktrees, languages and download size updated; other rows unchanged. Scheduled agent runs, license and maturity rechecked 2026-12-13 against CHANGELOG.md (2.1.1: now MIT licensed; 2.2.0: scheduled tasks and standing agents), the README and the extreme-2.3.0 release page.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -33,8 +33,8 @@
       "mark": "partial"
     },
     "scheduled_agent_runs": {
-      "value": "Not in its docs (checked 2026-12-07)",
-      "mark": "undocumented"
+      "value": "By time, interval or GitHub event; Tellurion must be open",
+      "mark": "yes"
     },
     "conversation_gui_view": {
       "value": "Timeline of prompts, replies, tools and subagents",
@@ -149,7 +149,7 @@
       "mark": "no"
     },
     "license_cost": {
-      "value": "AGPL-3.0; Ghostty core MIT; free",
+      "value": "MIT since 2.1.1 (earlier AGPL-3.0); free",
       "mark": "info"
     },
     "extensibility": {
@@ -161,7 +161,7 @@
       "mark": "undocumented"
     },
     "stability_maturity": {
-      "value": "v2.1.0 (2026-12-06); not tested here",
+      "value": "v2.3.0 (2026-12-13); not tested here",
       "mark": "info"
     },
     "notable_extras": {

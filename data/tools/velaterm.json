@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "your machine + remote machines over SSH (or joined to your account with vela-server); its iOS and Android app, or any browser through a pairing link",
   "license": "MIT, free",
-  "checked_on": "2026-12-07 (feature recheck from change reports; full pass 2026-09-30)",
-  "source_note": "Checked against its README, package.json, the file tree, all 16 English user-manual chapters and the changelog on velaterm.com/docs, and the v0.2.6 release page (2026-09-30). Not installed or run here. Maturity rechecked 2026-10-18 against the v0.2.11 release page. Maturity rechecked 2026-10-22 against the v0.2.13 release page. Maturity rechecked 2026-10-29 against the v0.2.14 release page. Maturity rechecked 2026-11-08 against the v0.3.0 release page. Maturity rechecked 2026-11-22 against the v0.3.4 release page. Maturity rechecked 2026-11-29 against the v0.3.7 release page. Maturity rechecked 2026-12-06 against the v0.3.9 release page. Features rechecked 2026-12-07 against the README, docs/changelog.md (v0.2.7 to v0.3.9), the velaterm.com home and download pages, package.json and GitHub's language breakdown; the user-manual chapters were not updated since September.",
+  "checked_on": "2026-12-13 (change-report recheck of scheduled agent runs and maturity; full pass 2026-09-30)",
+  "source_note": "Checked against its README, package.json, the file tree, all 16 English user-manual chapters and the changelog on velaterm.com/docs, and the v0.2.6 release page (2026-09-30). Not installed or run here. Maturity rechecked 2026-10-18 against the v0.2.11 release page. Maturity rechecked 2026-10-22 against the v0.2.13 release page. Maturity rechecked 2026-10-29 against the v0.2.14 release page. Maturity rechecked 2026-11-08 against the v0.3.0 release page. Maturity rechecked 2026-11-22 against the v0.3.4 release page. Maturity rechecked 2026-11-29 against the v0.3.7 release page. Maturity rechecked 2026-12-06 against the v0.3.9 release page. Features rechecked 2026-12-07 against the README, docs/changelog.md (v0.2.7 to v0.3.9), the velaterm.com home and download pages, package.json and GitHub's language breakdown; the user-manual chapters were not updated since September. Scheduled agent runs and maturity rechecked 2026-12-13 against the v0.3.10 entry of velaterm.com/docs/changelog (built-in Scheduled Tasks and the vcron command).",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -33,8 +33,8 @@
       "mark": "undocumented"
     },
     "scheduled_agent_runs": {
-      "value": "Not in its docs (checked 2026-12-07)",
-      "mark": "undocumented"
+      "value": "Cron, interval or one-time; catches up missed runs",
+      "mark": "yes"
     },
     "conversation_gui_view": {
       "value": "Chat view for 13 agents; switch to terminal view anytime",
@@ -161,7 +161,7 @@
       "mark": "partial"
     },
     "stability_maturity": {
-      "value": "v0.3.9 (2026-12-04); public since July 2026, near-daily releases; account sharing experimental",
+      "value": "v0.3.10 (2026-12-13); public since July 2026, near-daily releases; account sharing experimental",
       "mark": "info"
     },
     "notable_extras": {

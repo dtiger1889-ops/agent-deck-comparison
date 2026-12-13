@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "your machine, remote machines over SSH, and Warp's cloud",
   "license": "AGPL-3.0 (UI framework MIT), free tier; paid from $20 a month",
-  "checked_on": "2026-12-07 (feature recheck through the 2026.12.03 changelog; full pass 2026-10-15)",
-  "source_note": "Checked against docs.warp.dev (agents, third-party CLI agents, notifications, permissions, Remote Control, voice, vertical tabs, worktrees, SSH, Warp Drive, teams, cloud agents and orchestration, themes), warp.dev pricing and download pages, the Claude Code agent page, the GitHub repo (README, license, languages) and installer sizes from its release host. Not installed or run here. Rechecked 2026-10-19: agent count, stable version and installer sizes against its 2026 changelog (Muse Code added in 2026.10.15) and the build its download links serve. Feature rows rechecked 2026-12-07 against the 2026 changelog through 2026.12.03, the docs' agents, Warp Agent CLI, code, terminal, automation-platform and knowledge sections, warp.dev pricing and GitHub's language breakdown: 4 cells updated (Antigravity alerts, Jira trigger, worktree tabs, the agent CLI for any terminal); other rows unchanged.",
+  "checked_on": "2026-12-13 (change-report recheck of maturity; full pass 2026-10-15)",
+  "source_note": "Checked against docs.warp.dev (agents, third-party CLI agents, notifications, permissions, Remote Control, voice, vertical tabs, worktrees, SSH, Warp Drive, teams, cloud agents and orchestration, themes), warp.dev pricing and download pages, the Claude Code agent page, the GitHub repo (README, license, languages) and installer sizes from its release host. Not installed or run here. Rechecked 2026-10-19: agent count, stable version and installer sizes against its 2026 changelog (Muse Code added in 2026.10.15) and the build its download links serve. Feature rows rechecked 2026-12-07 against the 2026 changelog through 2026.12.03, the docs' agents, Warp Agent CLI, code, terminal, automation-platform and knowledge sections, warp.dev pricing and GitHub's language breakdown: 4 cells updated (Antigravity alerts, Jira trigger, worktree tabs, the agent CLI for any terminal); other rows unchanged. Maturity version rechecked 2026-12-13 against the 2026 changelog (2026.12.10 entry, v0.2026.12.09.08.19); star count not rechecked.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -161,7 +161,7 @@
       "mark": "yes"
     },
     "stability_maturity": {
-      "value": "Repo since 2021; ~65,500 stars; stable v0.2026.10.14",
+      "value": "Repo since 2021; ~65,500 stars; stable v0.2026.12.09.08.19",
       "mark": "info"
     },
     "notable_extras": {

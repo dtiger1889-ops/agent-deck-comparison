@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "your machine (local, SSH, or WSL sessions) + Anthropic-managed cloud sessions; your phone reaches it through Remote Control and the Claude mobile app",
   "license": "Subscription: Pro $17-20/mo, Max $100/mo, Ultra $200/mo, Team $20-125/seat/mo (2 to 150 people), Enterprise $20/seat/mo plus API-rate usage",
-  "checked_on": "2026-12-07 (feature recheck; full pass 2026-09-29)",
-  "source_note": "Checked against code.claude.com/docs/en/desktop (the Code tab reference), support.claude.com (Cowork, install, voice), and claude.com/pricing. Not installed or run here. Feature rows rechecked 2026-12-07 against code.claude.com/docs/en/desktop, desktop-quickstart, desktop-linux, desktop-scheduled-tasks, claude-projects, workflows, remote-control, mobile, platforms, errors and interactive-mode pages and claude.com/pricing: 9 cells updated (Dispatch being retired, Projects in beta, workflows, usage-limit wait, phone push through Remote Control, memory, Windows SSH hosts, mods, computer use no longer preview on Pro, Max and Ultra) plus the plan prices and phone route; other rows unchanged.",
+  "checked_on": "2026-12-13 (change-report recheck of always-on assistant; full pass 2026-09-29)",
+  "source_note": "Checked against code.claude.com/docs/en/desktop (the Code tab reference), support.claude.com (Cowork, install, voice), and claude.com/pricing. Not installed or run here. Feature rows rechecked 2026-12-07 against code.claude.com/docs/en/desktop, desktop-quickstart, desktop-linux, desktop-scheduled-tasks, claude-projects, workflows, remote-control, mobile, platforms, errors and interactive-mode pages and claude.com/pricing: 9 cells updated (Dispatch being retired, Projects in beta, workflows, usage-limit wait, phone push through Remote Control, memory, Windows SSH hosts, mods, computer use no longer preview on Pro, Max and Ultra) plus the plan prices and phone route; other rows unchanged. Always-on assistant rechecked 2026-12-13 against the support.claude.com release notes (Dec 11, 2026: Dispatch in Claude Cowork is now retired).",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -29,7 +29,7 @@
       "mark": "partial"
     },
     "always_on_assistant": {
-      "value": "Project chat takes work any time (beta); Dispatch retiring",
+      "value": "Project chat takes work any time (beta); Dispatch retired",
       "mark": "experimental"
     },
     "scheduled_agent_runs": {

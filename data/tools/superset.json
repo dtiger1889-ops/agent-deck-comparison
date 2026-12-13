@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "your machine; other machines you add through its relay (Pro plan); its cloud workspaces (Team and Ultra plans); iPhone, iPad and Android apps reach them",
   "license": "MIT (open source); desktop app and CLI free, Pro $20 per user per month ($16 billed yearly), Team $60, Ultra $200",
-  "checked_on": "2026-12-07 (full docs pass after the rename from Superset to Paradev)",
-  "source_note": "Paradev was named Superset until late October 2026; superset.sh and docs.superset.sh now forward to paradev.com and docs.paradev.com. Checked 2026-12-07 against the full docs text (docs.paradev.com/llms-full.txt), the paradev.com home and pricing pages, the ParadevAI/Paradev README and apps/desktop/package.json, and the desktop-v2.0.15 release assets. Not installed or run here. Earlier: full pass 2026-09-30 against docs.superset.sh; maturity rechecked against each new release page from 2026-10-22 to 2026-12-06.",
+  "checked_on": "2026-12-13 (change-report recheck of maturity; full pass 2026-12-07)",
+  "source_note": "Paradev was named Superset until late October 2026; superset.sh and docs.superset.sh now forward to paradev.com and docs.paradev.com. Checked 2026-12-07 against the full docs text (docs.paradev.com/llms-full.txt), the paradev.com home and pricing pages, the ParadevAI/Paradev README and apps/desktop/package.json, and the desktop-v2.0.15 release assets. Not installed or run here. Earlier: full pass 2026-09-30 against docs.superset.sh; maturity rechecked against each new release page from 2026-10-22 to 2026-12-06. Maturity rechecked 2026-12-13 against the desktop-v2.0.16 release page.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -161,7 +161,7 @@
       "mark": "yes"
     },
     "stability_maturity": {
-      "value": "v2.0.15 (2026-12-06), daily releases since late 2025; Linux experimental",
+      "value": "v2.0.16 (2026-12-08), daily releases since late 2025; Linux experimental",
       "mark": "info"
     },
     "notable_extras": {

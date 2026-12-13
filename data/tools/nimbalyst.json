@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "your machine; the iOS app starts and answers sessions that run on your desktop",
   "license": "MIT, free for individuals; Teams $20 per user per month (free during beta)",
-  "checked_on": "2026-12-07 (feature recheck through v0.84.5; full pass 2026-09-30)",
-  "source_note": "Checked against docs.nimbalyst.com (full text), nimbalyst.com pricing, download, open-source and orchestration pages, the GitHub README, and release notes through v0.79.1. Not installed or run here. Maturity rechecked 2026-10-18 against the v0.81.7 release page. Knowledge base and teams rechecked 2026-10-19 against the Nimbalyst Wiki docs and the v0.81.7 public release notes. Maturity rechecked 2026-11-15 against the v0.83.0 release page. Maturity rechecked 2026-11-29 against the v0.84.5 release page. Feature rows rechecked 2026-12-07 against the README, docs/FEATURE_INVENTORY.md, AI_PROVIDER_TYPES.md, DICTATION.md and ALPHA_FEATURES.md, the public release notes for v0.84.5, the CHANGELOG, the pricing and download pages, the v0.84.5 assets and GitHub's language breakdown: 8 cells updated (coding agents, usage limits, resume at a limit, cloud sandbox sessions, dictation, languages, download size, requirements); other rows unchanged.",
+  "checked_on": "2026-12-13 (change-report recheck of maturity; full pass 2026-09-30)",
+  "source_note": "Checked against docs.nimbalyst.com (full text), nimbalyst.com pricing, download, open-source and orchestration pages, the GitHub README, and release notes through v0.79.1. Not installed or run here. Maturity rechecked 2026-10-18 against the v0.81.7 release page. Knowledge base and teams rechecked 2026-10-19 against the Nimbalyst Wiki docs and the v0.81.7 public release notes. Maturity rechecked 2026-11-15 against the v0.83.0 release page. Maturity rechecked 2026-11-29 against the v0.84.5 release page. Feature rows rechecked 2026-12-07 against the README, docs/FEATURE_INVENTORY.md, AI_PROVIDER_TYPES.md, DICTATION.md and ALPHA_FEATURES.md, the public release notes for v0.84.5, the CHANGELOG, the pricing and download pages, the v0.84.5 assets and GitHub's language breakdown: 8 cells updated (coding agents, usage limits, resume at a limit, cloud sandbox sessions, dictation, languages, download size, requirements); other rows unchanged. Maturity rechecked 2026-12-13 against the v0.85.2 release page and nimbalyst.com/changelog (0.85.2, December 6, 2026).",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -161,7 +161,7 @@
       "mark": "experimental"
     },
     "stability_maturity": {
-      "value": "v0.84.5 (2026-11-27), weekly releases, many alpha features",
+      "value": "v0.85.2 (2026-12-06), weekly releases, many alpha features",
       "mark": "info"
     },
     "notable_extras": {

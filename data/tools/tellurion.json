@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "Your Mac; phone browser over your Tailscale network",
   "license": "MIT (since 2.1.1; earlier releases AGPL-3.0); free",
-  "checked_on": "2026-12-20 (change-report recheck of maturity; full pass 2026-10-28)",
-  "source_note": "Checked README, license, release assets, language breakdown, and Swift orchestration, phone and usage code. Release 1.8.4; current documentation may describe newer changes. Not installed or run here. The board demo labels most background tiles as stand-ins. Maturity rechecked 2026-11-08 against the 1.9.1 release page. Maturity rechecked 2026-11-15 against the 1.9.4 release page. Maturity rechecked 2026-11-29 against the 1.9.4.1 release page. Maturity rechecked 2026-12-06 against the 2.1.0 release page. Feature rows rechecked 2026-12-07 against the README, the 1.8.5 to 2.1.0 release notes, the 2.1.0 release assets and GitHub's language breakdown: worktrees, languages and download size updated; other rows unchanged. Scheduled agent runs, license and maturity rechecked 2026-12-13 against CHANGELOG.md (2.1.1: now MIT licensed; 2.2.0: scheduled tasks and standing agents), the README and the extreme-2.3.0 release page. Maturity rechecked 2026-12-20 against the extreme-2.5.1 release page and the CHANGELOG commit naming 2.5.1 (2026-12-17).",
+  "checked_on": "2026-12-20 (change-report recheck of maturity, agent count and issue pipeline; full pass 2026-10-28)",
+  "source_note": "Checked README, license, release assets, language breakdown, and Swift orchestration, phone and usage code. Release 1.8.4; current documentation may describe newer changes. Not installed or run here. The board demo labels most background tiles as stand-ins. Maturity rechecked 2026-11-08 against the 1.9.1 release page. Maturity rechecked 2026-11-15 against the 1.9.4 release page. Maturity rechecked 2026-11-29 against the 1.9.4.1 release page. Maturity rechecked 2026-12-06 against the 2.1.0 release page. Feature rows rechecked 2026-12-07 against the README, the 1.8.5 to 2.1.0 release notes, the 2.1.0 release assets and GitHub's language breakdown: worktrees, languages and download size updated; other rows unchanged. Scheduled agent runs, license and maturity rechecked 2026-12-13 against CHANGELOG.md (2.1.1: now MIT licensed; 2.2.0: scheduled tasks and standing agents), the README and the extreme-2.3.0 release page. Maturity rechecked 2026-12-20 against the extreme-2.5.1 release page and the CHANGELOG commit naming 2.5.1 (2026-12-17). Agent count and issue pipeline rechecked 2026-12-20 against the README and CHANGELOG (2.0.0 to 2.2.0 Inbox entries) on the custom branch.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -85,8 +85,8 @@
       "mark": "undocumented"
     },
     "issue_tracker_pipeline": {
-      "value": "Not in its docs (checked 2026-10-28)",
-      "mark": "undocumented"
+      "value": "GitHub and Linear issues become tasks and pull requests",
+      "mark": "yes"
     },
     "worktree_management": {
       "value": "A worktree per agent for groups, races and night shift",

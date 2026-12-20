@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "your machine (Windows, macOS, Linux), or another machine over SSH or WSL; phone or another computer reaches it through a browser link (Remote Access)",
   "license": "Closed source; free in public preview; needs a GitKraken account",
-  "checked_on": "2026-12-20 (change-report recheck of maturity; full pass 2026-09-30)",
-  "source_note": "Checked against all 18 Kepler pages on help.gitkraken.com (Sept 2026), the Kepler 0.x release notes (v0.11.0, Sept 29 2026), the gitkraken.com/kepler product page and FAQ, installer file sizes, and the public gk-ade GitHub repo (issues only, no source). Not installed or run here. Always-on assistant rechecked 2026-10-31 against its Quick Answers help page. Rechecked 2026-12-08 against the release notes to v0.25.0 and the Remote Access and phone help pages: it now waits for a usage limit to reset or switches account (no pause before the limit), and its docs no longer say any feature needs a paid plan. Maturity rechecked 2026-12-13 against the release notes (v0.26.0, December 5, 2026; still public preview). Maturity rechecked 2026-12-20 against the release notes (v0.27.0, December 8, 2026).",
+  "checked_on": "2026-12-20 (change-report recheck of maturity and usage limits; full pass 2026-09-30)",
+  "source_note": "Checked against all 18 Kepler pages on help.gitkraken.com (Sept 2026), the Kepler 0.x release notes (v0.11.0, Sept 29 2026), the gitkraken.com/kepler product page and FAQ, installer file sizes, and the public gk-ade GitHub repo (issues only, no source). Not installed or run here. Always-on assistant rechecked 2026-10-31 against its Quick Answers help page. Rechecked 2026-12-08 against the release notes to v0.25.0 and the Remote Access and phone help pages: it now waits for a usage limit to reset or switches account (no pause before the limit), and its docs no longer say any feature needs a paid plan. Maturity rechecked 2026-12-13 against the release notes (v0.26.0, December 5, 2026; still public preview). Maturity rechecked 2026-12-20 against the release notes (v0.27.0, December 8, 2026). Usage limits rechecked 2026-12-20 against the v0.27.0 Usage Saver release notes.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -73,8 +73,8 @@
       "mark": "undocumented"
     },
     "limit_governor": {
-      "value": "Waits for the reset or switches account; no early pause",
-      "mark": "partial"
+      "value": "Pauses low-priority tasks before a limit; brings them back",
+      "mark": "yes"
     },
     "account_hotswap": {
       "value": "Several logins per agent, picked per session",

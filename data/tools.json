@@ -815,8 +815,8 @@
       "category": "agent manager",
       "where_agents_run": "your machine, or any host running its daemon (server, Docker, SSH); reached from desktop, phone, browser or CLI via relay or Tailscale",
       "license": "Apache-2.0, free; optional hosted Hub: free plan, Pro $15 per seat per month",
-      "checked_on": "2026-12-20 (change-report recheck of maturity; full pass 2026-09-30; installed 2026-09-06)",
-      "source_note": "Re-checked 2026-09-30 against paseo.sh/llms.txt and 68 docs pages (markdown), the changelog to v0.10.2, the download and Hub pages, package.json and the v0.10.2 release. Earlier: source read and installed/live-tested 2026-09-06. Rechecked 2026-10-16: maturity against the v0.11.4 release, agent count against paseo.sh/docs/supported-providers.md. Maturity rechecked 2026-10-22 against the v0.12.0 release page. Maturity rechecked 2026-10-29 against the v0.14.0 release page. Maturity rechecked 2026-11-08 against the v0.15.3 release page. Maturity rechecked 2026-11-15 against the v0.15.4 release page. Maturity rechecked 2026-11-22 against the v0.17.2 release page. Maturity rechecked 2026-11-29 against the v0.18.1 release page. Maturity rechecked 2026-12-06 against the v0.19.2 release page. Features rechecked 2026-12-07 against the public-docs pages in the repo (the source of paseo.sh/docs, 82 English pages), CHANGELOG.md 0.10.3 to 0.19.3, package.json and GitHub's language breakdown. Maturity rechecked 2026-12-13 against the v0.21.2 release page. Maturity rechecked 2026-12-20 against the v0.22.1 release page.",
+      "checked_on": "2026-12-20 (change-report recheck of maturity and agent count; full pass 2026-09-30; installed 2026-09-06)",
+      "source_note": "Re-checked 2026-09-30 against paseo.sh/llms.txt and 68 docs pages (markdown), the changelog to v0.10.2, the download and Hub pages, package.json and the v0.10.2 release. Earlier: source read and installed/live-tested 2026-09-06. Rechecked 2026-10-16: maturity against the v0.11.4 release, agent count against paseo.sh/docs/supported-providers.md. Maturity rechecked 2026-10-22 against the v0.12.0 release page. Maturity rechecked 2026-10-29 against the v0.14.0 release page. Maturity rechecked 2026-11-08 against the v0.15.3 release page. Maturity rechecked 2026-11-15 against the v0.15.4 release page. Maturity rechecked 2026-11-22 against the v0.17.2 release page. Maturity rechecked 2026-11-29 against the v0.18.1 release page. Maturity rechecked 2026-12-06 against the v0.19.2 release page. Features rechecked 2026-12-07 against the public-docs pages in the repo (the source of paseo.sh/docs, 82 English pages), CHANGELOG.md 0.10.3 to 0.19.3, package.json and GitHub's language breakdown. Maturity rechecked 2026-12-13 against the v0.21.2 release page. Maturity rechecked 2026-12-20 against the v0.22.1 release page. Agent count rechecked 2026-12-20 against paseo.sh/docs/providers.md (Mistral Vibe now built in).",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -824,7 +824,7 @@
           "mark": "yes"
         },
         "harness_count": {
-          "value": "48: 10 built in, 38 in its catalog, plus custom",
+          "value": "48: 11 built in, 37 in its catalog, plus custom",
           "mark": "info"
         },
         "needs_you_signal": {
@@ -1358,7 +1358,7 @@
       "category": "agent manager",
       "where_agents_run": "your machine (terminal-native, tmux-hosted; phone reaches it over an existing SSH tunnel)",
       "license": "MIT, free, your own subscriptions",
-      "checked_on": "2026-12-07 (author's own build; every cell with changed evidence re-checked against the code; full review 2026-10-09)",
+      "checked_on": "2026-12-20 (author's own build; every cell with changed evidence re-checked against the code; full review 2026-10-09)",
       "source_note": "Author's own project (open source, pre-release, published as-is). Cells describe the author's current build, which can be newer than the public repo (last updated 2026-12-07). Held to the same rules as every other tool here, weak spots included.",
       "is_authors_own": true,
       "features": {
@@ -1507,7 +1507,7 @@
           "mark": "yes"
         },
         "stability_maturity": {
-          "value": "Personal, pre-release; stability fixes still under way",
+          "value": "Personal, pre-release; a past freeze was never explained",
           "mark": "info"
         },
         "os": {
@@ -2444,8 +2444,8 @@
       "category": "agent manager",
       "where_agents_run": "your machine (local, SSH, or WSL sessions) + Anthropic-managed cloud sessions; your phone reaches it through Remote Control and the Claude mobile app",
       "license": "Subscription: Pro $17-20/mo, Max $100/mo, Ultra $200/mo, Team $20-125/seat/mo (2 to 150 people), Enterprise $20/seat/mo plus API-rate usage",
-      "checked_on": "2026-12-13 (change-report recheck of always-on assistant; full pass 2026-09-29)",
-      "source_note": "Checked against code.claude.com/docs/en/desktop (the Code tab reference), support.claude.com (Cowork, install, voice), and claude.com/pricing. Not installed or run here. Feature rows rechecked 2026-12-07 against code.claude.com/docs/en/desktop, desktop-quickstart, desktop-linux, desktop-scheduled-tasks, claude-projects, workflows, remote-control, mobile, platforms, errors and interactive-mode pages and claude.com/pricing: 9 cells updated (Dispatch being retired, Projects in beta, workflows, usage-limit wait, phone push through Remote Control, memory, Windows SSH hosts, mods, computer use no longer preview on Pro, Max and Ultra) plus the plan prices and phone route; other rows unchanged. Always-on assistant rechecked 2026-12-13 against the support.claude.com release notes (Dec 11, 2026: Dispatch in Claude Cowork is now retired).",
+      "checked_on": "2026-12-20 (change-report recheck of operating systems and remote machines; full pass 2026-09-29)",
+      "source_note": "Checked against code.claude.com/docs/en/desktop (the Code tab reference), support.claude.com (Cowork, install, voice), and claude.com/pricing. Not installed or run here. Feature rows rechecked 2026-12-07 against code.claude.com/docs/en/desktop, desktop-quickstart, desktop-linux, desktop-scheduled-tasks, claude-projects, workflows, remote-control, mobile, platforms, errors and interactive-mode pages and claude.com/pricing: 9 cells updated (Dispatch being retired, Projects in beta, workflows, usage-limit wait, phone push through Remote Control, memory, Windows SSH hosts, mods, computer use no longer preview on Pro, Max and Ultra) plus the plan prices and phone route; other rows unchanged. Always-on assistant rechecked 2026-12-13 against the support.claude.com release notes (Dec 11, 2026: Dispatch in Claude Cowork is now retired). Operating systems and remote machines rechecked 2026-12-20 against code.claude.com/docs/en/desktop (Windows installer covers x64 and ARM64) and its new SSH sessions page, code.claude.com/docs/en/desktop-ssh.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -2561,7 +2561,7 @@
           "mark": "partial"
         },
         "os": {
-          "value": "macOS, Windows; Linux beta; iOS/Android app",
+          "value": "macOS, Windows x64 and ARM64; Linux beta; iOS/Android app",
           "mark": "info"
         },
         "app_shell": {
@@ -2625,8 +2625,8 @@
       "category": "agent manager",
       "where_agents_run": "your Mac, or Conductor's cloud sandboxes (paid plans), which keep running after you close the app",
       "license": "Closed source; free, Pro $50/month, Teams $60 per user per month",
-      "checked_on": "2026-12-20 (change-report recheck of maturity; full pass 2026-09-30)",
-      "source_note": "Checked against conductor.build/llms-full.txt (all docs, pricing and FAQ pages), the homepage, the changelog index and the 0.77-0.89 release notes, the installer file sizes (v0.89.2), and a June 2026 engineering write-up on performance.dev for the app shell. No public source repo. Not installed or run here. Rechecked 2026-10-16: maturity against the 0.91.0 changelog entry. Feature rows rechecked 2026-12-07 against conductor.build/llms-full.txt (install, FAQ, cloud FAQ, harnesses, Remote Control, Big Terminal Mode), the homepage and the 0.90.0-0.104.1 release notes: 14 cells updated (Muse Code and Antigravity agents, agents that start and message other agents, iPhone app and Mac remote control, auto-resume at usage limits, on-device dictation, themes, cost display, Electron in place of Tauri, background service); other rows unchanged. Maturity rechecked 2026-12-07 against the changelog (0.104.1); pricing could not be reconfirmed. Follow-up 2026-12-07: Notable extras re-picked to Spotlight testing (docs/reference/scripts/spotlight-testing) since another tool now also undoes agent turns, and download size set to not published because the site, its scripts and the changelog give no installer size for the Electron builds. Maturity rechecked 2026-12-13 against the changelog (0.105.0, December 11, 2026). Maturity rechecked 2026-12-20 against the changelog (0.107.0, December 18, 2026).",
+      "checked_on": "2026-12-20 (change-report recheck of maturity, planner and phone app; full pass 2026-09-30)",
+      "source_note": "Checked against conductor.build/llms-full.txt (all docs, pricing and FAQ pages), the homepage, the changelog index and the 0.77-0.89 release notes, the installer file sizes (v0.89.2), and a June 2026 engineering write-up on performance.dev for the app shell. No public source repo. Not installed or run here. Rechecked 2026-10-16: maturity against the 0.91.0 changelog entry. Feature rows rechecked 2026-12-07 against conductor.build/llms-full.txt (install, FAQ, cloud FAQ, harnesses, Remote Control, Big Terminal Mode), the homepage and the 0.90.0-0.104.1 release notes: 14 cells updated (Muse Code and Antigravity agents, agents that start and message other agents, iPhone app and Mac remote control, auto-resume at usage limits, on-device dictation, themes, cost display, Electron in place of Tauri, background service); other rows unchanged. Maturity rechecked 2026-12-07 against the changelog (0.104.1); pricing could not be reconfirmed. Follow-up 2026-12-07: Notable extras re-picked to Spotlight testing (docs/reference/scripts/spotlight-testing) since another tool now also undoes agent turns, and download size set to not published because the site, its scripts and the changelog give no installer size for the Electron builds. Maturity rechecked 2026-12-13 against the changelog (0.105.0, December 11, 2026). Maturity rechecked 2026-12-20 against the changelog (0.107.0, December 18, 2026). Planner and phone app rechecked 2026-12-20 against the 0.107.0 (Conductors) and 0.106.0 (Remote control) release notes.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -2714,8 +2714,8 @@
           "mark": "yes"
         },
         "planner_orchestrator": {
-          "value": "Plan Mode; agents can start workspaces for parts; no planner",
-          "mark": "partial"
+          "value": "Conductors take a goal, start chats for it and track them",
+          "mark": "yes"
         },
         "agent_to_agent_messaging": {
           "value": "Agents message other chats and wait for replies",
@@ -2726,7 +2726,7 @@
           "mark": "partial"
         },
         "native_mobile_app": {
-          "value": "iPhone app; drives your Mac's chats (experimental)",
+          "value": "iPhone app; drives your Mac's chats",
           "mark": "yes"
         },
         "phone_no_new_app": {
@@ -3168,8 +3168,8 @@
       "category": "agent manager",
       "where_agents_run": "your machine (Windows, macOS, Linux), or another machine over SSH or WSL; phone or another computer reaches it through a browser link (Remote Access)",
       "license": "Closed source; free in public preview; needs a GitKraken account",
-      "checked_on": "2026-12-20 (change-report recheck of maturity; full pass 2026-09-30)",
-      "source_note": "Checked against all 18 Kepler pages on help.gitkraken.com (Sept 2026), the Kepler 0.x release notes (v0.11.0, Sept 29 2026), the gitkraken.com/kepler product page and FAQ, installer file sizes, and the public gk-ade GitHub repo (issues only, no source). Not installed or run here. Always-on assistant rechecked 2026-10-31 against its Quick Answers help page. Rechecked 2026-12-08 against the release notes to v0.25.0 and the Remote Access and phone help pages: it now waits for a usage limit to reset or switches account (no pause before the limit), and its docs no longer say any feature needs a paid plan. Maturity rechecked 2026-12-13 against the release notes (v0.26.0, December 5, 2026; still public preview). Maturity rechecked 2026-12-20 against the release notes (v0.27.0, December 8, 2026).",
+      "checked_on": "2026-12-20 (change-report recheck of maturity and usage limits; full pass 2026-09-30)",
+      "source_note": "Checked against all 18 Kepler pages on help.gitkraken.com (Sept 2026), the Kepler 0.x release notes (v0.11.0, Sept 29 2026), the gitkraken.com/kepler product page and FAQ, installer file sizes, and the public gk-ade GitHub repo (issues only, no source). Not installed or run here. Always-on assistant rechecked 2026-10-31 against its Quick Answers help page. Rechecked 2026-12-08 against the release notes to v0.25.0 and the Remote Access and phone help pages: it now waits for a usage limit to reset or switches account (no pause before the limit), and its docs no longer say any feature needs a paid plan. Maturity rechecked 2026-12-13 against the release notes (v0.26.0, December 5, 2026; still public preview). Maturity rechecked 2026-12-20 against the release notes (v0.27.0, December 8, 2026). Usage limits rechecked 2026-12-20 against the v0.27.0 Usage Saver release notes.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -3237,8 +3237,8 @@
           "mark": "undocumented"
         },
         "limit_governor": {
-          "value": "Waits for the reset or switches account; no early pause",
-          "mark": "partial"
+          "value": "Pauses low-priority tasks before a limit; brings them back",
+          "mark": "yes"
         },
         "account_hotswap": {
           "value": "Several logins per agent, picked per session",
@@ -4616,8 +4616,8 @@
       "category": "agent manager",
       "where_agents_run": "your machine, or remote machines over SSH (managed Workers); browser Web UI (experimental)",
       "license": "MIT, free",
-      "checked_on": "2026-12-20 (change-report recheck of maturity; full pass 2026-09-30)",
-      "source_note": "Checked against its README, CHANGELOG (to v0.3.3 and Unreleased), docs/ (agent runtime, CLI, control surface, releasing, UI), agent settings source, and the v0.3.3 release assets. Not installed or run here; used as a visual-design reference for Pantheon. Maturity rechecked 2026-11-15 against the v0.5.0 release page. Maturity rechecked 2026-11-22 against the v0.5.2 release page. Maturity rechecked 2026-12-06 against the v0.5.3 release page. Maturity rechecked 2026-12-20 against the v0.7.0 release page; Alpha wording not rechecked.",
+      "checked_on": "2026-12-20 (change-report recheck of maturity and agent count; full pass 2026-09-30)",
+      "source_note": "Checked against its README, CHANGELOG (to v0.3.3 and Unreleased), docs/ (agent runtime, CLI, control surface, releasing, UI), agent settings source, and the v0.3.3 release assets. Not installed or run here; used as a visual-design reference for Pantheon. Maturity rechecked 2026-11-15 against the v0.5.0 release page. Maturity rechecked 2026-11-22 against the v0.5.2 release page. Maturity rechecked 2026-12-06 against the v0.5.3 release page. Maturity rechecked 2026-12-20 against the v0.7.0 release page; Alpha wording not rechecked. Agent count rechecked 2026-12-20 against docs/agent/README.md at v0.7.0 and the v0.7.0 release notes (Gemini CLI removed, Antigravity CLI added as experimental).",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -4625,7 +4625,7 @@
           "mark": "yes"
         },
         "harness_count": {
-          "value": "5 to launch; Gemini kept for old sessions only",
+          "value": "6 built in; Antigravity is experimental",
           "mark": "info"
         },
         "needs_you_signal": {
@@ -4796,9 +4796,9 @@
       "url": "https://oyren.ai/development",
       "category": "agent manager",
       "where_agents_run": "cloud (Oyren codespaces, one-hour minimum then billed by the minute, deliberately not your machine); a device beta by request runs them on approved Macs or 64-bit Raspberry Pis; agents on your own computer can also work its board over MCP",
-      "license": "Closed source; free workspace, Pro $2.99/month, Max $5.99/month (one yearly payment, no automatic renewal); codespaces, AI and PDF scans paid in credits",
-      "checked_on": "2026-12-07 (follow-up recheck of alerts when you're needed; full pass 2026-09-30)",
-      "source_note": "Checked against oyren.ai llms.txt, the codespaces, plans, platforms and feature pages (cloud computer, kanban, supervised loops, MCP server, second brain), two guides, a use-case page and two blog posts. Desktop download links redirect to the homepage. No public repo found. Not tried here. Feature rows and pricing rechecked 2026-12-07 against llms.txt, the plans, codespaces, GitHub, MCP servers, kanban, desktop, iPad, platforms, business, devices and FAQ pages and two blog posts: 5 cells updated (permission prompts, OS, tablet apps, teams, cost) plus the where-agents-run and licence notes; other rows unchanged. Alerts rechecked 2026-12-07 against the kanban page, the supervised-loops and phone-steering posts, llms.txt and the FAQ: a waiting question stays on the card and board until answered; the earlier email claim was not found again.",
+      "license": "Closed source; free workspace, Pro $2.99/month, Max $5.99/month (one yearly payment, no automatic renewal); codespaces, AI and PDF scans paid as dollar usage",
+      "checked_on": "2026-12-20 (change-report recheck of pricing and usage display; full pass 2026-09-30)",
+      "source_note": "Checked against oyren.ai llms.txt, the codespaces, plans, platforms and feature pages (cloud computer, kanban, supervised loops, MCP server, second brain), two guides, a use-case page and two blog posts. Desktop download links redirect to the homepage. No public repo found. Not tried here. Feature rows and pricing rechecked 2026-12-07 against llms.txt, the plans, codespaces, GitHub, MCP servers, kanban, desktop, iPad, platforms, business, devices and FAQ pages and two blog posts: 5 cells updated (permission prompts, OS, tablet apps, teams, cost) plus the where-agents-run and licence notes; other rows unchanged. Alerts rechecked 2026-12-07 against the kanban page, the supervised-loops and phone-steering posts, llms.txt and the FAQ: a waiting question stays on the card and board until answered; the earlier email claim was not found again. Pricing and usage display rechecked 2026-12-20 against the plans and usage pages, which now price usage in dollars, not credits.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -4858,7 +4858,7 @@
           "mark": "partial"
         },
         "usage_hud": {
-          "value": "Credit cost per step; no plan limits in its docs",
+          "value": "Usage priced in dollars; no limit display in its docs",
           "mark": "undocumented"
         },
         "burn_rate_forecast": {
@@ -4978,8 +4978,8 @@
       "category": "agent manager",
       "where_agents_run": "your machine (optionally inside a local Docker container); phone browser on your network (LAN or Tailscale)",
       "license": "MIT, free",
-      "checked_on": "2026-12-13 (change-report recheck of maturity; full pass 2026-10-28 targeted feature recheck)",
-      "source_note": "Checked against its README, PRIVACY.md, AGENTS.md, docs/ folder, package.json, source code and latest release (v3.1.0). Not installed or run here. Rechecked 2026-10-19: session organization and planner against the README and docs/kanban.md (new Markdown Kanban board per project). Rechecked 2026-10-28: README, docs/features.md, docs/kanban.md, docs/phone.md and v5.0.0 release assets. Updated navigation, tours, orchestration, GitHub intake and Android support; older cells were not rechecked. Tours explain changes and do not verify tests; optional tours and briefs consume model usage. Maturity rechecked 2026-10-29 against the v5.1.0 release page. Maturity rechecked 2026-12-06 against the v6.0.0 release page. Feature rows rechecked 2026-12-07 against the README, docs/features.md, docs/custom-agents.md, docs/phone.md, package.json and the v5.1.0 and v6.0.0 release notes and assets: agents list, agent count, app shell and download size updated; other rows unchanged. Maturity rechecked 2026-12-13 against the v6.0.1 release page.",
+      "checked_on": "2026-12-20 (change-report recheck of notable extras, scheduled runs and knowledge base; full pass 2026-10-28 targeted feature recheck)",
+      "source_note": "Checked against its README, PRIVACY.md, AGENTS.md, docs/ folder, package.json, source code and latest release (v3.1.0). Not installed or run here. Rechecked 2026-10-19: session organization and planner against the README and docs/kanban.md (new Markdown Kanban board per project). Rechecked 2026-10-28: README, docs/features.md, docs/kanban.md, docs/phone.md and v5.0.0 release assets. Updated navigation, tours, orchestration, GitHub intake and Android support; older cells were not rechecked. Tours explain changes and do not verify tests; optional tours and briefs consume model usage. Maturity rechecked 2026-10-29 against the v5.1.0 release page. Maturity rechecked 2026-12-06 against the v6.0.0 release page. Feature rows rechecked 2026-12-07 against the README, docs/features.md, docs/custom-agents.md, docs/phone.md, package.json and the v5.1.0 and v6.0.0 release notes and assets: agents list, agent count, app shell and download size updated; other rows unchanged. Maturity rechecked 2026-12-13 against the v6.0.1 release page. Notable extras, scheduled runs and knowledge base rechecked 2026-12-20 against docs/features.md and docs/projects-plan.md on the main branch: Arena was removed, and schedules and project memory are documented as built but not yet in a release (newest is v6.0.1).",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -5007,8 +5007,8 @@
           "mark": "undocumented"
         },
         "scheduled_agent_runs": {
-          "value": "Not in its docs (checked 2026-12-07)",
-          "mark": "undocumented"
+          "value": "Daily, weekly, hourly or one-time; app must be open",
+          "mark": "yes"
         },
         "conversation_gui_view": {
           "value": "Chat mode for Claude and Codex tasks",
@@ -5075,8 +5075,8 @@
           "mark": "yes"
         },
         "knowledge_base": {
-          "value": "Per-task mind map and reasoning graph agents read",
-          "mark": "partial"
+          "value": "Project memory agents read and add to, after you accept",
+          "mark": "yes"
         },
         "native_mobile_app": {
           "value": "Android app: alerts, widget and voice; sideloaded APK",
@@ -5139,7 +5139,7 @@
           "mark": "info"
         },
         "notable_extras": {
-          "value": "Arena: one prompt to 2-4 agents, compare and merge the best",
+          "value": "A separate model rates the agent's work before you merge",
           "mark": "info"
         },
         "requirements": {
@@ -5883,8 +5883,8 @@
       "category": "agent manager",
       "where_agents_run": "Your Mac; phone browser over your Tailscale network",
       "license": "MIT (since 2.1.1; earlier releases AGPL-3.0); free",
-      "checked_on": "2026-12-20 (change-report recheck of maturity; full pass 2026-10-28)",
-      "source_note": "Checked README, license, release assets, language breakdown, and Swift orchestration, phone and usage code. Release 1.8.4; current documentation may describe newer changes. Not installed or run here. The board demo labels most background tiles as stand-ins. Maturity rechecked 2026-11-08 against the 1.9.1 release page. Maturity rechecked 2026-11-15 against the 1.9.4 release page. Maturity rechecked 2026-11-29 against the 1.9.4.1 release page. Maturity rechecked 2026-12-06 against the 2.1.0 release page. Feature rows rechecked 2026-12-07 against the README, the 1.8.5 to 2.1.0 release notes, the 2.1.0 release assets and GitHub's language breakdown: worktrees, languages and download size updated; other rows unchanged. Scheduled agent runs, license and maturity rechecked 2026-12-13 against CHANGELOG.md (2.1.1: now MIT licensed; 2.2.0: scheduled tasks and standing agents), the README and the extreme-2.3.0 release page. Maturity rechecked 2026-12-20 against the extreme-2.5.1 release page and the CHANGELOG commit naming 2.5.1 (2026-12-17).",
+      "checked_on": "2026-12-20 (change-report recheck of maturity, agent count and issue pipeline; full pass 2026-10-28)",
+      "source_note": "Checked README, license, release assets, language breakdown, and Swift orchestration, phone and usage code. Release 1.8.4; current documentation may describe newer changes. Not installed or run here. The board demo labels most background tiles as stand-ins. Maturity rechecked 2026-11-08 against the 1.9.1 release page. Maturity rechecked 2026-11-15 against the 1.9.4 release page. Maturity rechecked 2026-11-29 against the 1.9.4.1 release page. Maturity rechecked 2026-12-06 against the 2.1.0 release page. Feature rows rechecked 2026-12-07 against the README, the 1.8.5 to 2.1.0 release notes, the 2.1.0 release assets and GitHub's language breakdown: worktrees, languages and download size updated; other rows unchanged. Scheduled agent runs, license and maturity rechecked 2026-12-13 against CHANGELOG.md (2.1.1: now MIT licensed; 2.2.0: scheduled tasks and standing agents), the README and the extreme-2.3.0 release page. Maturity rechecked 2026-12-20 against the extreme-2.5.1 release page and the CHANGELOG commit naming 2.5.1 (2026-12-17). Agent count and issue pipeline rechecked 2026-12-20 against the README and CHANGELOG (2.0.0 to 2.2.0 Inbox entries) on the custom branch.",
       "is_authors_own": false,
       "features": {
         "multi_provider_supervision": {
@@ -5964,8 +5964,8 @@
           "mark": "undocumented"
         },
         "issue_tracker_pipeline": {
-          "value": "Not in its docs (checked 2026-10-28)",
-          "mark": "undocumented"
+          "value": "GitHub and Linear issues become tasks and pull requests",
+          "mark": "yes"
         },
         "worktree_management": {
           "value": "A worktree per agent for groups, races and night shift",

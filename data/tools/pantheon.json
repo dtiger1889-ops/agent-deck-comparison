@@ -4,7 +4,7 @@
   "category": "agent manager",
   "where_agents_run": "your machine (terminal-native, tmux-hosted; phone reaches it over an existing SSH tunnel)",
   "license": "MIT, free, your own subscriptions",
-  "checked_on": "2026-12-07 (author's own build; every cell with changed evidence re-checked against the code; full review 2026-10-09)",
+  "checked_on": "2026-12-20 (author's own build; every cell with changed evidence re-checked against the code; full review 2026-10-09)",
   "source_note": "Author's own project (open source, pre-release, published as-is). Cells describe the author's current build, which can be newer than the public repo (last updated 2026-12-07). Held to the same rules as every other tool here, weak spots included.",
   "is_authors_own": true,
   "features": {
@@ -153,7 +153,7 @@
       "mark": "yes"
     },
     "stability_maturity": {
-      "value": "Personal, pre-release; stability fixes still under way",
+      "value": "Personal, pre-release; a past freeze was never explained",
       "mark": "info"
     },
     "os": {

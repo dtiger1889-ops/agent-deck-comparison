@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "your machine, or remote machines over SSH (managed Workers); browser Web UI (experimental)",
   "license": "MIT, free",
-  "checked_on": "2026-12-20 (change-report recheck of maturity; full pass 2026-09-30)",
-  "source_note": "Checked against its README, CHANGELOG (to v0.3.3 and Unreleased), docs/ (agent runtime, CLI, control surface, releasing, UI), agent settings source, and the v0.3.3 release assets. Not installed or run here; used as a visual-design reference for Pantheon. Maturity rechecked 2026-11-15 against the v0.5.0 release page. Maturity rechecked 2026-11-22 against the v0.5.2 release page. Maturity rechecked 2026-12-06 against the v0.5.3 release page. Maturity rechecked 2026-12-20 against the v0.7.0 release page; Alpha wording not rechecked.",
+  "checked_on": "2026-12-20 (change-report recheck of maturity and agent count; full pass 2026-09-30)",
+  "source_note": "Checked against its README, CHANGELOG (to v0.3.3 and Unreleased), docs/ (agent runtime, CLI, control surface, releasing, UI), agent settings source, and the v0.3.3 release assets. Not installed or run here; used as a visual-design reference for Pantheon. Maturity rechecked 2026-11-15 against the v0.5.0 release page. Maturity rechecked 2026-11-22 against the v0.5.2 release page. Maturity rechecked 2026-12-06 against the v0.5.3 release page. Maturity rechecked 2026-12-20 against the v0.7.0 release page; Alpha wording not rechecked. Agent count rechecked 2026-12-20 against docs/agent/README.md at v0.7.0 and the v0.7.0 release notes (Gemini CLI removed, Antigravity CLI added as experimental).",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -13,7 +13,7 @@
       "mark": "yes"
     },
     "harness_count": {
-      "value": "5 to launch; Gemini kept for old sessions only",
+      "value": "6 built in; Antigravity is experimental",
       "mark": "info"
     },
     "needs_you_signal": {

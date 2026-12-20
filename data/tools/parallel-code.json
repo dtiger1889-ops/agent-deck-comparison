@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "your machine (optionally inside a local Docker container); phone browser on your network (LAN or Tailscale)",
   "license": "MIT, free",
-  "checked_on": "2026-12-13 (change-report recheck of maturity; full pass 2026-10-28 targeted feature recheck)",
-  "source_note": "Checked against its README, PRIVACY.md, AGENTS.md, docs/ folder, package.json, source code and latest release (v3.1.0). Not installed or run here. Rechecked 2026-10-19: session organization and planner against the README and docs/kanban.md (new Markdown Kanban board per project). Rechecked 2026-10-28: README, docs/features.md, docs/kanban.md, docs/phone.md and v5.0.0 release assets. Updated navigation, tours, orchestration, GitHub intake and Android support; older cells were not rechecked. Tours explain changes and do not verify tests; optional tours and briefs consume model usage. Maturity rechecked 2026-10-29 against the v5.1.0 release page. Maturity rechecked 2026-12-06 against the v6.0.0 release page. Feature rows rechecked 2026-12-07 against the README, docs/features.md, docs/custom-agents.md, docs/phone.md, package.json and the v5.1.0 and v6.0.0 release notes and assets: agents list, agent count, app shell and download size updated; other rows unchanged. Maturity rechecked 2026-12-13 against the v6.0.1 release page.",
+  "checked_on": "2026-12-20 (change-report recheck of notable extras, scheduled runs and knowledge base; full pass 2026-10-28 targeted feature recheck)",
+  "source_note": "Checked against its README, PRIVACY.md, AGENTS.md, docs/ folder, package.json, source code and latest release (v3.1.0). Not installed or run here. Rechecked 2026-10-19: session organization and planner against the README and docs/kanban.md (new Markdown Kanban board per project). Rechecked 2026-10-28: README, docs/features.md, docs/kanban.md, docs/phone.md and v5.0.0 release assets. Updated navigation, tours, orchestration, GitHub intake and Android support; older cells were not rechecked. Tours explain changes and do not verify tests; optional tours and briefs consume model usage. Maturity rechecked 2026-10-29 against the v5.1.0 release page. Maturity rechecked 2026-12-06 against the v6.0.0 release page. Feature rows rechecked 2026-12-07 against the README, docs/features.md, docs/custom-agents.md, docs/phone.md, package.json and the v5.1.0 and v6.0.0 release notes and assets: agents list, agent count, app shell and download size updated; other rows unchanged. Maturity rechecked 2026-12-13 against the v6.0.1 release page. Notable extras, scheduled runs and knowledge base rechecked 2026-12-20 against docs/features.md and docs/projects-plan.md on the main branch: Arena was removed, and schedules and project memory are documented as built but not yet in a release (newest is v6.0.1).",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -33,8 +33,8 @@
       "mark": "undocumented"
     },
     "scheduled_agent_runs": {
-      "value": "Not in its docs (checked 2026-12-07)",
-      "mark": "undocumented"
+      "value": "Daily, weekly, hourly or one-time; app must be open",
+      "mark": "yes"
     },
     "conversation_gui_view": {
       "value": "Chat mode for Claude and Codex tasks",
@@ -101,8 +101,8 @@
       "mark": "yes"
     },
     "knowledge_base": {
-      "value": "Per-task mind map and reasoning graph agents read",
-      "mark": "partial"
+      "value": "Project memory agents read and add to, after you accept",
+      "mark": "yes"
     },
     "native_mobile_app": {
       "value": "Android app: alerts, widget and voice; sideloaded APK",
@@ -165,7 +165,7 @@
       "mark": "info"
     },
     "notable_extras": {
-      "value": "Arena: one prompt to 2-4 agents, compare and merge the best",
+      "value": "A separate model rates the agent's work before you merge",
       "mark": "info"
     },
     "requirements": {

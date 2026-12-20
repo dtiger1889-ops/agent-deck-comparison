@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "your Mac, or Conductor's cloud sandboxes (paid plans), which keep running after you close the app",
   "license": "Closed source; free, Pro $50/month, Teams $60 per user per month",
-  "checked_on": "2026-12-13 (change-report recheck of maturity; full pass 2026-09-30)",
-  "source_note": "Checked against conductor.build/llms-full.txt (all docs, pricing and FAQ pages), the homepage, the changelog index and the 0.77-0.89 release notes, the installer file sizes (v0.89.2), and a June 2026 engineering write-up on performance.dev for the app shell. No public source repo. Not installed or run here. Rechecked 2026-10-16: maturity against the 0.91.0 changelog entry. Feature rows rechecked 2026-12-07 against conductor.build/llms-full.txt (install, FAQ, cloud FAQ, harnesses, Remote Control, Big Terminal Mode), the homepage and the 0.90.0-0.104.1 release notes: 14 cells updated (Muse Code and Antigravity agents, agents that start and message other agents, iPhone app and Mac remote control, auto-resume at usage limits, on-device dictation, themes, cost display, Electron in place of Tauri, background service); other rows unchanged. Maturity rechecked 2026-12-07 against the changelog (0.104.1); pricing could not be reconfirmed. Follow-up 2026-12-07: Notable extras re-picked to Spotlight testing (docs/reference/scripts/spotlight-testing) since another tool now also undoes agent turns, and download size set to not published because the site, its scripts and the changelog give no installer size for the Electron builds. Maturity rechecked 2026-12-13 against the changelog (0.105.0, December 11, 2026).",
+  "checked_on": "2026-12-20 (change-report recheck of maturity; full pass 2026-09-30)",
+  "source_note": "Checked against conductor.build/llms-full.txt (all docs, pricing and FAQ pages), the homepage, the changelog index and the 0.77-0.89 release notes, the installer file sizes (v0.89.2), and a June 2026 engineering write-up on performance.dev for the app shell. No public source repo. Not installed or run here. Rechecked 2026-10-16: maturity against the 0.91.0 changelog entry. Feature rows rechecked 2026-12-07 against conductor.build/llms-full.txt (install, FAQ, cloud FAQ, harnesses, Remote Control, Big Terminal Mode), the homepage and the 0.90.0-0.104.1 release notes: 14 cells updated (Muse Code and Antigravity agents, agents that start and message other agents, iPhone app and Mac remote control, auto-resume at usage limits, on-device dictation, themes, cost display, Electron in place of Tauri, background service); other rows unchanged. Maturity rechecked 2026-12-07 against the changelog (0.104.1); pricing could not be reconfirmed. Follow-up 2026-12-07: Notable extras re-picked to Spotlight testing (docs/reference/scripts/spotlight-testing) since another tool now also undoes agent turns, and download size set to not published because the site, its scripts and the changelog give no installer size for the Electron builds. Maturity rechecked 2026-12-13 against the changelog (0.105.0, December 11, 2026). Maturity rechecked 2026-12-20 against the changelog (0.107.0, December 18, 2026).",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -161,7 +161,7 @@
       "mark": "yes"
     },
     "stability_maturity": {
-      "value": "v0.105.0, releases several times a week since July 2025",
+      "value": "v0.107.0, releases several times a week since July 2025",
       "mark": "info"
     },
     "notable_extras": {

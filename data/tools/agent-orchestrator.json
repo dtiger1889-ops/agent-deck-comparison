@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "your machine, your own Linux VM as a remote host, or hosted cloud workspaces (optionally on your own compute account); phone app over home Wi-Fi, a tunnel or Tailscale",
   "license": "Apache-2.0, free",
-  "checked_on": "2026-12-13 (change-report recheck of maturity; full pass 2026-09-30)",
-  "source_note": "Checked 2026-09-30 against the README, docs/STATUS.md, go.work and frontend/package.json, docs.orchestrator.inc (intro, capabilities, trackers, Connect Mobile, FAQ, migration), orchestrator.inc and its changelog, and the v0.13.2 release. Not installed. Rechecked 2026-10-16: the repo moved to OrchestratorInc; agent count against its README's supported-agents list. Rechecked 2026-10-19: agent count against the README and the docs' built-in agent table (docs.orchestrator.inc/plugins/agents). Maturity rechecked 2026-10-22 against the v0.14.5 release page. Maturity rechecked 2026-10-29 against the v0.14.7 release page. Maturity rechecked 2026-11-01 against the v0.14.8 release page. Maturity rechecked 2026-11-08 against the v0.14.10 release page. Maturity rechecked 2026-11-15 against the v0.15.1 release page. Maturity rechecked 2026-11-22 against the v0.15.3 release page. Maturity rechecked 2026-11-29 against the v0.15.7 release page. Maturity rechecked 2026-12-06 against the v0.15.9 release page. Features rechecked 2026-12-07 against the README, docs.orchestrator.inc/llms-full.txt, release notes since 2026-09-30, frontend/package.json and GitHub's language breakdown. Maturity rechecked 2026-12-13 against the v0.16.0 release page.",
+  "checked_on": "2026-12-20 (change-report recheck of maturity; full pass 2026-09-30)",
+  "source_note": "Checked 2026-09-30 against the README, docs/STATUS.md, go.work and frontend/package.json, docs.orchestrator.inc (intro, capabilities, trackers, Connect Mobile, FAQ, migration), orchestrator.inc and its changelog, and the v0.13.2 release. Not installed. Rechecked 2026-10-16: the repo moved to OrchestratorInc; agent count against its README's supported-agents list. Rechecked 2026-10-19: agent count against the README and the docs' built-in agent table (docs.orchestrator.inc/plugins/agents). Maturity rechecked 2026-10-22 against the v0.14.5 release page. Maturity rechecked 2026-10-29 against the v0.14.7 release page. Maturity rechecked 2026-11-01 against the v0.14.8 release page. Maturity rechecked 2026-11-08 against the v0.14.10 release page. Maturity rechecked 2026-11-15 against the v0.15.1 release page. Maturity rechecked 2026-11-22 against the v0.15.3 release page. Maturity rechecked 2026-11-29 against the v0.15.7 release page. Maturity rechecked 2026-12-06 against the v0.15.9 release page. Features rechecked 2026-12-07 against the README, docs.orchestrator.inc/llms-full.txt, release notes since 2026-09-30, frontend/package.json and GitHub's language breakdown. Maturity rechecked 2026-12-13 against the v0.16.0 release page. Maturity rechecked 2026-12-20 against the v0.16.2 release page.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -161,7 +161,7 @@
       "mark": "yes"
     },
     "stability_maturity": {
-      "value": "v0.16.0 (2026-12-12), nightly builds; rebuilt in Go, old npm CLI frozen",
+      "value": "v0.16.2, nightly builds; rebuilt in Go, old npm CLI frozen",
       "mark": "info"
     },
     "notable_extras": {

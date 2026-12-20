@@ -4,8 +4,8 @@
   "category": "agent manager",
   "where_agents_run": "your machine, one tmux window and git worktree per task; optional Docker sandbox; phone browser over wifi or Tailscale",
   "license": "Apache-2.0, free",
-  "checked_on": "2026-09-30 (repo/docs pass)",
-  "source_note": "The upstream project. Checked against its README, CLAUDE.md, AGENTS.md, LICENSE, install.sh, Cargo.toml, agent source, phone web app source and the v1.0.6 release. Not the thereal4th/AGTX fork, which stopped at the March 2026 code. Not installed or run here.",
+  "checked_on": "2026-12-20 (change-report recheck of maturity; full pass 2026-09-30)",
+  "source_note": "The upstream project. Checked against its README, CLAUDE.md, AGENTS.md, LICENSE, install.sh, Cargo.toml, agent source, phone web app source and the v1.0.6 release. Not the thereal4th/AGTX fork, which stopped at the March 2026 code. Not installed or run here. Maturity rechecked 2026-12-20 against the v1.0.7 release page.",
   "is_authors_own": false,
   "features": {
     "multi_provider_supervision": {
@@ -161,7 +161,7 @@
       "mark": "undocumented"
     },
     "stability_maturity": {
-      "value": "v1.0.6 (2026-09-16), started February 2026, frequent releases",
+      "value": "v1.0.7, started February 2026, frequent releases",
       "mark": "info"
     },
     "notable_extras": {

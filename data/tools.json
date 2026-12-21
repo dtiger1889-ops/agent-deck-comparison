@@ -1359,7 +1359,7 @@
       "where_agents_run": "your machine (terminal-native, tmux-hosted; phone reaches it over an existing SSH tunnel)",
       "license": "MIT, free, your own subscriptions",
       "checked_on": "2026-12-20 (author's own build; every cell with changed evidence re-checked against the code; full review 2026-10-09)",
-      "source_note": "Author's own project (open source, pre-release, published as-is). Cells describe the author's current build, which can be newer than the public repo (last updated 2026-12-07). Held to the same rules as every other tool here, weak spots included. Rechecked 2026-12-20: every cell whose evidence changed, against the code and the stability spec; maturity reworded.",
+      "source_note": "Author's own project (open source, published as-is). Cells describe the author's current build, which can be newer than the public repo (last updated 2026-12-07). Held to the same rules as every other tool here, weak spots included. Rechecked 2026-12-20: every cell whose evidence changed, against the code and the stability spec; maturity reworded.",
       "is_authors_own": true,
       "features": {
         "multi_provider_supervision": {
@@ -1479,7 +1479,7 @@
           "mark": "yes"
         },
         "license_cost": {
-          "value": "MIT, free; pre-release; uses your own subscriptions",
+          "value": "MIT, free; uses your own subscriptions",
           "mark": "info"
         },
         "app_shell": {
@@ -1507,7 +1507,7 @@
           "mark": "yes"
         },
         "stability_maturity": {
-          "value": "Personal project, not yet released",
+          "value": "One-person project, public on GitHub since Sept 2026",
           "mark": "info"
         },
         "os": {

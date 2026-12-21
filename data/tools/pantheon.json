@@ -5,7 +5,7 @@
   "where_agents_run": "your machine (terminal-native, tmux-hosted; phone reaches it over an existing SSH tunnel)",
   "license": "MIT, free, your own subscriptions",
   "checked_on": "2026-12-20 (author's own build; every cell with changed evidence re-checked against the code; full review 2026-10-09)",
-  "source_note": "Author's own project (open source, published as-is). Cells describe the author's current build, which can be newer than the public repo (last updated 2026-12-07). Held to the same rules as every other tool here, weak spots included. Rechecked 2026-12-20: every cell whose evidence changed, against the code and the stability spec; maturity reworded.",
+  "source_note": "Author's own project (open source, published as-is). Cells describe the author's current build, which can be newer than the public repo (last updated 2026-12-20). Held to the same rules as every other tool here, weak spots included. Rechecked 2026-12-20: every cell whose evidence changed, against the code and the stability spec; maturity reworded.",
   "is_authors_own": true,
   "features": {
     "multi_provider_supervision": {
@@ -21,7 +21,7 @@
       "mark": "yes"
     },
     "approve_deny_prompt": {
-      "value": "Allow or deny from the deck; walked on a test deck only",
+      "value": "Allow or deny from the deck; only tested on a test deck",
       "mark": "experimental"
     },
     "conversation_gui_view": {
@@ -41,7 +41,7 @@
       "mark": "yes"
     },
     "burn_rate_forecast": {
-      "value": "Burn rate and run-out time; first live checks, still being tuned",
+      "value": "Burn rate and time until you run out; still being tuned",
       "mark": "partial"
     },
     "limit_governor": {
@@ -69,7 +69,7 @@
       "mark": "no"
     },
     "cross_provider_delegation": {
-      "value": "Codex hand-offs to Claude show in the deck; not walked live",
+      "value": "Codex hand-offs to Claude show in the deck; not tested live",
       "mark": "experimental"
     },
     "always_on_assistant": {
@@ -101,7 +101,7 @@
       "mark": "no"
     },
     "prompt_scratchpad": {
-      "value": "Saved drafts, inserted without sending; not walked live",
+      "value": "Saved drafts, inserted without sending; not tested live",
       "mark": "experimental"
     },
     "saved_prompt_library": {
@@ -109,7 +109,7 @@
       "mark": "no"
     },
     "appearance_control": {
-      "value": "Writes your terminal's colors and font; not walked live",
+      "value": "Writes your terminal's colors and font; not tested live",
       "mark": "experimental"
     },
     "extensibility": {
@@ -153,7 +153,7 @@
       "mark": "yes"
     },
     "stability_maturity": {
-      "value": "One-person project, public on GitHub since Sept 2026",
+      "value": "One-person project, public on GitHub",
       "mark": "info"
     },
     "os": {
@@ -165,7 +165,7 @@
       "mark": "info"
     },
     "scheduled_agent_runs": {
-      "value": "Starts once at a set time or after a reset; not fully walked",
+      "value": "Runs once at a set time or after a reset; not fully tested",
       "mark": "experimental"
     },
     "requirements": {

@@ -1,0 +1,181 @@
+{
+  "name": "Kiro Crew",
+  "url": "https://github.com/kirodotdev/KiroCrew",
+  "category": "agent manager",
+  "where_agents_run": "Your computer, a container, or a remote machine you control",
+  "license": "Apache-2.0, free; you pay for the model you use",
+  "checked_on": "2026-12-25",
+  "source_note": "Checked against its README, its feature map (a list of every screen in the app), the guides for remote and phone use and for other models, its configuration guide and the architecture overview, repo at commit 1be3b95 and the v0.17.0 release. Its docs mark some screens as previews or switched off at first, such as group channels, shared access and the task page. Not installed or run here.",
+  "is_authors_own": false,
+  "features": {
+    "notable_extras": {
+      "value": "Turns your corrections into lessons and reusable skills",
+      "mark": "info"
+    },
+    "multi_provider_supervision": {
+      "value": "Runs Kiro's own agent, Claude Code, Codex and others",
+      "mark": "yes"
+    },
+    "harness_count": {
+      "value": "11 (Kiro, Claude Code, Codex, OpenCode and 7 more)",
+      "mark": "info"
+    },
+    "needs_you_signal": {
+      "value": "Notification bell, sounds, and a needs-me filter",
+      "mark": "yes"
+    },
+    "approve_deny_prompt": {
+      "value": "Approve or deny on a card in the chat",
+      "mark": "yes"
+    },
+    "cross_provider_delegation": {
+      "value": "A lead chat hands work to other agents, on one board",
+      "mark": "yes"
+    },
+    "always_on_assistant": {
+      "value": "Named agents with a standing chat that survives restarts",
+      "mark": "yes"
+    },
+    "scheduled_agent_runs": {
+      "value": "Repeating agent runs, scripts or commands",
+      "mark": "yes"
+    },
+    "conversation_gui_view": {
+      "value": "Chat view in the desktop app or a browser",
+      "mark": "yes"
+    },
+    "agent_context_view": {
+      "value": "Shows what each turn sent, tool calls and edited files",
+      "mark": "yes"
+    },
+    "real_terminal": {
+      "value": "Chat only; its terminal is for your own commands",
+      "mark": "no"
+    },
+    "session_organization": {
+      "value": "Folders, tags, pins and search; a board for lead chats",
+      "mark": "yes"
+    },
+    "prompt_scratchpad": {
+      "value": "Set a draft aside with Ctrl+S and bring it back",
+      "mark": "yes"
+    },
+    "saved_prompt_library": {
+      "value": "A page of reusable prompts",
+      "mark": "yes"
+    },
+    "builtin_editors_browser": {
+      "value": "File editor and site preview; live view of agent's browser",
+      "mark": "yes"
+    },
+    "appearance_control": {
+      "value": "Themes, text size, dashboard font and terminal font",
+      "mark": "yes"
+    },
+    "usage_hud": {
+      "value": "Plan limits and resets for Kiro only; tokens over time",
+      "mark": "partial"
+    },
+    "burn_rate_forecast": {
+      "value": "Not in its docs (checked 2026-12-25)",
+      "mark": "undocumented"
+    },
+    "limit_governor": {
+      "value": "After a limit, can resume by itself when it resets",
+      "mark": "partial"
+    },
+    "account_hotswap": {
+      "value": "Swap a Kiro sign-in and a saved key; others sign in again",
+      "mark": "partial"
+    },
+    "vault_task_source": {
+      "value": "Not in its docs (checked 2026-12-25)",
+      "mark": "undocumented"
+    },
+    "issue_tracker_pipeline": {
+      "value": "Links PRs, issues and Jira items to a chat",
+      "mark": "partial"
+    },
+    "worktree_management": {
+      "value": "Can start a follow-up chat in its own worktree",
+      "mark": "partial"
+    },
+    "planner_orchestrator": {
+      "value": "Plans, runs and checks the steps; task page off at first",
+      "mark": "yes"
+    },
+    "agent_to_agent_messaging": {
+      "value": "One session can message another, or many at once",
+      "mark": "yes"
+    },
+    "knowledge_base": {
+      "value": "A library of your files and folders agents can search",
+      "mark": "yes"
+    },
+    "native_mobile_app": {
+      "value": "Not in its docs, which install the web page as an app",
+      "mark": "undocumented"
+    },
+    "phone_no_new_app": {
+      "value": "Phone browser through a secure tunnel, or a chat app",
+      "mark": "yes"
+    },
+    "remote_ssh": {
+      "value": "Runs on a remote machine; reach it over SSH",
+      "mark": "yes"
+    },
+    "voice_input": {
+      "value": "Microphone in the message box; can read replies aloud",
+      "mark": "yes"
+    },
+    "os": {
+      "value": "macOS, Windows, Linux; phone through a browser",
+      "mark": "info"
+    },
+    "requirements": {
+      "value": "A Kiro sign-in, or another coding agent you have set up",
+      "mark": "info"
+    },
+    "app_shell": {
+      "value": "Electron desktop app over a Python server",
+      "mark": "info"
+    },
+    "languages": {
+      "value": "Python 74%, TypeScript 22%, JavaScript 4%",
+      "mark": "info"
+    },
+    "background_process": {
+      "value": "Yes, a server that keeps running when you close the window",
+      "mark": "info"
+    },
+    "download_size": {
+      "value": "v0.17.0: 592 MB macOS, 401 MB Windows, 451 MB Linux deb",
+      "mark": "info"
+    },
+    "ram_vs_claude_desktop": {
+      "value": "Medium (estimate: Electron app plus a Python server)",
+      "mark": "info"
+    },
+    "runs_in_terminal": {
+      "value": "Has a command line; the main view is an app or web page",
+      "mark": "partial"
+    },
+    "license_cost": {
+      "value": "Apache-2.0, free; you pay for the model you use",
+      "mark": "info"
+    },
+    "extensibility": {
+      "value": "Installable apps, skills, hooks and MCP servers",
+      "mark": "yes"
+    },
+    "teams_multiuser": {
+      "value": "Several people in one install: a preview, off by default",
+      "mark": "experimental"
+    },
+    "stability_maturity": {
+      "value": "v0.17.0 (2026-12-24), three release channels; since Jul 2026",
+      "mark": "info"
+    }
+  },
+  "github_stars": 5530
+}

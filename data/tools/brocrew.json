@@ -1,0 +1,181 @@
+{
+  "name": "BroCrew",
+  "url": "https://github.com/brocrew/brocrew",
+  "category": "agent manager",
+  "where_agents_run": "your Mac or Windows PC, or a Linux server you reach over SSH",
+  "license": "Apache-2.0, free; you pay your model provider",
+  "checked_on": "2026-12-25",
+  "source_note": "Checked against its README, docs folder, website, remote-server help page and its release notes up to v0.2.82, with its source code (commit b42a1d6 and the v0.2.82 release) for the usage, pace, usage-limit, account, dictation and scheduling rows. Not installed or run here. Its docs tell you to use API keys; its newer release notes also describe signing in to a Claude or Codex account.",
+  "is_authors_own": false,
+  "features": {
+    "notable_extras": {
+      "value": "Each finished job says what was checked and what was not",
+      "mark": "info"
+    },
+    "multi_provider_supervision": {
+      "value": "Claude and Codex agents side by side in one tree",
+      "mark": "yes"
+    },
+    "harness_count": {
+      "value": "2 (Claude Code, Codex); more planned",
+      "mark": "info"
+    },
+    "needs_you_signal": {
+      "value": "One \"Waiting on you\" list, with a count per conversation",
+      "mark": "yes"
+    },
+    "approve_deny_prompt": {
+      "value": "Approve or deny in the app; Codex may act without asking",
+      "mark": "yes"
+    },
+    "cross_provider_delegation": {
+      "value": "Claude and Codex agents hand each other jobs in the tree",
+      "mark": "yes"
+    },
+    "always_on_assistant": {
+      "value": "BroBot, its built-in lead agent, has its own chat list",
+      "mark": "partial"
+    },
+    "scheduled_agent_runs": {
+      "value": "Work set for later or repeating, by asking an agent",
+      "mark": "yes"
+    },
+    "conversation_gui_view": {
+      "value": "Each agent's work reads as a conversation",
+      "mark": "yes"
+    },
+    "agent_context_view": {
+      "value": "A panel shows each agent's model, files and helpers",
+      "mark": "partial"
+    },
+    "real_terminal": {
+      "value": "Not in its docs (checked 2026-12-25)",
+      "mark": "undocumented"
+    },
+    "session_organization": {
+      "value": "A tree of jobs, each with an owner, drawn as a graph",
+      "mark": "yes"
+    },
+    "prompt_scratchpad": {
+      "value": "Unsent text is kept per chat; no separate drafts pad",
+      "mark": "partial"
+    },
+    "saved_prompt_library": {
+      "value": "Not in its docs (checked 2026-12-25)",
+      "mark": "undocumented"
+    },
+    "builtin_editors_browser": {
+      "value": "Chrome plugin with its own profiles; no built-in editor",
+      "mark": "partial"
+    },
+    "appearance_control": {
+      "value": "Themes you can add, dark ones too; no font setting in docs",
+      "mark": "partial"
+    },
+    "usage_hud": {
+      "value": "Plan use and reset times in the title bar (from its code)",
+      "mark": "yes"
+    },
+    "burn_rate_forecast": {
+      "value": "Marks use that is ahead of the clock; no time to the limit",
+      "mark": "partial"
+    },
+    "limit_governor": {
+      "value": "Its code holds messages until a limit resets; not in docs",
+      "mark": "partial"
+    },
+    "account_hotswap": {
+      "value": "Keeps a plan sign-in and API keys; pick one per new chat",
+      "mark": "partial"
+    },
+    "vault_task_source": {
+      "value": "Not in its docs (checked 2026-12-25)",
+      "mark": "undocumented"
+    },
+    "issue_tracker_pipeline": {
+      "value": "Not in its docs (checked 2026-12-25)",
+      "mark": "undocumented"
+    },
+    "worktree_management": {
+      "value": "Not in its docs; an agent works in a folder you pick",
+      "mark": "undocumented"
+    },
+    "planner_orchestrator": {
+      "value": "One agent splits the job and recruits a manager and crew",
+      "mark": "yes"
+    },
+    "agent_to_agent_messaging": {
+      "value": "Agents send each other work and messages",
+      "mark": "yes"
+    },
+    "knowledge_base": {
+      "value": "Each agent keeps its own memory; no shared store in docs",
+      "mark": "partial"
+    },
+    "native_mobile_app": {
+      "value": "Not in its docs (checked 2026-12-25)",
+      "mark": "undocumented"
+    },
+    "phone_no_new_app": {
+      "value": "Phone browser by QR code, on the same Wi-Fi",
+      "mark": "yes"
+    },
+    "remote_ssh": {
+      "value": "Runs agents on a Linux server over SSH (new in v0.2.82)",
+      "mark": "yes"
+    },
+    "voice_input": {
+      "value": "Dictation on Mac only",
+      "mark": "partial"
+    },
+    "os": {
+      "value": "macOS 15+ (Apple silicon), Windows 10 and 11; phone browser",
+      "mark": "info"
+    },
+    "requirements": {
+      "value": "An Anthropic or OpenAI key; Claude Code for Claude agents",
+      "mark": "info"
+    },
+    "app_shell": {
+      "value": "Electron desktop app",
+      "mark": "info"
+    },
+    "languages": {
+      "value": "TypeScript 90%, JavaScript 5%, Vue 4%",
+      "mark": "info"
+    },
+    "background_process": {
+      "value": "A separate service for plugins; another on a remote server",
+      "mark": "info"
+    },
+    "download_size": {
+      "value": "v0.2.82: 373 MB macOS, 262 MB Windows",
+      "mark": "info"
+    },
+    "ram_vs_claude_desktop": {
+      "value": "Medium (estimate: Electron app)",
+      "mark": "info"
+    },
+    "runs_in_terminal": {
+      "value": "Its own desktop app window",
+      "mark": "no"
+    },
+    "license_cost": {
+      "value": "Apache-2.0, free; you pay your model provider",
+      "mark": "info"
+    },
+    "extensibility": {
+      "value": "Plugins only from its own list, such as Chrome, WhatsApp",
+      "mark": "partial"
+    },
+    "teams_multiuser": {
+      "value": "Not in its docs (checked 2026-12-25)",
+      "mark": "undocumented"
+    },
+    "stability_maturity": {
+      "value": "v0.2.82 (2026-12-24); its docs say alpha; since Oct 2026",
+      "mark": "info"
+    }
+  },
+  "github_stars": 80
+}

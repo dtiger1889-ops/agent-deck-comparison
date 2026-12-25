@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-20",
+  "snapshot_date": "2026-12-25",
   "snapshot_note": "Cells come from each tool's own docs/posts at the dates shown; not re-verified beyond that pass.",
   "features": [
     {
@@ -1894,6 +1894,187 @@
         }
       },
       "github_stars": 1692
+    },
+    {
+      "name": "BroCrew",
+      "url": "https://github.com/brocrew/brocrew",
+      "category": "agent manager",
+      "where_agents_run": "your Mac or Windows PC, or a Linux server you reach over SSH",
+      "license": "Apache-2.0, free; you pay your model provider",
+      "checked_on": "2026-12-25",
+      "source_note": "Checked against its README, docs folder, website, remote-server help page and its release notes up to v0.2.82, with its source code (commit b42a1d6 and the v0.2.82 release) for the usage, pace, usage-limit, account, dictation and scheduling rows. Not installed or run here. Its docs tell you to use API keys; its newer release notes also describe signing in to a Claude or Codex account.",
+      "is_authors_own": false,
+      "features": {
+        "notable_extras": {
+          "value": "Each finished job says what was checked and what was not",
+          "mark": "info"
+        },
+        "multi_provider_supervision": {
+          "value": "Claude and Codex agents side by side in one tree",
+          "mark": "yes"
+        },
+        "harness_count": {
+          "value": "2 (Claude Code, Codex); more planned",
+          "mark": "info"
+        },
+        "needs_you_signal": {
+          "value": "One \"Waiting on you\" list, with a count per conversation",
+          "mark": "yes"
+        },
+        "approve_deny_prompt": {
+          "value": "Approve or deny in the app; Codex may act without asking",
+          "mark": "yes"
+        },
+        "cross_provider_delegation": {
+          "value": "Claude and Codex agents hand each other jobs in the tree",
+          "mark": "yes"
+        },
+        "always_on_assistant": {
+          "value": "BroBot, its built-in lead agent, has its own chat list",
+          "mark": "partial"
+        },
+        "scheduled_agent_runs": {
+          "value": "Work set for later or repeating, by asking an agent",
+          "mark": "yes"
+        },
+        "conversation_gui_view": {
+          "value": "Each agent's work reads as a conversation",
+          "mark": "yes"
+        },
+        "agent_context_view": {
+          "value": "A panel shows each agent's model, files and helpers",
+          "mark": "partial"
+        },
+        "real_terminal": {
+          "value": "Not in its docs (checked 2026-12-25)",
+          "mark": "undocumented"
+        },
+        "session_organization": {
+          "value": "A tree of jobs, each with an owner, drawn as a graph",
+          "mark": "yes"
+        },
+        "prompt_scratchpad": {
+          "value": "Unsent text is kept per chat; no separate drafts pad",
+          "mark": "partial"
+        },
+        "saved_prompt_library": {
+          "value": "Not in its docs (checked 2026-12-25)",
+          "mark": "undocumented"
+        },
+        "builtin_editors_browser": {
+          "value": "Chrome plugin with its own profiles; no built-in editor",
+          "mark": "partial"
+        },
+        "appearance_control": {
+          "value": "Themes you can add, dark ones too; no font setting in docs",
+          "mark": "partial"
+        },
+        "usage_hud": {
+          "value": "Plan use and reset times in the title bar (from its code)",
+          "mark": "yes"
+        },
+        "burn_rate_forecast": {
+          "value": "Marks use that is ahead of the clock; no time to the limit",
+          "mark": "partial"
+        },
+        "limit_governor": {
+          "value": "Its code holds messages until a limit resets; not in docs",
+          "mark": "partial"
+        },
+        "account_hotswap": {
+          "value": "Keeps a plan sign-in and API keys; pick one per new chat",
+          "mark": "partial"
+        },
+        "vault_task_source": {
+          "value": "Not in its docs (checked 2026-12-25)",
+          "mark": "undocumented"
+        },
+        "issue_tracker_pipeline": {
+          "value": "Not in its docs (checked 2026-12-25)",
+          "mark": "undocumented"
+        },
+        "worktree_management": {
+          "value": "Not in its docs; an agent works in a folder you pick",
+          "mark": "undocumented"
+        },
+        "planner_orchestrator": {
+          "value": "One agent splits the job and recruits a manager and crew",
+          "mark": "yes"
+        },
+        "agent_to_agent_messaging": {
+          "value": "Agents send each other work and messages",
+          "mark": "yes"
+        },
+        "knowledge_base": {
+          "value": "Each agent keeps its own memory; no shared store in docs",
+          "mark": "partial"
+        },
+        "native_mobile_app": {
+          "value": "Not in its docs (checked 2026-12-25)",
+          "mark": "undocumented"
+        },
+        "phone_no_new_app": {
+          "value": "Phone browser by QR code, on the same Wi-Fi",
+          "mark": "yes"
+        },
+        "remote_ssh": {
+          "value": "Runs agents on a Linux server over SSH (new in v0.2.82)",
+          "mark": "yes"
+        },
+        "voice_input": {
+          "value": "Dictation on Mac only",
+          "mark": "partial"
+        },
+        "os": {
+          "value": "macOS 15+ (Apple silicon), Windows 10 and 11; phone browser",
+          "mark": "info"
+        },
+        "requirements": {
+          "value": "An Anthropic or OpenAI key; Claude Code for Claude agents",
+          "mark": "info"
+        },
+        "app_shell": {
+          "value": "Electron desktop app",
+          "mark": "info"
+        },
+        "languages": {
+          "value": "TypeScript 90%, JavaScript 5%, Vue 4%",
+          "mark": "info"
+        },
+        "background_process": {
+          "value": "A separate service for plugins; another on a remote server",
+          "mark": "info"
+        },
+        "download_size": {
+          "value": "v0.2.82: 373 MB macOS, 262 MB Windows",
+          "mark": "info"
+        },
+        "ram_vs_claude_desktop": {
+          "value": "Medium (estimate: Electron app)",
+          "mark": "info"
+        },
+        "runs_in_terminal": {
+          "value": "Its own desktop app window",
+          "mark": "no"
+        },
+        "license_cost": {
+          "value": "Apache-2.0, free; you pay your model provider",
+          "mark": "info"
+        },
+        "extensibility": {
+          "value": "Plugins only from its own list, such as Chrome, WhatsApp",
+          "mark": "partial"
+        },
+        "teams_multiuser": {
+          "value": "Not in its docs (checked 2026-12-25)",
+          "mark": "undocumented"
+        },
+        "stability_maturity": {
+          "value": "v0.2.82 (2026-12-24); its docs say alpha; since Oct 2026",
+          "mark": "info"
+        }
+      },
+      "github_stars": 80
     },
     {
       "name": "CCManager",
@@ -3887,6 +4068,187 @@
       "github_stars": 206
     },
     {
+      "name": "Kiro Crew",
+      "url": "https://github.com/kirodotdev/KiroCrew",
+      "category": "agent manager",
+      "where_agents_run": "Your computer, a container, or a remote machine you control",
+      "license": "Apache-2.0, free; you pay for the model you use",
+      "checked_on": "2026-12-25",
+      "source_note": "Checked against its README, its feature map (a list of every screen in the app), the guides for remote and phone use and for other models, its configuration guide and the architecture overview, repo at commit 1be3b95 and the v0.17.0 release. Its docs mark some screens as previews or switched off at first, such as group channels, shared access and the task page. Not installed or run here.",
+      "is_authors_own": false,
+      "features": {
+        "notable_extras": {
+          "value": "Turns your corrections into lessons and reusable skills",
+          "mark": "info"
+        },
+        "multi_provider_supervision": {
+          "value": "Runs Kiro's own agent, Claude Code, Codex and others",
+          "mark": "yes"
+        },
+        "harness_count": {
+          "value": "11 (Kiro, Claude Code, Codex, OpenCode and 7 more)",
+          "mark": "info"
+        },
+        "needs_you_signal": {
+          "value": "Notification bell, sounds, and a needs-me filter",
+          "mark": "yes"
+        },
+        "approve_deny_prompt": {
+          "value": "Approve or deny on a card in the chat",
+          "mark": "yes"
+        },
+        "cross_provider_delegation": {
+          "value": "A lead chat hands work to other agents, on one board",
+          "mark": "yes"
+        },
+        "always_on_assistant": {
+          "value": "Named agents with a standing chat that survives restarts",
+          "mark": "yes"
+        },
+        "scheduled_agent_runs": {
+          "value": "Repeating agent runs, scripts or commands",
+          "mark": "yes"
+        },
+        "conversation_gui_view": {
+          "value": "Chat view in the desktop app or a browser",
+          "mark": "yes"
+        },
+        "agent_context_view": {
+          "value": "Shows what each turn sent, tool calls and edited files",
+          "mark": "yes"
+        },
+        "real_terminal": {
+          "value": "Chat only; its terminal is for your own commands",
+          "mark": "no"
+        },
+        "session_organization": {
+          "value": "Folders, tags, pins and search; a board for lead chats",
+          "mark": "yes"
+        },
+        "prompt_scratchpad": {
+          "value": "Set a draft aside with Ctrl+S and bring it back",
+          "mark": "yes"
+        },
+        "saved_prompt_library": {
+          "value": "A page of reusable prompts",
+          "mark": "yes"
+        },
+        "builtin_editors_browser": {
+          "value": "File editor and site preview; live view of agent's browser",
+          "mark": "yes"
+        },
+        "appearance_control": {
+          "value": "Themes, text size, dashboard font and terminal font",
+          "mark": "yes"
+        },
+        "usage_hud": {
+          "value": "Plan limits and resets for Kiro only; tokens over time",
+          "mark": "partial"
+        },
+        "burn_rate_forecast": {
+          "value": "Not in its docs (checked 2026-12-25)",
+          "mark": "undocumented"
+        },
+        "limit_governor": {
+          "value": "After a limit, can resume by itself when it resets",
+          "mark": "partial"
+        },
+        "account_hotswap": {
+          "value": "Swap a Kiro sign-in and a saved key; others sign in again",
+          "mark": "partial"
+        },
+        "vault_task_source": {
+          "value": "Not in its docs (checked 2026-12-25)",
+          "mark": "undocumented"
+        },
+        "issue_tracker_pipeline": {
+          "value": "Links PRs, issues and Jira items to a chat",
+          "mark": "partial"
+        },
+        "worktree_management": {
+          "value": "Can start a follow-up chat in its own worktree",
+          "mark": "partial"
+        },
+        "planner_orchestrator": {
+          "value": "Plans, runs and checks the steps; task page off at first",
+          "mark": "yes"
+        },
+        "agent_to_agent_messaging": {
+          "value": "One session can message another, or many at once",
+          "mark": "yes"
+        },
+        "knowledge_base": {
+          "value": "A library of your files and folders agents can search",
+          "mark": "yes"
+        },
+        "native_mobile_app": {
+          "value": "Not in its docs, which install the web page as an app",
+          "mark": "undocumented"
+        },
+        "phone_no_new_app": {
+          "value": "Phone browser through a secure tunnel, or a chat app",
+          "mark": "yes"
+        },
+        "remote_ssh": {
+          "value": "Runs on a remote machine; reach it over SSH",
+          "mark": "yes"
+        },
+        "voice_input": {
+          "value": "Microphone in the message box; can read replies aloud",
+          "mark": "yes"
+        },
+        "os": {
+          "value": "macOS, Windows, Linux; phone through a browser",
+          "mark": "info"
+        },
+        "requirements": {
+          "value": "A Kiro sign-in, or another coding agent you have set up",
+          "mark": "info"
+        },
+        "app_shell": {
+          "value": "Electron desktop app over a Python server",
+          "mark": "info"
+        },
+        "languages": {
+          "value": "Python 74%, TypeScript 22%, JavaScript 4%",
+          "mark": "info"
+        },
+        "background_process": {
+          "value": "Yes, a server that keeps running when you close the window",
+          "mark": "info"
+        },
+        "download_size": {
+          "value": "v0.17.0: 592 MB macOS, 401 MB Windows, 451 MB Linux deb",
+          "mark": "info"
+        },
+        "ram_vs_claude_desktop": {
+          "value": "Medium (estimate: Electron app plus a Python server)",
+          "mark": "info"
+        },
+        "runs_in_terminal": {
+          "value": "Has a command line; the main view is an app or web page",
+          "mark": "partial"
+        },
+        "license_cost": {
+          "value": "Apache-2.0, free; you pay for the model you use",
+          "mark": "info"
+        },
+        "extensibility": {
+          "value": "Installable apps, skills, hooks and MCP servers",
+          "mark": "yes"
+        },
+        "teams_multiuser": {
+          "value": "Several people in one install: a preview, off by default",
+          "mark": "experimental"
+        },
+        "stability_maturity": {
+          "value": "v0.17.0 (2026-12-24), three release channels; since Jul 2026",
+          "mark": "info"
+        }
+      },
+      "github_stars": 5530
+    },
+    {
       "name": "micracode",
       "url": "https://github.com/Jamessdevops/micracode",
       "category": "other tool we looked at",
@@ -4428,6 +4790,187 @@
         }
       },
       "github_stars": 2151
+    },
+    {
+      "name": "Omnigent",
+      "url": "https://omnigent.ai",
+      "category": "agent manager",
+      "where_agents_run": "Your computer, a server you run, or a cloud sandbox",
+      "license": "Apache-2.0, free; you pay your model provider",
+      "checked_on": "2026-12-25",
+      "source_note": "Checked against its README, its docs folder (automations, policies, sidebar, memory, session messages), its changelog up to v0.27.0 and its documentation website (sessions, message box, appearance, usage, models, agents, desktop and phone apps). Two features named here are off until a server admin turns them on: the usage page and shared memory. Not installed or run here.",
+      "is_authors_own": false,
+      "features": {
+        "notable_extras": {
+          "value": "Rules that allow, block or ask, with a spending cap per chat",
+          "mark": "info"
+        },
+        "multi_provider_supervision": {
+          "value": "Claude Code, Codex, Cursor and others in one session",
+          "mark": "yes"
+        },
+        "harness_count": {
+          "value": "19 named, plus any agent that speaks ACP",
+          "mark": "info"
+        },
+        "needs_you_signal": {
+          "value": "Desktop notifications, dock badge and an inbox",
+          "mark": "yes"
+        },
+        "approve_deny_prompt": {
+          "value": "Approval cards in the chat and in one inbox",
+          "mark": "yes"
+        },
+        "cross_provider_delegation": {
+          "value": "One agent hands parts to others; all show in the session",
+          "mark": "yes"
+        },
+        "always_on_assistant": {
+          "value": "A lead chat per Factory project: beta, off by default",
+          "mark": "experimental"
+        },
+        "scheduled_agent_runs": {
+          "value": "Automations: repeating schedules, or an outside event",
+          "mark": "yes"
+        },
+        "conversation_gui_view": {
+          "value": "Chat view in the browser, desktop app and phone",
+          "mark": "yes"
+        },
+        "agent_context_view": {
+          "value": "Context use by category and changed files; no read list",
+          "mark": "partial"
+        },
+        "real_terminal": {
+          "value": "Switch between chat and the agent's own terminal",
+          "mark": "yes"
+        },
+        "session_organization": {
+          "value": "Projects, pinned sessions and a board by status",
+          "mark": "yes"
+        },
+        "prompt_scratchpad": {
+          "value": "Unsent drafts kept per session; no separate drafts pad",
+          "mark": "partial"
+        },
+        "saved_prompt_library": {
+          "value": "Reusable skills you run by slash command",
+          "mark": "yes"
+        },
+        "builtin_editors_browser": {
+          "value": "File editor; browser pane in the desktop app",
+          "mark": "yes"
+        },
+        "appearance_control": {
+          "value": "Color themes; font and size for code and terminal",
+          "mark": "yes"
+        },
+        "usage_hud": {
+          "value": "Cost by day and model, page off at first; no plan limits",
+          "mark": "partial"
+        },
+        "burn_rate_forecast": {
+          "value": "Not in its docs (checked 2026-12-25)",
+          "mark": "undocumented"
+        },
+        "limit_governor": {
+          "value": "Stops or asks at a spending cap; no wait for a reset",
+          "mark": "partial"
+        },
+        "account_hotswap": {
+          "value": "Keeps several keys and plan logins; you set the default",
+          "mark": "partial"
+        },
+        "vault_task_source": {
+          "value": "Not in its docs (checked 2026-12-25)",
+          "mark": "undocumented"
+        },
+        "issue_tracker_pipeline": {
+          "value": "GitHub, Jira or Linear items start agents; PRs in a panel",
+          "mark": "yes"
+        },
+        "worktree_management": {
+          "value": "New sessions can start in a fresh worktree",
+          "mark": "yes"
+        },
+        "planner_orchestrator": {
+          "value": "Polly plans, hands out the work and has it reviewed",
+          "mark": "yes"
+        },
+        "agent_to_agent_messaging": {
+          "value": "A session can message another session you own",
+          "mark": "yes"
+        },
+        "knowledge_base": {
+          "value": "Shared memory agents can search; off by default",
+          "mark": "partial"
+        },
+        "native_mobile_app": {
+          "value": "iOS (App Store) and Android (Google Play)",
+          "mark": "yes"
+        },
+        "phone_no_new_app": {
+          "value": "Phone browser, on your network or through a server",
+          "mark": "yes"
+        },
+        "remote_ssh": {
+          "value": "Runs agents on any machine you register as a host",
+          "mark": "yes"
+        },
+        "voice_input": {
+          "value": "Microphone button in the message box",
+          "mark": "yes"
+        },
+        "os": {
+          "value": "macOS, Linux; Windows with fewer features; any browser",
+          "mark": "info"
+        },
+        "requirements": {
+          "value": "Python 3.12+, Node.js 22, git; a model key or a paid plan",
+          "mark": "info"
+        },
+        "app_shell": {
+          "value": "Python server with a web page; Electron desktop app",
+          "mark": "info"
+        },
+        "languages": {
+          "value": "Python 65%, TypeScript 31%, JavaScript 3%",
+          "mark": "info"
+        },
+        "background_process": {
+          "value": "Yes, a local server that also serves the web page",
+          "mark": "info"
+        },
+        "download_size": {
+          "value": "v0.26.0: 118 MB Windows, 128-135 MB macOS, 107-133 MB Linux",
+          "mark": "info"
+        },
+        "ram_vs_claude_desktop": {
+          "value": "Medium (estimate: server plus Electron or a browser tab)",
+          "mark": "info"
+        },
+        "runs_in_terminal": {
+          "value": "Chat in your terminal by default; web page for file diffs",
+          "mark": "yes"
+        },
+        "license_cost": {
+          "value": "Apache-2.0, free; you pay your model provider",
+          "mark": "info"
+        },
+        "extensibility": {
+          "value": "Own agents in YAML, tools through MCP, own rules",
+          "mark": "yes"
+        },
+        "teams_multiuser": {
+          "value": "Accounts, invites and shared live sessions",
+          "mark": "yes"
+        },
+        "stability_maturity": {
+          "value": "v0.27.0 (Dec 2026); its README says alpha; since Jun 2026",
+          "mark": "info"
+        }
+      },
+      "github_stars": 11931
     },
     {
       "name": "Omniscio",

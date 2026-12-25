@@ -1,0 +1,181 @@
+{
+  "name": "Omnigent",
+  "url": "https://omnigent.ai",
+  "category": "agent manager",
+  "where_agents_run": "Your computer, a server you run, or a cloud sandbox",
+  "license": "Apache-2.0, free; you pay your model provider",
+  "checked_on": "2026-12-25",
+  "source_note": "Checked against its README, its docs folder (automations, policies, sidebar, memory, session messages), its changelog up to v0.27.0 and its documentation website (sessions, message box, appearance, usage, models, agents, desktop and phone apps). Two features named here are off until a server admin turns them on: the usage page and shared memory. Not installed or run here.",
+  "is_authors_own": false,
+  "features": {
+    "notable_extras": {
+      "value": "Rules that allow, block or ask, with a spending cap per chat",
+      "mark": "info"
+    },
+    "multi_provider_supervision": {
+      "value": "Claude Code, Codex, Cursor and others in one session",
+      "mark": "yes"
+    },
+    "harness_count": {
+      "value": "19 named, plus any agent that speaks ACP",
+      "mark": "info"
+    },
+    "needs_you_signal": {
+      "value": "Desktop notifications, dock badge and an inbox",
+      "mark": "yes"
+    },
+    "approve_deny_prompt": {
+      "value": "Approval cards in the chat and in one inbox",
+      "mark": "yes"
+    },
+    "cross_provider_delegation": {
+      "value": "One agent hands parts to others; all show in the session",
+      "mark": "yes"
+    },
+    "always_on_assistant": {
+      "value": "A lead chat per Factory project: beta, off by default",
+      "mark": "experimental"
+    },
+    "scheduled_agent_runs": {
+      "value": "Automations: repeating schedules, or an outside event",
+      "mark": "yes"
+    },
+    "conversation_gui_view": {
+      "value": "Chat view in the browser, desktop app and phone",
+      "mark": "yes"
+    },
+    "agent_context_view": {
+      "value": "Context use by category and changed files; no read list",
+      "mark": "partial"
+    },
+    "real_terminal": {
+      "value": "Switch between chat and the agent's own terminal",
+      "mark": "yes"
+    },
+    "session_organization": {
+      "value": "Projects, pinned sessions and a board by status",
+      "mark": "yes"
+    },
+    "prompt_scratchpad": {
+      "value": "Unsent drafts kept per session; no separate drafts pad",
+      "mark": "partial"
+    },
+    "saved_prompt_library": {
+      "value": "Reusable skills you run by slash command",
+      "mark": "yes"
+    },
+    "builtin_editors_browser": {
+      "value": "File editor; browser pane in the desktop app",
+      "mark": "yes"
+    },
+    "appearance_control": {
+      "value": "Color themes; font and size for code and terminal",
+      "mark": "yes"
+    },
+    "usage_hud": {
+      "value": "Cost by day and model, page off at first; no plan limits",
+      "mark": "partial"
+    },
+    "burn_rate_forecast": {
+      "value": "Not in its docs (checked 2026-12-25)",
+      "mark": "undocumented"
+    },
+    "limit_governor": {
+      "value": "Stops or asks at a spending cap; no wait for a reset",
+      "mark": "partial"
+    },
+    "account_hotswap": {
+      "value": "Keeps several keys and plan logins; you set the default",
+      "mark": "partial"
+    },
+    "vault_task_source": {
+      "value": "Not in its docs (checked 2026-12-25)",
+      "mark": "undocumented"
+    },
+    "issue_tracker_pipeline": {
+      "value": "GitHub, Jira or Linear items start agents; PRs in a panel",
+      "mark": "yes"
+    },
+    "worktree_management": {
+      "value": "New sessions can start in a fresh worktree",
+      "mark": "yes"
+    },
+    "planner_orchestrator": {
+      "value": "Polly plans, hands out the work and has it reviewed",
+      "mark": "yes"
+    },
+    "agent_to_agent_messaging": {
+      "value": "A session can message another session you own",
+      "mark": "yes"
+    },
+    "knowledge_base": {
+      "value": "Shared memory agents can search; off by default",
+      "mark": "partial"
+    },
+    "native_mobile_app": {
+      "value": "iOS (App Store) and Android (Google Play)",
+      "mark": "yes"
+    },
+    "phone_no_new_app": {
+      "value": "Phone browser, on your network or through a server",
+      "mark": "yes"
+    },
+    "remote_ssh": {
+      "value": "Runs agents on any machine you register as a host",
+      "mark": "yes"
+    },
+    "voice_input": {
+      "value": "Microphone button in the message box",
+      "mark": "yes"
+    },
+    "os": {
+      "value": "macOS, Linux; Windows with fewer features; any browser",
+      "mark": "info"
+    },
+    "requirements": {
+      "value": "Python 3.12+, Node.js 22, git; a model key or a paid plan",
+      "mark": "info"
+    },
+    "app_shell": {
+      "value": "Python server with a web page; Electron desktop app",
+      "mark": "info"
+    },
+    "languages": {
+      "value": "Python 65%, TypeScript 31%, JavaScript 3%",
+      "mark": "info"
+    },
+    "background_process": {
+      "value": "Yes, a local server that also serves the web page",
+      "mark": "info"
+    },
+    "download_size": {
+      "value": "v0.26.0: 118 MB Windows, 128-135 MB macOS, 107-133 MB Linux",
+      "mark": "info"
+    },
+    "ram_vs_claude_desktop": {
+      "value": "Medium (estimate: server plus Electron or a browser tab)",
+      "mark": "info"
+    },
+    "runs_in_terminal": {
+      "value": "Chat in your terminal by default; web page for file diffs",
+      "mark": "yes"
+    },
+    "license_cost": {
+      "value": "Apache-2.0, free; you pay your model provider",
+      "mark": "info"
+    },
+    "extensibility": {
+      "value": "Own agents in YAML, tools through MCP, own rules",
+      "mark": "yes"
+    },
+    "teams_multiuser": {
+      "value": "Accounts, invites and shared live sessions",
+      "mark": "yes"
+    },
+    "stability_maturity": {
+      "value": "v0.27.0 (Dec 2026); its README says alpha; since Jun 2026",
+      "mark": "info"
+    }
+  },
+  "github_stars": 11931
+}

@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-20",
+  "snapshot_date": "2026-12-25",
   "snapshot_note": "Cells come from each tool's own docs/posts at the dates shown; not re-verified beyond that pass.",
   "features": [
     {
@@ -275,6 +275,7 @@
     "pantheon",
     "agent-manager",
     "agtx",
+    "brocrew",
     "ccmanager",
     "chatgpt-desktop",
     "claude-command-center",
@@ -286,9 +287,11 @@
     "google-antigravity",
     "jenny",
     "kanzo",
+    "kirocrew",
     "micracode",
     "muon",
     "nimbalyst",
+    "omnigent",
     "omniscio",
     "opencove",
     "oyren",
